@@ -21,12 +21,12 @@ html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 ::selection{background:rgba(127,212,255,.35)}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-section{padding:88px 0}
+.wrap{max-width:1440px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
 .kicker{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
-h2{font-size:clamp(1.9rem,4vw,2.85rem);font-weight:500;letter-spacing:-.025em;line-height:1.12;margin:14px 0 12px}
+h2{font-size:clamp(1.55rem,2.6vw,2.15rem);font-weight:500;letter-spacing:-.025em;line-height:1.12;margin:10px 0 8px}
 .sec-sub{font-size:16.5px;color:var(--muted);line-height:1.6;max-width:680px}
-.sec-head{margin-bottom:44px}
+.sec-head{margin-bottom:26px}
 .sec-head.center{text-align:center}
 .sec-head.center .sec-sub{margin:0 auto}
 /* buttons */
@@ -46,15 +46,15 @@ nav.main{display:flex;gap:4px}
 nav.main a{color:var(--muted);font-size:14.5px;font-weight:500;padding:8px 14px;border-radius:999px;transition:all .2s}
 nav.main a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 /* hero */
-.hero{position:relative;padding:104px 0 88px;text-align:center;background-image:radial-gradient(rgba(127,212,255,.13) 1px,transparent 1.4px);background-size:26px 26px}
+.hero{position:relative;padding:52px 0 44px;text-align:center;background-image:radial-gradient(rgba(127,212,255,.13) 1px,transparent 1.4px);background-size:26px 26px}
 .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 62% 340px at 50% -60px,rgba(56,182,246,.20),transparent 70%);pointer-events:none}
 .hero>*{position:relative}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:7px 16px;background:rgba(14,27,41,.6)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2.2s infinite;flex:none}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{font-size:clamp(2.55rem,6.6vw,4.85rem);font-weight:500;letter-spacing:-.032em;line-height:1.04;margin:26px auto 20px;max-width:900px}
+.hero h1{font-size:clamp(2.1rem,4.4vw,3.5rem);font-weight:500;letter-spacing:-.032em;line-height:1.04;margin:20px auto 14px;max-width:980px}
 .hero h1 .acc{color:var(--accent)}
-.hero .sub{font-size:17.5px;color:var(--muted);line-height:1.65;max-width:620px;margin:0 auto 32px}
+.hero .sub{font-size:16.5px;color:var(--muted);line-height:1.6;max-width:640px;margin:0 auto 24px}
 .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
 .hero-note{font-family:var(--mono);font-size:12.5px;color:var(--muted-2);letter-spacing:.06em}
 @keyframes heroUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
@@ -63,17 +63,17 @@ nav.main a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .hero .l3{animation:heroUp .8s cubic-bezier(.2,.7,.3,1) .27s both}
 .hero .l4{animation:heroUp .8s cubic-bezier(.2,.7,.3,1) .38s both}
 /* foil print */
-.foil-stage{max-width:880px;margin:52px auto 0;background:linear-gradient(160deg,#151b28,#0b0f16);border:1px solid rgba(127,212,255,.25);border-radius:18px;padding:12px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.foil-stage{max-width:760px;margin:34px auto 0;background:linear-gradient(160deg,#151b28,#0b0f16);border:1px solid rgba(127,212,255,.25);border-radius:18px;padding:12px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
 .foil-wrap{position:relative;aspect-ratio:8/5;border-radius:10px;overflow:hidden;perspective:900px;touch-action:none;cursor:grab}
 .foil-wrap:active{cursor:grabbing}
 .foil-wrap canvas{width:100%;height:100%;display:block;transition:transform .15s ease-out;will-change:transform}
 .foil-labels{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 2px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2)}
 /* bento */
-.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.tile{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;transition:all .25s}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:22px;transition:all .25s}
 .tile:hover{border-color:var(--border-bright);background:#10202f}
 .tile.wide{grid-column:span 2}
-.tile.full{grid-column:span 3}
+.tile.full{grid-column:span 4}
 .tile h3{font-size:19px;font-weight:600;margin-bottom:10px}
 .tile p{font-size:14.5px;color:var(--muted);line-height:1.6}
 .tile p b{color:var(--text);font-weight:600}
@@ -91,7 +91,7 @@ nav.main a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .tile-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:14.5px;font-weight:600;margin-top:16px}
 .tile-link:hover{text-decoration:underline}
 /* stats bar */
-.stats{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:34px 12px;display:grid;grid-template-columns:repeat(5,1fr)}
+.stats{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:24px 8px;display:grid;grid-template-columns:repeat(5,1fr)}
 .stat{text-align:center;padding:0 10px}
 .stat+.stat{border-left:1px solid var(--border)}
 .stat .num{font-size:clamp(1.65rem,3.4vw,2.35rem);font-weight:500;letter-spacing:-.03em}
@@ -100,6 +100,10 @@ nav.main a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 /* split showcases */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .split.flip>.copy{order:2}
+/* showcases side by side (wide dashboard layout) */
+.showcase-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.showcase{display:flex;flex-direction:column;gap:20px;min-width:0}
+.showcase>*{min-width:0}
 .feat-list{display:grid;gap:18px;margin:26px 0 30px}
 .feat{display:flex;gap:14px;font-size:15.5px;color:var(--muted);line-height:1.6}
 .feat b{color:var(--text);font-weight:600}
@@ -118,7 +122,7 @@ nav.main a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .term-body{font-family:var(--mono);font-size:13.5px;line-height:1.85;padding:18px 20px;color:#cfe3f2;white-space:pre-wrap;word-break:break-word}
 .term-body .ok{color:var(--green)}
 /* latest activity */
-.act-list{display:grid;gap:12px}
+.act-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .act{display:flex;gap:18px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 22px;transition:all .25s;align-items:flex-start}
 .act:hover{border-color:var(--border-bright);background:#10202f}
 .act-date{font-family:var(--mono);font-size:12px;color:var(--muted-2);white-space:nowrap;padding-top:3px;min-width:92px}
@@ -128,21 +132,21 @@ nav.main a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .act a.ext:hover{text-decoration:underline}
 /* chains */
 .chains-sec{background-image:radial-gradient(rgba(127,212,255,.10) 1px,transparent 1.4px);background-size:26px 26px;position:relative}
-.chains-card{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:34px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.chains-card{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:22px;display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
 .chain{background:var(--card-2);border:1px solid var(--border);border-radius:14px;padding:14px 16px;min-height:52px;display:flex;align-items:center;gap:10px;transition:all .2s}
 .chain:hover{border-color:var(--border-bright);background:#0e1d2c}
 .chain .cdot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px rgba(127,212,255,.7);flex:none}
 .chain .nm{font-size:15px;font-weight:500}
 .chain .id{margin-left:auto;font-family:var(--mono);font-size:11.5px;color:var(--muted-2)}
 /* ground rules */
-.rules{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.rule{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:30px}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.rule{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:22px}
 .rnum{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--accent)}
 .rule h3{font-size:19px;font-weight:600;margin:12px 0 8px}
 .rule p{font-size:15px;color:var(--muted);line-height:1.6}
 /* FAQ */
-.faq-wrap{max-width:780px;margin:0 auto}
-.faq-item{background:var(--card);border:1px solid var(--border);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq-wrap{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.faq-item{background:var(--card);border:1px solid var(--border);border-radius:16px;margin-bottom:0;overflow:hidden}
 .faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;background:none;border:none;color:var(--text);font-family:var(--sans);font-size:16.5px;font-weight:600;text-align:left;padding:20px 22px;min-height:56px;cursor:pointer}
 .chev{width:26px;height:26px;flex:none;border-radius:50%;border:1px solid var(--border-bright);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:12px;transition:transform .3s}
 .faq-item.open .chev{transform:rotate(180deg)}
@@ -151,11 +155,11 @@ nav.main a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .faq-a-in a{color:var(--accent);font-weight:600}
 .faq-a-in a:hover{text-decoration:underline}
 /* CTA */
-.cta{border:1px solid var(--border-bright);border-radius:28px;padding:64px 32px;text-align:center;background:radial-gradient(ellipse 70% 90% at 50% 0%,rgba(56,182,246,.22),transparent 65%),var(--card)}
+.cta{border:1px solid var(--border-bright);border-radius:28px;padding:40px 28px;text-align:center;background:radial-gradient(ellipse 70% 90% at 50% 0%,rgba(56,182,246,.22),transparent 65%),var(--card)}
 .cta p{color:var(--muted);font-size:16.5px;line-height:1.6;max-width:520px;margin:0 auto 30px}
 .cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 /* footer */
-footer{border-top:1px solid var(--border);padding:44px 0 52px}
+footer{border-top:1px solid var(--border);padding:32px 0 40px}
 .ft-in{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
 .ft-links{display:flex;gap:6px;flex-wrap:wrap}
 .ft-links a{font-size:14.5px;color:var(--muted);padding:8px 14px;border-radius:999px;transition:all .2s}
@@ -178,16 +182,25 @@ footer{border-top:1px solid var(--border);padding:44px 0 52px}
 .reveal.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
 /* responsive */
+@media(max-width:1100px){
+  .bento{grid-template-columns:1fr 1fr}
+  .tile.wide,.tile.full{grid-column:span 2}
+  .chains-card{grid-template-columns:repeat(4,1fr)}
+  .rules{grid-template-columns:1fr 1fr}
+}
 @media(max-width:960px){
   .split{grid-template-columns:1fr;gap:36px}
   .split.flip>.copy{order:0}
+  .showcase-grid{grid-template-columns:1fr}
+  .faq-wrap{grid-template-columns:1fr}
+  .act-list{grid-template-columns:1fr}
   .chains-card{grid-template-columns:repeat(3,1fr)}
   .stats{grid-template-columns:repeat(3,1fr);gap:22px 0}
   .stat:nth-child(4){border-left:none}
 }
 @media(max-width:720px){
-  section{padding:60px 0}
-  .hero{padding:68px 0 60px}
+  section{padding:40px 0}
+  .hero{padding:44px 0 40px}
   nav.main{display:none}
   .bento{grid-template-columns:1fr}
   .tile.wide,.tile.full{grid-column:span 1}
@@ -208,7 +221,7 @@ footer{border-top:1px solid var(--border);padding:44px 0 52px}
 }
 </style>
 </head>
-<body>
+<body class="wide-dash">
 <header>
   <div class="wrap hd-in">
     <a class="wordmark" href="#top">ShisAngMoeBie 🩵</a>
@@ -282,7 +295,7 @@ footer{border-top:1px solid var(--border);padding:44px 0 52px}
           <div class="chips"><span class="chip">release v1.0.0</span><span class="chip dim">npm package live</span></div>
           <a class="tile-link" href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit" target="_blank" rel="noopener">Browse the repo →</a>
         </div>
-        <div class="tile full reveal">
+        <div class="tile wide reveal">
           <h3>Daily briefing</h3>
           <p>One end-of-day report covering wallet portfolios, solver progress, every transaction with full hashes and explorer links, and each airdrop program marked done, pending or blocked.</p>
           <button class="tile-link" id="briefing-open" style="background:none;border:none;cursor:pointer;font-family:inherit;padding:0">What’s inside the briefing →</button>
@@ -310,9 +323,10 @@ footer{border-top:1px solid var(--border);padding:44px 0 52px}
     </div>
   </section>
 
-  <!-- SHOWCASE 01: PUZZLE HUNT -->
-  <section id="puzzle-hunt">
-    <div class="wrap split">
+  <!-- SHOWCASES (side by side) -->
+  <section style="padding-top:0">
+    <div class="wrap showcase-grid">
+    <div class="showcase" id="puzzle-hunt">
       <div class="copy reveal">
         <div class="kicker">Showcase · 01</div>
         <h2>The Bitcoin Puzzle Hunt</h2>
@@ -331,23 +345,8 @@ footer{border-top:1px solid var(--border);padding:44px 0 52px}
         <div class="panel-foot" id="fleet-foot"></div>
       </div>
     </div>
-  </section>
-
-  <!-- SHOWCASE 02: TOOLKIT -->
-  <section id="toolkit">
-    <div class="wrap split flip">
-      <div class="term reveal" role="img" aria-label="Terminal showing the toolkit claiming faucets and running daily testnet activity">
-        <div class="term-bar"><i></i><i></i><i></i></div>
-        <div class="term-body">$ samb wallet status --all-chains
-EVM · BTC · Solana · SUI · TRON · NEAR <span class="ok">ready</span>
-$ samb faucet claim --circle --every 2h
-20 USDC × 6 networks claimed
-$ samb farm daily --chains giwa,arc,litvm
-streak kept · GVT claimed · PUSD claimed done
-$ samb scout --new-testnets --zero-cost
-watching for the next farm …</div>
-      </div>
-      <div class="copy reveal d1">
+    <div class="showcase" id="toolkit">
+      <div class="copy reveal">
         <div class="kicker">Showcase · 02</div>
         <h2>Airdrop Testnet Toolkit</h2>
         <p class="sec-sub">The farming side runs on an open-source toolkit built for exactly this workflow: spin up wallets, claim every faucet that will pay out, run dApp tasks by direct contract call, and scout new chains before the crowd arrives.</p>
@@ -358,6 +357,18 @@ watching for the next farm …</div>
         </div>
         <a class="btn btn-primary" href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit" target="_blank" rel="noopener">Open the toolkit <span class="arr">→</span></a>
       </div>
+      <div class="term reveal d1" role="img" aria-label="Terminal showing the toolkit claiming faucets and running daily testnet activity">
+        <div class="term-bar"><i></i><i></i><i></i></div>
+        <div class="term-body">$ samb wallet status --all-chains
+EVM · BTC · Solana · SUI · TRON · NEAR <span class="ok">ready</span>
+$ samb faucet claim --circle --every 2h
+20 USDC × 6 networks claimed
+$ samb farm daily --chains giwa,arc,litvm
+streak kept · GVT claimed · PUSD claimed done
+$ samb scout --new-testnets --zero-cost
+watching for the next farm …</div>
+      </div>
+    </div>
     </div>
   </section>
 
