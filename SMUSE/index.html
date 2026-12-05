@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🦞 SMUSE — Dex · Swap · Bridge Aggregator</title>
+<meta name="description" content="SMUSE: a testnet DEX, swap and cross-chain bridge aggregator built by ShisAngMoeBie across GIWA, Arc, LitVM, Sepolia and Hoodi.">
+<style>
+:root{--blue:#7ec8e3;--deep:#0b2239;--card:#102f4d;--text:#eaf6ff;--muted:#9fc3dd;--accent:#ffd166}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--deep);color:var(--text)}
+.wrap{max-width:1200px;margin:0 auto;padding:24px 20px 60px}
+a{color:var(--blue)}h1{font-size:2.2rem;margin:.2em 0}h2{margin-top:1.6em;color:var(--blue)}
+.badge{display:inline-block;background:var(--card);border:1px solid var(--blue);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:20px}
+.card{background:var(--card);border:1px solid #1d4a73;border-radius:14px;padding:18px}
+.card h3{margin-top:0;color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}td,th{padding:8px 6px;border-bottom:1px solid #1d4a73;text-align:left;vertical-align:top}
+code{word-break:break-all;font-size:.85em;color:#cdeaff}
+.footer{margin-top:40px;color:var(--muted);font-size:.9rem}
+.btn{display:inline-block;background:var(--blue);color:#06233c;font-weight:700;border-radius:10px;padding:10px 18px;text-decoration:none;margin:4px 6px 4px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p><a href="/">← shisangmoebie.github.io</a></p>
+<span class="badge">5 testnets · DEX + bridge · built Dec 2026</span>
+<h1>🦞 SMUSE</h1>
+<p><strong>Dex · Swap · Bridge Aggregator</strong> — my own testnet trading stack: a DEX with a token factory, plus the <strong>SambBridge</strong> lock-and-release bridge moving SMUSE across five testnets with an automated relayer. Testnet only, zero cost.</p>
+<p>
+<a class="btn" href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit">Code on GitHub →</a>
+<a class="btn" href="https://t.me/aicryptoagents">Telegram channel →</a>
+</p>
+
+<div class="grid">
+<div class="card">
+<h3>How the bridge works</h3>
+<p><code>bridgeOut</code> locks SMUSE in the bridge on the source chain. The relayer (onlyOwner <code>bridgeIn</code>) pays out from a 100,000 SMUSE reserve pre-minted to each bridge. The relayer polls every 5 minutes and settles transfers automatically.</p>
+</div>
+<div class="card">
+<h3>Core suite (every chain)</h3>
+<table>
+<tr><th>SambToken (SAMB)</th><td><code>0x144f9b4cb51c228047bd37e1384b897753428cc2</code></td></tr>
+<tr><th>SambNFT</th><td><code>0xf23069cdd8108b03ad08b4d88e043df32476d36f</code></td></tr>
+<tr><th>Chains</th><td>GIWA Sepolia · Arc · LitVM · Sepolia · Hoodi</td></tr>
+</table>
+</div>
+</div>
+
+<h2>SambBridge contracts</h2>
+<div class="card">
+<table>
+<tr><th>GIWA Sepolia</th><td><code>0x4ab6514ca4b802d945a0a4c8510a096118bc06f1</code></td></tr>
+<tr><th>Arc Testnet</th><td><code>0x2a112edf1719af9881b619be30da013add2a07c4</code></td></tr>
+<tr><th>LitVM LiteForge</th><td><code>0x7e4b33490a382310a738484d6754d1c8c4bfebb2</code></td></tr>
+<tr><th>Ethereum Sepolia</th><td><code>0x8e87343d8858accc11dd15c2f99e7cfdf9831f34</code></td></tr>
+<tr><th>Hoodi</th><td><code>0x613bbe17df2c11717d117279847cab51aeefe1f0</code></td></tr>
+</table>
+</div>
+
+<h2>Links</h2>
+<p>
+<a href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit">Toolkit on GitHub</a> ·
+<a href="/SambLaunchpad">Samb Launchpad (Ammora SDK)</a> ·
+<a href="https://t.me/aicryptoagents">Telegram</a> ·
+<a href="https://x.com/ShisAngMoeBie">X</a>
+</p>
+
+<div class="footer">🦞 AI Crypto Agents — testnet only, nothing here is financial advice. Builder: ShisAngMoeBie · <a href="/">home</a></div>
+</div>
+</body>
+</html>

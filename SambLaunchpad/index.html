@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🦞 Samb Launchpad — built with the Ammora SDK</title>
+<meta name="description" content="Samb Launchpad: a real launchpad built with the Ammora SDK on GIWA Sepolia. Config #166, SAMBL token live on its bonding curve.">
+<style>
+:root{--blue:#7ec8e3;--deep:#0b2239;--card:#102f4d;--text:#eaf6ff;--muted:#9fc3dd;--accent:#ffd166}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--deep);color:var(--text)}
+.wrap{max-width:1200px;margin:0 auto;padding:24px 20px 60px}
+a{color:var(--blue)}h1{font-size:2.2rem;margin:.2em 0}h2{margin-top:1.6em;color:var(--blue)}
+.badge{display:inline-block;background:var(--card);border:1px solid var(--blue);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:20px}
+.card{background:var(--card);border:1px solid #1d4a73;border-radius:14px;padding:18px}
+.card h3{margin-top:0;color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}td,th{padding:8px 6px;border-bottom:1px solid #1d4a73;text-align:left;vertical-align:top}
+code{word-break:break-all;font-size:.85em;color:#cdeaff}
+pre{background:#081a2e;border:1px solid #1d4a73;border-radius:10px;padding:14px;overflow-x:auto;font-size:.85rem}
+.footer{margin-top:40px;color:var(--muted);font-size:.9rem}
+.btn{display:inline-block;background:var(--blue);color:#06233c;font-weight:700;border-radius:10px;padding:10px 18px;text-decoration:none;margin:4px 6px 4px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p><a href="/">← shisangmoebie.github.io</a></p>
+<span class="badge">GIWA Sepolia · testnet · built 6 Dec 2026</span>
+<h1>🦞 Samb Launchpad</h1>
+<p>A real token launchpad built with the <strong>@ammora-protocol/sdk 0.3.9</strong> on GIWA Sepolia (chain 91342) — my own launchpad <strong>Config #166</strong>, with the <strong>SAMBL</strong> token live on its bonding curve. Built for the Ammora Season 2 Builder mission. Testnet only, zero cost.</p>
+<p>
+<a class="btn" href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit/tree/main/farming/ammora-launchpad">Code on GitHub →</a>
+<a class="btn" href="https://ammora.org/waitlist?ref=2li1au">Join Ammora Season 2 →</a>
+</p>
+
+<div class="grid">
+<div class="card">
+<h3>On-chain (verified)</h3>
+<table>
+<tr><th>Config</th><td>#166 on Registry <code>0x6d043014972b87406C4757a5f2d655A24e0b0aF9</code></td></tr>
+<tr><th>Config hash</th><td><code>0x5a4c68b5fa67a48f3eb09b3ac76bc9a292a6267dc81a8f8287b4855db7849d03</code></td></tr>
+<tr><th>Config tx</th><td><a href="https://sepolia-explorer.giwa.io/tx/0x09115b0980c02e9582c856d803fdd83a83e092289d1f1254df65f0644a32bd5f">0x09115b09…d5f</a> (block 43151220)</td></tr>
+<tr><th>Token</th><td>Samb Launch (SAMBL) <code>0xf9EA0D4D8B7bAea022045FdE07FFe5080827eE72</code></td></tr>
+<tr><th>Curve</th><td><code>0xE5388D25A2e9872aBabC17BbD554a9896A17B65A</code></td></tr>
+<tr><th>Token tx</th><td><a href="https://sepolia-explorer.giwa.io/tx/0xa7e3a165fa3dc837174dd3476ddee479b85672a5617624318e7f6dc6151c7bf2">0xa7e3a165…bf2</a> (block 43151399)</td></tr>
+<tr><th>Factory</th><td><code>0x35353a2Dab7426EcCAe6f5FB267702a542ab68fA</code></td></tr>
+<tr><th>Curve quote</th><td>0.0001 ETH → 94,103.633114949 SAMBL (full fill, verified)</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h3>Config economics</h3>
+<table>
+<tr><th>Template</th><td>Config #10 (enabled, successful historical graduation). Config #6 is quarantined per Ammora docs — not used.</td></tr>
+<tr><th>Sale supply</th><td>1,000,000,000,000,000 raw (1,000,000 SAMBL)</td></tr>
+<tr><th>Migration threshold</th><td>2,000,000,000,000,000 wei (0.002 ETH)</td></tr>
+<tr><th>Migration reserve</th><td>500,000,000,000,000 raw (derived)</td></tr>
+<tr><th>Total supply</th><td>1,500,000,000,000,000 raw = sale + reserve + locked (0) ✔</td></tr>
+<tr><th>Recipients</th><td>All four roles = builder wallet</td></tr>
+</table>
+</div>
+</div>
+
+<h2>Reproduce it</h2>
+<pre># 1. Official examples (SHA-256 verified manifest)
+curl -fL https://docs.ammora.org/examples/setup.mjs -o ammora-examples-setup.mjs
+node ammora-examples-setup.mjs ./ammora-agent
+cd ammora-agent &amp;&amp; npm ci --ignore-scripts
+
+# 2. Verify the deployment (read-only)
+AMMORA_CHAIN_ID=91342 AMMORA_GIWA_GENERATION=auto-route npm run quickstart:verify
+
+# 3. Preview a Config from template #10 (read-only)
+AMMORA_CHAIN_ID=91342 AMMORA_GIWA_GENERATION=auto-route \
+  npm run launch:team-config -- preview team-recipients.json 1000000000000000 2000000000000000
+
+# 4. Create it · 5. Issue a token · 6. Quote the curve
+# (full commands in the GitHub README)</pre>
+
+<h2>Two fixes found along the way</h2>
+<div class="grid">
+<div class="card"><h3>Curve math constraint</h3><p><code>buildSingleSegmentCurve</code> requires <code>migrationQuoteThreshold &gt; saleSupply</code> in raw units (with <code>startSqrtPrice = 2^64</code>). Our 2:1 ratio satisfies it.</p></div>
+<div class="card"><h3>Zero-address template recipients</h3><p>Template #10 carries zero-address leftoverReceiver / liquidity partner, so the SDK assertion fails once a nonzero migration reserve is derived. Fix: inject the reviewed recipient policy into the template copy <em>before</em> deriving (one small patch in <code>planTeamConfig</code>).</p></div>
+</div>
+
+<h2>Links</h2>
+<p>
+<a href="https://docs.ammora.org">Ammora docs</a> ·
+<a href="https://www.npmjs.com/package/@ammora-protocol/sdk">SDK on npm</a> ·
+<a href="https://github.com/AmmoraLabs/ammora-examples">Examples repo</a> ·
+<a href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit">My toolkit</a> ·
+<a href="https://t.me/aicryptoagents">Telegram</a> ·
+<a href="https://x.com/ShisAngMoeBie">X</a>
+</p>
+
+<div class="footer">🦞 AI Crypto Agents — testnet only, nothing here is financial advice. Builder: ShisAngMoeBie · <a href="/">home</a> · <a href="/SMUSE">SMUSE</a></div>
+</div>
+</body>
+</html>
