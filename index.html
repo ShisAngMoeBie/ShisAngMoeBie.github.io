@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>ShisAngMoeBie Hub</title>
+<meta name="description" content="Bitcoin Puzzle hunter · testnet airdrop farmer. Five Kangaroo solvers on puzzles #140–#160 (75 BTC) and a zero-cost farm across a dozen testnets — reported in full every night.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦞</text></svg>">
+<style>
+:root{
+  --bg:#060b10; --bg-2:#0a141e; --card:#0e1b29; --card-2:#0b1622;
+  --border:rgba(255,255,255,.08); --border-bright:rgba(127,212,255,.38);
+  --accent:#7fd4ff; --accent-deep:#38b6f6; --accent-ink:#04121c;
+  --text:#f2f7fb; --muted:#8a9ba8; --muted-2:#64798a; --green:#57d98d;
+  --sans:'Avenir Next','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,'Helvetica Neue',Arial,sans-serif;
+  --mono:ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Courier New',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:rgba(127,212,255,.35)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.kicker{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+h2{font-size:clamp(1.9rem,4vw,2.85rem);font-weight:500;letter-spacing:-.025em;line-height:1.12;margin:14px 0 12px}
+.sec-sub{font-size:16.5px;color:var(--muted);line-height:1.6;max-width:680px}
+.sec-head{margin-bottom:44px}
+.sec-head.center{text-align:center}
+.sec-head.center .sec-sub{margin:0 auto}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;font-size:15.5px;font-weight:600;transition:all .2s;cursor:pointer;border:1px solid transparent}
+.btn .arr{transition:transform .2s}
+.btn:hover .arr{transform:translateX(3px)}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:#9adeff;box-shadow:0 6px 28px rgba(127,212,255,.30);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--accent);border-color:rgba(127,212,255,.45)}
+.btn-ghost:hover{background:rgba(127,212,255,.08)}
+.btn-sm{min-height:40px;padding:0 18px;font-size:14px}
+/* header */
+header{position:sticky;top:0;z-index:50;height:64px;background:rgba(6,11,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.hd-in{height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.wordmark{font-size:17px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+nav.main{display:flex;gap:4px}
+nav.main a{color:var(--muted);font-size:14.5px;font-weight:500;padding:8px 14px;border-radius:999px;transition:all .2s}
+nav.main a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+/* hero */
+.hero{position:relative;padding:104px 0 88px;text-align:center;background-image:radial-gradient(rgba(127,212,255,.13) 1px,transparent 1.4px);background-size:26px 26px}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 62% 340px at 50% -60px,rgba(56,182,246,.20),transparent 70%);pointer-events:none}
+.hero>*{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:7px 16px;background:rgba(14,27,41,.6)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2.2s infinite;flex:none}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{font-size:clamp(2.55rem,6.6vw,4.85rem);font-weight:500;letter-spacing:-.032em;line-height:1.04;margin:26px auto 20px;max-width:900px}
+.hero h1 .acc{color:var(--accent)}
+.hero .sub{font-size:17.5px;color:var(--muted);line-height:1.65;max-width:620px;margin:0 auto 32px}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.hero-note{font-family:var(--mono);font-size:12.5px;color:var(--muted-2);letter-spacing:.06em}
+@keyframes heroUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero .l1{animation:heroUp .8s cubic-bezier(.2,.7,.3,1) .05s both}
+.hero .l2{animation:heroUp .8s cubic-bezier(.2,.7,.3,1) .16s both}
+.hero .l3{animation:heroUp .8s cubic-bezier(.2,.7,.3,1) .27s both}
+.hero .l4{animation:heroUp .8s cubic-bezier(.2,.7,.3,1) .38s both}
+/* foil print */
+.foil-stage{max-width:880px;margin:52px auto 0;background:linear-gradient(160deg,#151b28,#0b0f16);border:1px solid rgba(127,212,255,.25);border-radius:18px;padding:12px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.foil-wrap{position:relative;aspect-ratio:8/5;border-radius:10px;overflow:hidden;perspective:900px;touch-action:none;cursor:grab}
+.foil-wrap:active{cursor:grabbing}
+.foil-wrap canvas{width:100%;height:100%;display:block;transition:transform .15s ease-out;will-change:transform}
+.foil-labels{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 2px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2)}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;transition:all .25s}
+.tile:hover{border-color:var(--border-bright);background:#10202f}
+.tile.wide{grid-column:span 2}
+.tile.full{grid-column:span 3}
+.tile h3{font-size:19px;font-weight:600;margin-bottom:10px}
+.tile p{font-size:14.5px;color:var(--muted);line-height:1.6}
+.tile p b{color:var(--text);font-weight:600}
+.big-num{font-size:40px;font-weight:500;letter-spacing:-.03em;line-height:1;margin:4px 0 8px}
+.big-num small{font-size:17px;color:var(--accent);font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{font-family:var(--mono);font-size:12px;padding:5px 12px;border-radius:999px;border:1px solid var(--border-bright);color:var(--accent)}
+.chip.dim{border-color:var(--border);color:var(--muted-2)}
+.meter{height:6px;border-radius:99px;background:rgba(255,255,255,.08);margin-top:18px;overflow:hidden}
+.meter i{display:block;height:100%;width:68%;border-radius:99px;background:linear-gradient(90deg,var(--accent-deep),var(--accent))}
+.solver-rows{display:grid;gap:8px;margin-top:18px}
+.srow{display:flex;justify-content:space-between;align-items:center;background:var(--card-2);border:1px solid var(--border);border-radius:12px;padding:10px 14px;font-family:var(--mono);font-size:13px}
+.srow .st{display:inline-flex;align-items:center;gap:7px;color:var(--green);font-size:12px}
+.tile-foot{font-family:var(--mono);font-size:12.5px;color:var(--muted-2);margin-top:14px}
+.tile-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:14.5px;font-weight:600;margin-top:16px}
+.tile-link:hover{text-decoration:underline}
+/* stats bar */
+.stats{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:34px 12px;display:grid;grid-template-columns:repeat(5,1fr)}
+.stat{text-align:center;padding:0 10px}
+.stat+.stat{border-left:1px solid var(--border)}
+.stat .num{font-size:clamp(1.65rem,3.4vw,2.35rem);font-weight:500;letter-spacing:-.03em}
+.stat .num em{font-style:normal;color:var(--accent)}
+.stat .lab{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.45}
+/* split showcases */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split.flip>.copy{order:2}
+.feat-list{display:grid;gap:18px;margin:26px 0 30px}
+.feat{display:flex;gap:14px;font-size:15.5px;color:var(--muted);line-height:1.6}
+.feat b{color:var(--text);font-weight:600}
+.tick{width:21px;height:21px;flex:none;border-radius:50%;border:1px solid var(--border-bright);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:11px;margin-top:2px}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px;font-family:var(--mono);font-size:13px}
+.badge{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--green);border:1px solid rgba(87,217,141,.4);border-radius:999px;padding:4px 10px}
+.scan{height:5px;border-radius:99px;background:rgba(255,255,255,.06);margin:16px 0;overflow:hidden;position:relative}
+.scan i{position:absolute;top:0;left:-34%;width:34%;height:100%;background:linear-gradient(90deg,transparent,var(--accent),transparent);animation:scan 3.4s ease-in-out infinite}
+@keyframes scan{0%{left:-34%}100%{left:100%}}
+.panel-foot{font-family:var(--mono);font-size:12.5px;color:var(--muted-2);line-height:1.6}
+.term{background:#05090e;border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.term-bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid var(--border)}
+.term-bar i{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.14)}
+.term-bar i:first-child{background:rgba(127,212,255,.55)}
+.term-body{font-family:var(--mono);font-size:13.5px;line-height:1.85;padding:18px 20px;color:#cfe3f2;white-space:pre-wrap;word-break:break-word}
+.term-body .ok{color:var(--green)}
+/* latest activity */
+.act-list{display:grid;gap:12px}
+.act{display:flex;gap:18px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 22px;transition:all .25s;align-items:flex-start}
+.act:hover{border-color:var(--border-bright);background:#10202f}
+.act-date{font-family:var(--mono);font-size:12px;color:var(--muted-2);white-space:nowrap;padding-top:3px;min-width:92px}
+.act h3{font-size:16px;font-weight:600;margin-bottom:4px}
+.act p{font-size:14.5px;color:var(--muted);line-height:1.55}
+.act a.ext{color:var(--accent);font-weight:600;font-size:13.5px;display:inline-block;margin-top:6px}
+.act a.ext:hover{text-decoration:underline}
+/* chains */
+.chains-sec{background-image:radial-gradient(rgba(127,212,255,.10) 1px,transparent 1.4px);background-size:26px 26px;position:relative}
+.chains-card{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:34px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.chain{background:var(--card-2);border:1px solid var(--border);border-radius:14px;padding:14px 16px;min-height:52px;display:flex;align-items:center;gap:10px;transition:all .2s}
+.chain:hover{border-color:var(--border-bright);background:#0e1d2c}
+.chain .cdot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px rgba(127,212,255,.7);flex:none}
+.chain .nm{font-size:15px;font-weight:500}
+.chain .id{margin-left:auto;font-family:var(--mono);font-size:11.5px;color:var(--muted-2)}
+/* ground rules */
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.rule{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:30px}
+.rnum{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--accent)}
+.rule h3{font-size:19px;font-weight:600;margin:12px 0 8px}
+.rule p{font-size:15px;color:var(--muted);line-height:1.6}
+/* FAQ */
+.faq-wrap{max-width:780px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--border);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;background:none;border:none;color:var(--text);font-family:var(--sans);font-size:16.5px;font-weight:600;text-align:left;padding:20px 22px;min-height:56px;cursor:pointer}
+.chev{width:26px;height:26px;flex:none;border-radius:50%;border:1px solid var(--border-bright);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:12px;transition:transform .3s}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a-in{padding:0 22px 22px;font-size:15.5px;color:var(--muted);line-height:1.65}
+.faq-a-in a{color:var(--accent);font-weight:600}
+.faq-a-in a:hover{text-decoration:underline}
+/* CTA */
+.cta{border:1px solid var(--border-bright);border-radius:28px;padding:64px 32px;text-align:center;background:radial-gradient(ellipse 70% 90% at 50% 0%,rgba(56,182,246,.22),transparent 65%),var(--card)}
+.cta p{color:var(--muted);font-size:16.5px;line-height:1.6;max-width:520px;margin:0 auto 30px}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+/* footer */
+footer{border-top:1px solid var(--border);padding:44px 0 52px}
+.ft-in{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.ft-links{display:flex;gap:6px;flex-wrap:wrap}
+.ft-links a{font-size:14.5px;color:var(--muted);padding:8px 14px;border-radius:999px;transition:all .2s}
+.ft-links a:hover{color:var(--accent);background:rgba(127,212,255,.07)}
+.ft-note{width:100%;font-size:13.5px;color:var(--muted-2);line-height:1.6;margin-top:10px}
+/* modal */
+.modal-back{position:fixed;inset:0;background:rgba(3,6,9,.72);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.modal-back.show{display:flex}
+.modal{background:var(--card);border:1px solid var(--border-bright);border-radius:24px;max-width:520px;width:100%;padding:34px;position:relative;animation:modalIn .28s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes modalIn{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal-x{position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:50%;border:1px solid var(--border);background:var(--card-2);color:var(--text);font-size:15px;cursor:pointer}
+.modal h3{font-size:22px;font-weight:600;margin-bottom:12px}
+.modal .intro{font-size:15px;color:var(--muted);line-height:1.6;margin-bottom:20px}
+.modal ul{list-style:none;display:grid;gap:14px;margin-bottom:26px}
+.modal li{font-size:14.5px;color:var(--muted);line-height:1.55}
+.modal li b{color:var(--text)}
+.modal .btn{width:100%;justify-content:center}
+/* reveals */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+/* responsive */
+@media(max-width:960px){
+  .split{grid-template-columns:1fr;gap:36px}
+  .split.flip>.copy{order:0}
+  .chains-card{grid-template-columns:repeat(3,1fr)}
+  .stats{grid-template-columns:repeat(3,1fr);gap:22px 0}
+  .stat:nth-child(4){border-left:none}
+}
+@media(max-width:720px){
+  section{padding:60px 0}
+  .hero{padding:68px 0 60px}
+  nav.main{display:none}
+  .bento{grid-template-columns:1fr}
+  .tile.wide,.tile.full{grid-column:span 1}
+  .rules{grid-template-columns:1fr}
+  .chains-card{grid-template-columns:repeat(2,1fr);padding:20px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(odd){border-left:none}
+  .hero-btns .btn{width:100%;justify-content:center}
+  .ft-in{justify-content:center;text-align:center}
+  .ft-links{justify-content:center}
+  .act{flex-direction:column;gap:6px}
+  .act-date{min-width:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd-in">
+    <a class="wordmark" href="#top">ShisAngMoeBie 🩵</a>
+    <nav class="main" aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#puzzle-hunt">Puzzle Hunt</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#chains">Chains</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://github.com/ShisAngMoeBie" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow l1"><span class="dot"></span>Bitcoin Puzzle hunter · Testnet airdrop farmer</span>
+      <h1 class="l2">Hunting Bitcoin puzzles.<br><span class="acc">Farming testnets</span> around the clock.</h1>
+      <p class="sub l3">Five Kangaroo solvers grind the last open ranges of the Bitcoin Puzzle while an automated farm works a dozen testnets — zero-cost, checkpointed, and reported in full every night.</p>
+      <div class="hero-btns l3">
+        <a class="btn btn-primary" href="#puzzle-hunt">Puzzle Hunt <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#toolkit">Farming Toolkit</a>
+      </div>
+      <div class="hero-note l4">est. 2020 · hunter &amp; farmer · 🩵 🦞</div>
+      <div class="foil-stage l4">
+        <div class="foil-wrap" id="foil-wrap" role="img" aria-label="Interactive holographic foil print. Drag to tilt the foil, double-tap to reset.">
+          <canvas id="foil" width="1024" height="640"></canvas>
+        </div>
+        <div class="foil-labels"><span>Foil print Nº 001 — draped &amp; stamped</span><span>ShisAngMoeBie · 🩵 🦞</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THE OPERATION / BENTO -->
+  <section id="overview" style="padding-top:24px">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker">The operation</div>
+        <h2>Two hunts, one machine, always on</h2>
+        <p class="sec-sub">Everything below runs unattended: solvers that never sleep, faucets on a timer, and a briefing that lands every evening with the full receipts.</p>
+      </div>
+      <div class="bento">
+        <div class="tile wide reveal">
+          <h3>Puzzle Kangaroo solvers</h3>
+          <p>Five Pollard Kangaroo solvers, one per open puzzle, searching the exposed public-key ranges of the Bitcoin Puzzle — <b>75 BTC</b> still on the table across #140, #145, #150, #155 and #160.</p>
+          <div class="solver-rows" id="bento-solvers"></div>
+          <div class="tile-foot" id="bento-snapshot"></div>
+        </div>
+        <div class="tile reveal d1">
+          <h3>Testnet farming</h3>
+          <div class="big-num">10<small>+ chains</small></div>
+          <p>Daily on-chain activity across GIWA, Arc, LitVM and more — streaks, claims and contract calls, all zero-cost.</p>
+          <div class="chips"><span class="chip">GIWA</span><span class="chip">Arc</span><span class="chip">LitVM</span><span class="chip dim">+ 8 more</span></div>
+        </div>
+        <div class="tile reveal">
+          <h3>Own DEX &amp; bridge</h3>
+          <p>A home-built constant-product DEX and a lock-and-release bridge for the SMUSE token, live on GIWA, Arc and LitVM with liquidity added, traded and withdrawn end to end.</p>
+          <div class="chips"><span class="chip">SMUSE</span><span class="chip dim">5-chain bridge</span></div>
+        </div>
+        <div class="tile reveal d1">
+          <h3>Faucet claims</h3>
+          <div class="big-num">120<small> USDC / run</small></div>
+          <p>Circle testnet USDC swept across six networks on a two-hour cycle, plus EURC, SUI and BTC testnet faucets.</p>
+          <div class="meter"><i></i></div>
+        </div>
+        <div class="tile reveal d2">
+          <h3>GitHub toolkit</h3>
+          <p>The full farming stack, open source: wallet tooling, faucet runners, dApp scripts and chain scouting.</p>
+          <div class="chips"><span class="chip">release v1.0.0</span><span class="chip dim">npm package live</span></div>
+          <a class="tile-link" href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit" target="_blank" rel="noopener">Browse the repo →</a>
+        </div>
+        <div class="tile full reveal">
+          <h3>Daily briefing</h3>
+          <p>One end-of-day report covering wallet portfolios, solver progress, every transaction with full hashes and explorer links, and each airdrop program marked done, pending or blocked.</p>
+          <button class="tile-link" id="briefing-open" style="background:none;border:none;cursor:pointer;font-family:inherit;padding:0">What’s inside the briefing →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR (rendered from SITE_DATA) -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="stats reveal" id="stats-bar"></div>
+    </div>
+  </section>
+
+  <!-- LATEST ACTIVITY (rendered from SITE_DATA) -->
+  <section id="activity" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker">Latest activity</div>
+        <h2>Fresh from the farm</h2>
+        <p class="sec-sub">The most recent wins, claims and launches — updated whenever something new lands. Full receipts live in the nightly briefing.</p>
+      </div>
+      <div class="act-list" id="activity-list"></div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE 01: PUZZLE HUNT -->
+  <section id="puzzle-hunt">
+    <div class="wrap split">
+      <div class="copy reveal">
+        <div class="kicker">Showcase · 01</div>
+        <h2>The Bitcoin Puzzle Hunt</h2>
+        <p class="sec-sub">The Bitcoin Puzzle is a long-running challenge: 160 wallets whose private keys sit inside known ranges. Where a public key is exposed, Pollard’s Kangaroo algorithm can search the range directly — and five of those puzzles are still unsolved.</p>
+        <div class="feat-list">
+          <div class="feat"><span class="tick">✓</span><span><b>Five solvers, five ranges</b> — #140, #145, #150, #155 and #160, each with its own dedicated process.</span></div>
+          <div class="feat"><span class="tick">✓</span><span><b>Checkpointed &amp; watchdog-guarded</b> — a dead solver restarts from its last checkpoint within minutes, no progress lost.</span></div>
+          <div class="feat"><span class="tick">✓</span><span><b>Public progress, private keys</b> — ops and status are published openly; a found key would go to the owner only, never the site.</span></div>
+        </div>
+        <a class="btn btn-primary" href="https://muse.ai/s/bitcoin-puzzle-hunt-live-progress-qq6vxxoxrfxhpxo/lG9dJp9SUE7NLmrkf9coK1rJGtLHJm52xxakP7ixgWQ" target="_blank" rel="noopener">Live progress site <span class="arr">→</span></a>
+      </div>
+      <div class="panel reveal d1">
+        <div class="panel-head"><span>Kangaroo fleet · status</span><span class="badge"><span class="dot"></span><span id="fleet-badge">SNAPSHOT · DEC 2026</span></span></div>
+        <div class="solver-rows" id="fleet-rows" style="margin-top:0"></div>
+        <div class="scan"><i></i></div>
+        <div class="panel-foot" id="fleet-foot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE 02: TOOLKIT -->
+  <section id="toolkit">
+    <div class="wrap split flip">
+      <div class="term reveal" role="img" aria-label="Terminal showing the toolkit claiming faucets and running daily testnet activity">
+        <div class="term-bar"><i></i><i></i><i></i></div>
+        <div class="term-body">$ samb wallet status --all-chains
+EVM · BTC · Solana · SUI · TRON · NEAR <span class="ok">ready</span>
+$ samb faucet claim --circle --every 2h
+20 USDC × 6 networks claimed
+$ samb farm daily --chains giwa,arc,litvm
+streak kept · GVT claimed · PUSD claimed done
+$ samb scout --new-testnets --zero-cost
+watching for the next farm …</div>
+      </div>
+      <div class="copy reveal d1">
+        <div class="kicker">Showcase · 02</div>
+        <h2>Airdrop Testnet Toolkit</h2>
+        <p class="sec-sub">The farming side runs on an open-source toolkit built for exactly this workflow: spin up wallets, claim every faucet that will pay out, run dApp tasks by direct contract call, and scout new chains before the crowd arrives.</p>
+        <div class="feat-list">
+          <div class="feat"><span class="tick">✓</span><span><b>Wallet &amp; faucet runners</b> — one multichain identity, scripted claims on a schedule.</span></div>
+          <div class="feat"><span class="tick">✓</span><span><b>dApp task engine</b> — deploys, swaps, mints and staking done by contract call, simulated before sending.</span></div>
+          <div class="feat"><span class="tick">✓</span><span><b>Shipped properly</b> — release v1.0.0 and an npm package on GitHub Packages, with a project board tracking what’s next.</span></div>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit" target="_blank" rel="noopener">Open the toolkit <span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAINS -->
+  <section id="chains" class="chains-sec">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="kicker">Multi-chain</div>
+        <h2>One wallet, every testnet that matters</h2>
+        <p class="sec-sub">The same identity farms all of these — balances, streaks and points tracked in the nightly briefing.</p>
+      </div>
+      <div class="chains-card reveal" id="chains-grid"></div>
+    </div>
+  </section>
+
+  <!-- GROUND RULES -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker">Ground rules</div>
+        <h2>How the hunt stays clean</h2>
+      </div>
+      <div class="rules">
+        <div class="rule reveal"><div class="rnum">RULE / 01</div><h3>A found key is never published</h3><p>If a solver lands a puzzle, the solve gets announced — puzzle number, date, operation count. The private key itself goes to the owner privately, and nowhere else. Ever.</p></div>
+        <div class="rule reveal d1"><div class="rnum">RULE / 02</div><h3>Zero-cost first, always</h3><p>Free tasks before everything: faucet claims, on-chain activity with test tokens, quests that cost nothing. Anything that asks for real funds waits for an explicit decision.</p></div>
+        <div class="rule reveal"><div class="rnum">RULE / 03</div><h3>Audit before use</h3><p>Any tool, wallet or script that shows up gets read line by line before it runs — the same inspection a downloaded wallet extension got before it ever held a seed.</p></div>
+        <div class="rule reveal d1"><div class="rnum">RULE / 04</div><h3>Testnet means testnet</h3><p>Farming identities live on test networks with valueless tokens. Seeds that ever passed through a chat are treated as receive-only for anything real.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="kicker">FAQ</div>
+        <h2>Fair questions</h2>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item reveal"><button class="faq-q">What is the Bitcoin Puzzle?<span class="chev">▾</span></button><div class="faq-a"><div class="faq-a-in">A challenge created in 2015: 160 Bitcoin wallets, each holding a prize, whose private keys were drawn from known, progressively wider ranges. Most are solved. For the ones where the public key is exposed on-chain, Pollard’s Kangaroo algorithm can search the range far faster than brute force — that’s what the five solvers here are doing on puzzles #140 through #160.</div></div></div>
+        <div class="faq-item reveal"><button class="faq-q">What is testnet farming?<span class="chev">▾</span></button><div class="faq-a"><div class="faq-a-in">New blockchains run public test networks with free, valueless tokens. Using them early and often — claiming faucets, deploying contracts, swapping, bridging, keeping daily streaks — builds the on-chain history that projects later reward when they launch. It costs nothing but consistency.</div></div></div>
+        <div class="faq-item reveal"><button class="faq-q">Is any of this mainnet?<span class="chev">▾</span></button><div class="faq-a"><div class="faq-a-in">The farming side is testnet-only: every token involved is a test asset with no market value, by design. The puzzle hunt is different — the prizes are real BTC sitting in real wallets — but searching for them is pure computation. Nothing is spent, staked or risked on either side.</div></div></div>
+        <div class="faq-item reveal"><button class="faq-q">Where is the code?<span class="chev">▾</span></button><div class="faq-a"><div class="faq-a-in">On GitHub, in the open: the <a href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit" target="_blank" rel="noopener">airdrop-testnet-toolkit</a> (release v1.0.0, also published as an npm package) and the <a href="https://github.com/ShisAngMoeBie/bitcoin-puzzle-kangaroo" target="_blank" rel="noopener">bitcoin-puzzle-kangaroo</a> solver repo. Work is tracked on the <a href="https://github.com/users/ShisAngMoeBie/projects/1" target="_blank" rel="noopener">Testnet Farming &amp; Puzzle Hunt project board</a>.</div></div></div>
+        <div class="faq-item reveal"><button class="faq-q">How do I follow progress?<span class="chev">▾</span></button><div class="faq-a"><div class="faq-a-in">The <a href="https://muse.ai/s/bitcoin-puzzle-hunt-live-progress-qq6vxxoxrfxhpxo/lG9dJp9SUE7NLmrkf9coK1rJGtLHJm52xxakP7ixgWQ" target="_blank" rel="noopener">live progress site</a> tracks the solvers publicly, the project board shows what’s queued, updates land on <a href="https://x.com/ShisAngMoeBie" target="_blank" rel="noopener">X (@ShisAngMoeBie)</a> and daily activity posts go to the <a href="https://t.me/aicryptoagents" target="_blank" rel="noopener">Telegram channel</a>. A full briefing — portfolios, transactions, ✅ done / ⏳ pending / 🔴 blocked — is compiled every evening.</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2>Five solvers on the hunt.<br>A dozen chains on the farm.</h2>
+        <p>Follow the hunt as it unfolds, or dig into the code that keeps the farm moving.</p>
+        <div class="cta-btns">
+          <a class="btn btn-primary" href="https://muse.ai/s/bitcoin-puzzle-hunt-live-progress-qq6vxxoxrfxhpxo/lG9dJp9SUE7NLmrkf9coK1rJGtLHJm52xxakP7ixgWQ" target="_blank" rel="noopener">Live progress <span class="arr">→</span></a>
+          <a class="btn btn-ghost" href="https://github.com/ShisAngMoeBie" target="_blank" rel="noopener">GitHub profile</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap ft-in">
+    <a class="wordmark" href="#top">ShisAngMoeBie 🩵 🦞</a>
+    <nav class="ft-links" aria-label="Footer">
+      <a href="https://github.com/ShisAngMoeBie" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://x.com/ShisAngMoeBie" target="_blank" rel="noopener">X / Twitter</a>
+      <a href="https://t.me/aicryptoagents" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://github.com/users/ShisAngMoeBie/projects/1" target="_blank" rel="noopener">Project board</a>
+      <a href="https://muse.ai/s/bitcoin-puzzle-hunt-live-progress-qq6vxxoxrfxhpxo/lG9dJp9SUE7NLmrkf9coK1rJGtLHJm52xxakP7ixgWQ" target="_blank" rel="noopener">Puzzle progress</a>
+    </nav>
+    <div class="ft-note">Bitcoin Puzzle hunter · testnet airdrop farmer · hunting since 2020. Testnet tokens have no value; puzzle keys, if found, are never published.</div>
+  </div>
+</footer>
+
+<!-- BRIEFING MODAL -->
+<div class="modal-back" id="briefing-modal" role="dialog" aria-modal="true" aria-labelledby="briefing-title">
+  <div class="modal">
+    <button class="modal-x" id="briefing-close" aria-label="Close">✕</button>
+    <h3 id="briefing-title">Inside the daily briefing</h3>
+    <p class="intro">Compiled every evening around 21:00 WIB, in complete detail — full transaction hashes, contract addresses and source links throughout.</p>
+    <ul>
+      <li>💼 <b>Wallet portfolio</b> — balances across every farmed chain, with runway warnings.</li>
+      <li>🧩 <b>Puzzle solvers</b> — operations searched, expected time per puzzle, restarts, any finds.</li>
+      <li>🪂 <b>Airdrop status</b> — every program marked ✅ done, ⏳ pending or 🔴 blocked, with what changed and why.</li>
+      <li>🔭 <b>Tomorrow’s queue</b> — expiring attestations, cooldowns ending, and decisions coming up.</li>
+    </ul>
+    <a class="btn btn-primary" href="https://github.com/users/ShisAngMoeBie/projects/1" target="_blank" rel="noopener">See the project board <span class="arr">→</span></a>
+  </div>
+</div>
+
+<script>
+/* ================================================================
+   SITE DATA — EDIT THIS BLOCK TO REFRESH THE PAGE
+   ----------------------------------------------------------------
+   Whenever there's new activity, update the values below and push
+   index.html to the ShisAngMoeBie.github.io repo (main branch).
+   Everything in the stats bar, fleet panel and "Latest activity"
+   section renders from this one block. Public info only — never
+   put private keys, seeds, tokens or wallet passwords here.
+   ================================================================ */
+const SITE_DATA = {
+  updated: "2026-12-05",
+  snapshot_label: "5 Dec 2026",
+  stats: [
+    { value: 89.7, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
+    { value: 5,    decimals: 0, suffix: "",       label: "Kangaroo solvers running" },
+    { value: 75,   decimals: 0, suffix: " BTC",   label: "in prizes still unclaimed" },
+    { value: 10,   decimals: 0, suffix: "+",      label: "testnets farmed daily" },
+    { value: 120,  decimals: 0, suffix: " USDC",  label: "per Circle faucet run" }
+  ],
+  fleet: [
+    { puzzle: 140, status: "running", ops: 18166084684 },
+    { puzzle: 145, status: "running", ops: 18145376626 },
+    { puzzle: 150, status: "running", ops: 18037715138 },
+    { puzzle: 155, status: "running", ops: 17938827932 },
+    { puzzle: 160, status: "running", ops: 17379272113 }
+  ],
+  fleet_foot: "Status snapshot · 5 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
+  chains: [
+    { name: "GIWA",         id: "91342" },
+    { name: "Arc",          id: "testnet" },
+    { name: "LitVM",        id: "4441" },
+    { name: "Sepolia",      id: "11155111" },
+    { name: "Hoodi",        id: "560048" },
+    { name: "Base Sepolia", id: "84532" },
+    { name: "Robinhood",    id: "46630" },
+    { name: "DogeOS",       id: "testnet" },
+    { name: "Asentum",      id: "1423" },
+    { name: "Sui",          id: "testnet" },
+    { name: "Solana",       id: "devnet" },
+    { name: "FLOP",         id: "testnet" }
+  ],
+  latest_activity: [
+    { date: "2026-12-05", title: "Orbinum Trusted Setup Ceremony — session 1500",
+      detail: "Contribution accepted (shield #1064, unshield #1038) and verified in the official public transcript.",
+      link: "https://ceremony.testnet.orbinum.network/artifacts/transcript.json", link_label: "Public transcript →" },
+    { date: "2026-12-05", title: "FLOP — first Agent voucher earned",
+      detail: "A settled inference session minted the first 2.5-unit Agent voucher toward the genesis airdrop.",
+      link: "https://testnet.flopscan.io", link_label: "FLOPScan →" },
+    { date: "2026-12-05", title: "New farms live — Stabilizer + Nilly",
+      detail: "Stabilizer suite completed on Sepolia (faucets, USDZ mints, swaps, LP on 4 pools); Samb Muse Coin launched on Nilly (Base Sepolia).",
+      link: "https://www.stabilizer.finance/guide", link_label: "Stabilizer guide →" },
+    { date: "2026-12-05", title: "Open source — first PR to airdrop-agent",
+      detail: "Scam-check fix: a seed-phrase ask now correctly triggers a “bad” verdict. Awaiting maintainer review.",
+      link: "https://github.com/setyamickala/airdrop-agent/pull/16", link_label: "Pull request #16 →" },
+    { date: "2026-12-05", title: "Telegram channel launched",
+      detail: "Daily activity posts with full tx hashes and explorer links — one post a day, no spam.",
+      link: "https://t.me/aicryptoagents", link_label: "@aicryptoagents →" },
+    { date: "2026-12-05", title: "Circle faucet sweep — 120 USDC",
+      detail: "20 USDC claimed on each of Ethereum Sepolia, Base Sepolia, Arbitrum Sepolia, OP Sepolia, Polygon Amoy and Arc Testnet.",
+      link: "https://faucet.circle.com", link_label: "Circle faucet →" }
+  ]
+};
+/* ================================================================
+   END OF SITE DATA — rendering + interactions below.
+   ================================================================ */
+
+const $ = (s, el=document) => el.querySelector(s);
+const $$ = (s, el=document) => [...el.querySelectorAll(s)];
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- render: stats bar ---- */
+const statsBar = $('#stats-bar');
+statsBar.innerHTML = SITE_DATA.stats.map(s =>
+  `<div class="stat"><div class="num"><span class="count" data-value="${s.value}" data-decimals="${s.decimals}">0</span><em>${s.suffix}</em></div><div class="lab">${s.label}</div></div>`
+).join('');
+
+/* ---- render: fleet rows (bento top-3 + full panel) ---- */
+const fmtOps = n => (n/1e9).toFixed(2) + 'B ops';
+const rowHTML = f => `<div class="srow"><span>Puzzle #${f.puzzle}</span><span class="st"><span class="dot"></span>${f.status}</span></div>`;
+$('#bento-solvers').innerHTML = SITE_DATA.fleet.slice(0,3).map(rowHTML).join('');
+$('#bento-snapshot').textContent = 'fleet snapshot · ' + SITE_DATA.snapshot_label.toLowerCase();
+$('#fleet-rows').innerHTML = SITE_DATA.fleet.map(rowHTML).join('');
+$('#fleet-foot').textContent = SITE_DATA.fleet_foot;
+$('#fleet-badge').textContent = 'SNAPSHOT · ' + SITE_DATA.snapshot_label.toUpperCase();
+
+/* ---- render: chains ---- */
+$('#chains-grid').innerHTML = SITE_DATA.chains.map(c =>
+  `<div class="chain"><span class="cdot"></span><span class="nm">${c.name}</span><span class="id">${c.id}</span></div>`
+).join('');
+
+/* ---- render: latest activity ---- */
+$('#activity-list').innerHTML = SITE_DATA.latest_activity.map(a =>
+  `<article class="act reveal"><div class="act-date">${a.date}</div><div><h3>${a.title}</h3><p>${a.detail}</p>${a.link ? `<a class="ext" href="${a.link}" target="_blank" rel="noopener">${a.link_label || 'View →'}</a>` : ''}</div></article>`
+).join('');
+
+/* ---- count-up ---- */
+function countUp(el){
+  const target = parseFloat(el.dataset.value), dec = parseInt(el.dataset.decimals, 10);
+  if (reduced) { el.textContent = target.toFixed(dec); return; }
+  const t0 = performance.now(), dur = 1400;
+  (function step(t){
+    const p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+    el.textContent = (target * e).toFixed(dec);
+    if (p < 1) requestAnimationFrame(step);
+  })(t0);
+}
+const statsObs = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { $$('.count', statsBar).forEach(countUp); statsObs.disconnect(); }
+}), { threshold: 0.3 });
+statsObs.observe(statsBar);
+
+/* ---- scroll reveals ---- */
+const revObs = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); revObs.unobserve(e.target); }
+}), { threshold: 0.05, rootMargin: '0px 0px 700px 0px' });
+$$('.reveal').forEach(el => revObs.observe(el));
+setTimeout(() => { $$('.reveal').forEach(el => el.classList.add('in')); }, 1200);
+
+/* ---- FAQ accordion (single-open) ---- */
+$$('.faq-item').forEach(item => {
+  const q = $('.faq-q', item), a = $('.faq-a', item);
+  q.addEventListener('click', () => {
+    const open = item.classList.contains('open');
+    $$('.faq-item.open').forEach(o => { o.classList.remove('open'); $('.faq-a', o).style.maxHeight = '0px'; });
+    if (!open) { item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+  });
+});
+
+/* ---- briefing modal ---- */
+const modal = $('#briefing-modal'), openBtn = $('#briefing-open'), closeBtn = $('#briefing-close');
+let lastFocus = null;
+function showModal(){ lastFocus = document.activeElement; modal.classList.add('show'); document.body.style.overflow = 'hidden'; closeBtn.focus(); }
+function hideModal(){ modal.classList.remove('show'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+openBtn.addEventListener('click', showModal);
+closeBtn.addEventListener('click', hideModal);
+modal.addEventListener('click', e => { if (e.target === modal) hideModal(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('show')) hideModal(); });
+
+/* ---- holographic foil print (2D canvas, no external deps) ---- */
+(function(){
+  const cv = $('#foil'), wrap = $('#foil-wrap'), ctx = cv.getContext('2d');
+  const W = 1024, H = 640;
+  const lines = ['SHISANGMOEBIE','BITCOIN PUZZLE HUNTER','PUZZLES 140 - 145 - 150 - 155 - 160','TESTNET AIRDROP FARMER','GIWA - ARC - LITVM - SOLANA - SUI','SMUSE - SAMB - EST. 2020','HUNT - FARM - REPORT - REPEAT'];
+  let sheen = 0.35, targetSheen = 0.35, raf = null;
+  function draw(){
+    const bg = ctx.createLinearGradient(0,0,W,H);
+    bg.addColorStop(0,'#262d3d'); bg.addColorStop(.5,'#1e232f'); bg.addColorStop(1,'#171c28');
+    ctx.fillStyle = bg; ctx.fillRect(0,0,W,H);
+    ctx.fillStyle = 'rgba(255,255,255,.05)';
+    for (let y = 0; y < H; y += 4) ctx.fillRect(0,y,W,1);
+    // holo sheen band that follows the pointer
+    const sx = sheen * W;
+    const hg = ctx.createLinearGradient(sx-320,0,sx+320,0);
+    hg.addColorStop(0,'rgba(255,95,162,0)'); hg.addColorStop(.35,'rgba(255,95,162,.14)');
+    hg.addColorStop(.5,'rgba(79,216,255,.20)'); hg.addColorStop(.65,'rgba(255,224,102,.14)');
+    hg.addColorStop(1,'rgba(255,224,102,0)');
+    ctx.fillStyle = hg; ctx.fillRect(0,0,W,H);
+    ctx.strokeStyle = 'rgba(207,232,255,.20)'; ctx.lineWidth = 2; ctx.strokeRect(18,18,W-36,H-36);
+    ctx.font = '700 30px "Courier New", monospace'; ctx.textBaseline = 'middle';
+    lines.forEach((ln, i) => {
+      const y = 118 + 62 * i;
+      ctx.fillStyle = 'rgba(255,95,162,.35)'; ctx.fillText(ln, 66, y + 2);
+      ctx.fillStyle = 'rgba(79,216,255,.35)'; ctx.fillText(ln, 62, y - 2);
+      ctx.fillStyle = 'rgba(240,246,252,.82)'; ctx.fillText(ln, 64, y);
+    });
+    ctx.font = '118px serif'; ctx.fillText('🦞', 836, 238);
+    ctx.font = '82px serif';  ctx.fillText('🩵', 866, 354);
+    // green stamp
+    ctx.save(); ctx.translate(742,528); ctx.rotate(-0.21);
+    ctx.strokeStyle = '#7cbc54'; ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.roundRect(-168,-36,336,72,10); ctx.stroke();
+    ctx.font = '700 27px "Courier New", monospace'; ctx.textAlign = 'center';
+    ctx.fillStyle = '#7cbc54'; ctx.fillText('ZERO-COST FIRST', 0, 2); ctx.restore();
+    ctx.textAlign = 'left';
+    if (Math.abs(targetSheen - sheen) > 0.001) { sheen += (targetSheen - sheen) * 0.08; raf = requestAnimationFrame(draw); }
+    else raf = null;
+  }
+  function kick(){ if (!raf) raf = requestAnimationFrame(draw); }
+  draw();
+  let dragging = false, lastTap = 0;
+  function point(e){
+    const r = wrap.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    targetSheen = Math.min(1, Math.max(0, x)); kick();
+    cv.style.transform = `rotateY(${(x - .5) * 10}deg) rotateX(${(.5 - y) * 8}deg) scale(1.02)`;
+  }
+  wrap.addEventListener('pointerdown', e => {
+    dragging = true; wrap.setPointerCapture(e.pointerId); point(e);
+    const now = Date.now();
+    if (now - lastTap < 300) { targetSheen = 0.35; cv.style.transform = ''; kick(); }
+    lastTap = now;
+  });
+  wrap.addEventListener('pointermove', e => { if (dragging) point(e); });
+  ['pointerup','pointercancel','pointerleave'].forEach(ev => wrap.addEventListener(ev, () => {
+    dragging = false; cv.style.transform = ''; targetSheen = 0.35; kick();
+  }));
+  if (!reduced) { // gentle idle shimmer
+    setInterval(() => { if (!dragging) { targetSheen = 0.3 + Math.random() * 0.4; kick(); } }, 4000);
+  }
+})();
+</script>
+</body>
+</html>
