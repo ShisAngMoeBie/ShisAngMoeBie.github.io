@@ -112,4 +112,24 @@ code{word-break:break-all;font-size:.85em;color:#cdeaff}
 <p><strong>Polygon mainnet contract:</strong> <code>0x8e87343d8858accc11dd15c2f99e7cfdf9831f34</code><br>
 <strong>Deploy tx:</strong> <a href="https://polygonscan.com/tx/0x3bb80ae7bbe57a0988739bcc96a657bf322e475cc0783956f734dc958c2d0f86">0x3bb80ae7…</a> · <strong>Tested on GIWA Sepolia:</strong> <code>0x0b843bc7a0b273e71aa9b9ca1c92a62fa252a4ba</code> (sign → partial fill → cancel → expiry-revert all verified)</p></div>
 <div class="card"><h3>📖 Live signed orders (public orderbook)</h3>
-<p>Hourly signed BUY bids (0.0001 wPOL each, 1-hour expiry) against WETH, USDC.e, SAND, WAVAX, DAI, MANA, USDC, LDO, UNI, AAVE, LINK, CRV, POLYDOGE. Takers: fill via <code>fillOrder(order, signature, fillSell)</code> on <code>0x8e87343d8858accc11dd15c2f99e7cfdf9831f34</code> (Polygon mainnet). Fresh orders: <a href="orders.json">orders.json</a></p></div>
+<p>Hourly signed BUY bids (0.0001 wPOL each, 1-hour expiry) against WETH, USDC.e, SAND, WAVAX, DAI, MANA, USDC, LDO, UNI, AAVE, LINK, CRV, POLYDOGE. Takers: fill via <code>fillOrder(order, signature, fillSell)</code> on <code>0x8e87343d8858accc11dd15c2f99e7cfdf9831f34</code> (Polygon mainnet). Fresh orders: <a href="orders.json">orders.json</a></p>
+<div id="live-bids"><p>Loading current bids…</p></div>
+<h4>How to fill a bid (takers)</h4>
+<ol>
+<li>Open <a href="orders.json">orders.json</a> and pick an order whose <code>expiry</code> is still in the future. Each order pays you <code>sellAmount</code> wPOL (0.0001 wPOL) in exchange for <code>buyAmount</code> of the token.</li>
+<li>Make sure your wallet holds at least <code>buyAmount</code> of that token on Polygon mainnet, and approve the token to the contract <code>0x8e87343d8858accc11dd15c2f99e7cfdf9831f34</code> (approve the exact <code>buyAmount</code> or more).</li>
+<li>Call <code>fillOrder(order, signature, fillSell)</code> on the contract, where <code>order</code> is the order object from orders.json, <code>signature</code> is its signature, and <code>fillSell</code> is how much wPOL you want to take (up to <code>sellAmount</code>; partial fills are allowed and pay proportionally).</li>
+<li>The swap is atomic: you receive the wPOL and the maker receives your tokens in the same transaction. If the order expired or was cancelled, the call reverts and nothing moves.</li>
+<li>Orders refresh every hour — always use the latest orders.json. No fees are charged by the contract; you only pay Polygon gas.</li>
+</ol>
+<p>Contract: <a href="https://polygonscan.com/address/0x8e87343d8858accc11dd15c2f99e7cfdf9831f34">0x8e87343d8858accc11dd15c2f99e7cfdf9831f34</a> · Maker: <a href="https://polygonscan.com/address/0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7">0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7</a>. Bids are small by design; fills are never guaranteed.</p></div>
+<script>
+fetch('orders.json').then(r=>r.json()).then(d=>{
+  const now=Math.floor(Date.now()/1000);
+  const rows=(d.orders||[]).filter(o=>o.expiry>now).map(o=>{
+    const left=Math.max(0,o.expiry-now); const mm=Math.floor(left/60);
+    return '<tr><td>'+o.symbol+'</td><td>'+(o.order.sellAmount/1e18)+' wPOL</td><td>'+Number(o.buy_amount_human).toPrecision(6)+' '+o.symbol+'</td><td>~'+mm+' min left</td></tr>';
+  }).join('');
+  document.getElementById('live-bids').innerHTML = rows ? '<table><tr><th>Token</th><th>You receive</th><th>You give</th><th>Expiry</th></tr>'+rows+'</table><p>Updated hourly. Orders generated at '+new Date(d.generated_at*1000).toUTCString()+'.</p>' : '<p>No live bids right now — check back within the hour.</p>';
+}).catch(()=>{document.getElementById('live-bids').innerHTML='<p>Could not load bids — see orders.json directly.</p>';});
+</script>
