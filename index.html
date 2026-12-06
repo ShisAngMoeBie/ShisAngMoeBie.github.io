@@ -506,23 +506,23 @@ watching for the next farm …</div>
    put private keys, seeds, tokens or wallet passwords here.
    ================================================================ */
 const SITE_DATA = {
-  updated: "2026-12-05",
-  snapshot_label: "5 Dec 2026",
+  updated: "2026-12-06",
+  snapshot_label: "6 Dec 2026",
   stats: [
-    { value: 91.5, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
+    { value: 95.0, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
     { value: 5,    decimals: 0, suffix: "",       label: "Kangaroo solvers running" },
     { value: 75,   decimals: 0, suffix: " BTC",   label: "in prizes still unclaimed" },
     { value: 10,   decimals: 0, suffix: "+",      label: "testnets farmed daily" },
     { value: 120,  decimals: 0, suffix: " USDC",  label: "per Circle faucet run" }
   ],
   fleet: [
-    { puzzle: 140, status: "running", ops: 18538531426 },
-    { puzzle: 145, status: "running", ops: 18519531154 },
-    { puzzle: 150, status: "running", ops: 18407822298 },
-    { puzzle: 155, status: "running", ops: 18306361288 },
-    { puzzle: 160, status: "running", ops: 17736598693 }
+    { puzzle: 140, status: "running", ops: 19249826190 },
+    { puzzle: 145, status: "running", ops: 19229164018 },
+    { puzzle: 150, status: "running", ops: 19113496807 },
+    { puzzle: 155, status: "running", ops: 19008494358 },
+    { puzzle: 160, status: "running", ops: 18415591098 }
   ],
-  fleet_foot: "Status snapshot · 5 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
+  fleet_foot: "Status snapshot · 6 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
   chains: [
     { name: "GIWA",         id: "91342" },
     { name: "Arc",          id: "testnet" },
@@ -538,6 +538,15 @@ const SITE_DATA = {
     { name: "FLOP",         id: "testnet" }
   ],
   latest_activity: [
+    { date: "2026-12-06", title: "Samb Limit Order V2.1 — live on Polygon mainnet",
+      detail: "Audited signed-order limit orders (no escrow, partial fills, expiry in the signature) at 0x8e87343d…f34, with an hourly public wPOL bid orderbook anyone can fill.",
+      link: "https://shisangmoebie.github.io/SMUSE/", link_label: "Open SMUSE orderbook →" },
+    { date: "2026-12-06", title: "Litoshi Season 0 — 5/5 quests complete",
+      detail: "Samb Litoshi (SLIT) launched on LitVM; launch, buy, sell, invite and chat quests all done for a 2× multiplier, with a daily streak now running.",
+      link: "https://litoshi.xyz/season", link_label: "Litoshi Season 0 →" },
+    { date: "2026-12-06", title: "Writ Fi — first options position written",
+      detail: "A BTC put written on GIWA Sepolia (strike $41,000, 410 test USDC collateral) — settles after expiry on 11 Dec.",
+      link: "https://sepolia-explorer.giwa.io/tx/0x2a2cbdc2a79f983cfe0351218ddffe86506474a8e3c61aa00f7457bace758085", link_label: "View write tx →" },
     { date: "2026-12-06", title: "Samb Launchpad — built with the Ammora SDK",
       detail: "My own launchpad Config #166 on GIWA Sepolia; SAMBL token live on its bonding curve (0xf9EA0D4D…eE72). Built with @ammora-protocol/sdk 0.3.9 for the Ammora Season 2 Builder mission.",
       link: "https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit/tree/main/farming/ammora-launchpad", link_label: "Launchpad code →" },
