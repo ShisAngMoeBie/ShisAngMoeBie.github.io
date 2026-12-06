@@ -107,3 +107,7 @@ code{word-break:break-all;font-size:.85em;color:#cdeaff}
 </div>
 </body>
 </html>
+<div class="card"><h3>📈 Samb Limit Order V2 — signed orders (Polygon mainnet)</h3>
+<p>EIP-712 signed limit orders, 1inch/Kyber style: maker signs once (gasless, no escrow), takers fill partially or fully, expiry enforced on-chain, cancel by order hash. Built for wPOL pairs on Polygon; works for any ERC-20 pair. Sellability (anti-honeypot) simulation required before any token is listed.</p>
+<p><strong>Polygon mainnet contract:</strong> <code>0x613bbe17df2c11717d117279847cab51aeefe1f0</code><br>
+<strong>Deploy tx:</strong> <a href="https://polygonscan.com/tx/0x3bb80ae7bbe57a0988739bcc96a657bf322e475cc0783956f734dc958c2d0f86">0x3bb80ae7…</a> · <strong>Tested on GIWA Sepolia:</strong> <code>0x0b843bc7a0b273e71aa9b9ca1c92a62fa252a4ba</code> (sign → partial fill → cancel → expiry-revert all verified)</p></div>
