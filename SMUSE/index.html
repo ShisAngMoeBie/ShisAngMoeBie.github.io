@@ -80,6 +80,20 @@ code{word-break:break-all;font-size:.85em;color:#cdeaff}
 </table>
 </div>
 
+<h2>📈 Samb Limit Order — 1inch/CoW-style escrow orders</h2>
+<p>Escrow limit orders like MetaMask/1inch/KyberSwap/CoW/Matcha: maker escrows the sell token and sets the price, takers fill (partial fills OK), cancel anytime before expiry. Built and tested end-to-end on GIWA Sepolia; Polygon mainnet deployment prepared (needs POL gas).</p>
+<div class="card">
+<table>
+<tr><th>Contract (GIWA Sepolia)</th><td><a href="https://sepolia-explorer.giwa.io/address/0x872b7f237acb2f6d0e751dcc4473673bf0c40fd5"><code>0x872b7f237acb2f6d0e751dcc4473673bf0c40fd5</code></a></td></tr>
+<tr><th>Deploy tx</th><td><a href="https://sepolia-explorer.giwa.io/tx/0xf502edc3c79b2e704e38e557f0fae0885761f341d51fd3a7077d16b22e5dab32">0xf502edc3…b32</a></td></tr>
+<tr><th>Test: create</th><td><a href="https://sepolia-explorer.giwa.io/tx/0xec65434919fc66862d354bc73ea776ab1c49e207f50833548cdd38f369981dac">sell 10 SMUSE for 5 USDC</a></td></tr>
+<tr><th>Test: partial fill</th><td><a href="https://sepolia-explorer.giwa.io/tx/0x0b42450f440f15ee860fa12cc930c3ec0ef300c2b9bfe18a1c987b246405b3f9">4 SMUSE filled, 2 USDC paid</a></td></tr>
+<tr><th>Test: cancel</th><td><a href="https://sepolia-explorer.giwa.io/tx/0x280cedd7c04314966a4c4dbe50d9e98fc0a36bf4980e1a80739a31e93bb013e4">remainder refunded</a></td></tr>
+<tr><th>How it works</th><td><code>createOrder</code> escrows sell token · <code>fillOrder</code> pays proportionally (ceil) · <code>cancelOrder</code> refunds unfilled · expiry enforced on-chain</td></tr>
+<tr><th>Polygon mainnet</th><td>Contract compiled &amp; ready — deploy pending POL gas funding</td></tr>
+</table>
+</div>
+
 <h2>Links</h2>
 <p>
 <a href="https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit">Toolkit on GitHub</a> ·
