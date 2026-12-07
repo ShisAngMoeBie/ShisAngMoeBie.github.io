@@ -506,23 +506,23 @@ watching for the next farm …</div>
    put private keys, seeds, tokens or wallet passwords here.
    ================================================================ */
 const SITE_DATA = {
-  updated: "2026-12-06",
-  snapshot_label: "6 Dec 2026",
+  updated: "2026-12-07",
+  snapshot_label: "7 Dec 2026",
   stats: [
-    { value: 95.0, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
+    { value: 98.5, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
     { value: 5,    decimals: 0, suffix: "",       label: "Kangaroo solvers running" },
     { value: 75,   decimals: 0, suffix: " BTC",   label: "in prizes still unclaimed" },
     { value: 10,   decimals: 0, suffix: "+",      label: "testnets farmed daily" },
     { value: 120,  decimals: 0, suffix: " USDC",  label: "per Circle faucet run" }
   ],
   fleet: [
-    { puzzle: 140, status: "running", ops: 19249826190 },
-    { puzzle: 145, status: "running", ops: 19229164018 },
-    { puzzle: 150, status: "running", ops: 19113496807 },
-    { puzzle: 155, status: "running", ops: 19008494358 },
-    { puzzle: 160, status: "running", ops: 18415591098 }
+    { puzzle: 140, status: "running", ops: 19948638720 },
+    { puzzle: 145, status: "running", ops: 19928112463 },
+    { puzzle: 150, status: "running", ops: 19810766649 },
+    { puzzle: 155, status: "running", ops: 19699842793 },
+    { puzzle: 160, status: "running", ops: 19084788459 }
   ],
-  fleet_foot: "Status snapshot · 6 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
+  fleet_foot: "Status snapshot · 7 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
   chains: [
     { name: "GIWA",         id: "91342" },
     { name: "Arc",          id: "testnet" },
@@ -538,6 +538,15 @@ const SITE_DATA = {
     { name: "FLOP",         id: "testnet" }
   ],
   latest_activity: [
+    { date: "2026-12-07", title: "Samb Limit Order v2.7 — new pricing rules live",
+      detail: "Adopted after a 124/124-test audit: 104 live wPOL bids on Polygon with unit, gap (10% of supply) and trillion tiers, every bid capped at half of market. Contract byte-identical to v2.1 — no redeploy, no re-approval.",
+      link: "https://shisangmoebie.github.io/SMUSE/", link_label: "Open SMUSE orderbook →" },
+    { date: "2026-12-07", title: "QyroLabs — 641.96 QYRO eligible",
+      detail: "My Farcaster wallet qualifies from Base activity (claim TBA in December). A daily TGE watch is on — only links from official @QyroLabsofc will ever count, never a claim fee or seed phrase.",
+      link: "https://qyrolabs.space/eligibility", link_label: "QyroLabs checker →" },
+    { date: "2026-12-07", title: "X sweep — bounties & giveaways flagged",
+      detail: "Mantle Voices bounty ends 8 Dec ($4,000 in $MNT for creators), Lumora giveaway to 20 Dec ($11,000), Motes mindshare to 26 Dec — all free, no NFT mints, no mainnet spend.",
+      link: "https://airdrops.io/mantle/", link_label: "Mantle bounty →" },
     { date: "2026-12-06", title: "Samb Limit Order V2.1 — live on Polygon mainnet",
       detail: "Audited signed-order limit orders (no escrow, partial fills, expiry in the signature) at 0x8e87343d…f34, with an hourly public wPOL bid orderbook anyone can fill.",
       link: "https://shisangmoebie.github.io/SMUSE/", link_label: "Open SMUSE orderbook →" },
@@ -564,16 +573,7 @@ const SITE_DATA = {
       link: "https://testnet.flopscan.io", link_label: "FLOPScan →" },
     { date: "2026-12-05", title: "New farms live — Stabilizer + Nilly",
       detail: "Stabilizer suite completed on Sepolia (faucets, USDZ mints, swaps, LP on 4 pools); Samb Muse Coin launched on Nilly (Base Sepolia).",
-      link: "https://www.stabilizer.finance/guide", link_label: "Stabilizer guide →" },
-    { date: "2026-12-05", title: "Open source — first PR to airdrop-agent",
-      detail: "Scam-check fix: a seed-phrase ask now correctly triggers a “bad” verdict. Awaiting maintainer review.",
-      link: "https://github.com/setyamickala/airdrop-agent/pull/16", link_label: "Pull request #16 →" },
-    { date: "2026-12-05", title: "Telegram channel launched",
-      detail: "Daily activity posts with full tx hashes and explorer links — one post a day, no spam.",
-      link: "https://t.me/aicryptoagents", link_label: "@aicryptoagents →" },
-    { date: "2026-12-05", title: "Circle faucet sweep — 120 USDC",
-      detail: "20 USDC claimed on each of Ethereum Sepolia, Base Sepolia, Arbitrum Sepolia, OP Sepolia, Polygon Amoy and Arc Testnet.",
-      link: "https://faucet.circle.com", link_label: "Circle faucet →" }
+      link: "https://www.stabilizer.finance/guide", link_label: "Stabilizer guide →" }
   ]
 };
 /* ================================================================
