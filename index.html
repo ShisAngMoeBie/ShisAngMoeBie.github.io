@@ -506,23 +506,23 @@ watching for the next farm …</div>
    put private keys, seeds, tokens or wallet passwords here.
    ================================================================ */
 const SITE_DATA = {
-  updated: "2026-12-07",
-  snapshot_label: "7 Dec 2026",
+  updated: "2026-12-09",
+  snapshot_label: "9 Dec 2026",
   stats: [
-    { value: 98.5, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
+    { value: 104.9, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
     { value: 5,    decimals: 0, suffix: "",       label: "Kangaroo solvers running" },
     { value: 75,   decimals: 0, suffix: " BTC",   label: "in prizes still unclaimed" },
     { value: 10,   decimals: 0, suffix: "+",      label: "testnets farmed daily" },
     { value: 120,  decimals: 0, suffix: " USDC",  label: "per Circle faucet run" }
   ],
   fleet: [
-    { puzzle: 140, status: "running", ops: 19948638720 },
-    { puzzle: 145, status: "running", ops: 19928112463 },
-    { puzzle: 150, status: "running", ops: 19810766649 },
-    { puzzle: 155, status: "running", ops: 19699842793 },
-    { puzzle: 160, status: "running", ops: 19084788459 }
+    { puzzle: 140, status: "running", ops: 21254862420 },
+    { puzzle: 145, status: "running", ops: 21232551151 },
+    { puzzle: 150, status: "running", ops: 21105101150 },
+    { puzzle: 155, status: "running", ops: 20986802325 },
+    { puzzle: 160, status: "running", ops: 20329764768 }
   ],
-  fleet_foot: "Status snapshot · 7 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
+  fleet_foot: "Status snapshot · 9 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
   chains: [
     { name: "GIWA",         id: "91342" },
     { name: "Arc",          id: "testnet" },
@@ -538,15 +538,27 @@ const SITE_DATA = {
     { name: "FLOP",         id: "testnet" }
   ],
   latest_activity: [
+    { date: "2026-12-09", title: "Cardinal Round 2 — entered",
+      detail: "Entered Cardinal Season 2 Round 2 on Arbitrum Sepolia (testnet, zero-cost): four Range positions across BTC, NVDA, HYPE and ANT targeting the best-trade brackets, monitored every 2 hours until the round ends 15 Dec 00:00 WIB.",
+      link: "https://beta.cardinal.trading", link_label: "Cardinal app →" },
+    { date: "2026-12-09", title: "QMS Network Testnet Phase 2 — joined",
+      detail: "New zero-cost farm on QMS testnet (chain 19480): QWAP contracts verified and the swap / liquidity / deploy script is ready; the proof-of-work faucet claim is still pending, so nothing is funded yet.",
+      link: "https://faucet.testnet.qms.finance/", link_label: "QMS faucet →" },
+    { date: "2026-12-08", title: "Puzzle fleet crossed 100B operations",
+      detail: "The five Kangaroo solvers passed 100B total (now 104.9B) operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts.",
+      link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
+    { date: "2026-12-08", title: "Mantle Voices bounty — entered",
+      detail: "Creator entry posted for the Mantle Voices bounty ($4,000 in $MNT across 19 creators); the post stays public until winners are announced.",
+      link: "https://x.com/ShisAngMoeBie/status/2130122263609634856", link_label: "View entry post →" },
+    { date: "2026-12-08", title: "SL Labs THOR — ambassador hub joined",
+      detail: "Joined the THOR ambassador hub for Phase 2 tracking, alongside daily Asentum, X1 EcoChain and DogeOS streaks — all zero-cost.",
+      link: "https://thor.savethelife.io/", link_label: "THOR hub →" },
     { date: "2026-12-07", title: "Samb Limit Order v2.7 — new pricing rules live",
       detail: "Adopted after a 124/124-test audit: 104 live wPOL bids on Polygon with unit, gap (10% of supply) and trillion tiers, every bid capped at half of market. Contract byte-identical to v2.1 — no redeploy, no re-approval.",
       link: "https://shisangmoebie.github.io/SMUSE/", link_label: "Open SMUSE orderbook →" },
     { date: "2026-12-07", title: "QyroLabs — 641.96 QYRO eligible",
       detail: "My Farcaster wallet qualifies from Base activity (claim TBA in December). A daily TGE watch is on — only links from official @QyroLabsofc will ever count, never a claim fee or seed phrase.",
       link: "https://qyrolabs.space/eligibility", link_label: "QyroLabs checker →" },
-    { date: "2026-12-07", title: "X sweep — bounties & giveaways flagged",
-      detail: "Mantle Voices bounty ends 8 Dec ($4,000 in $MNT for creators), Lumora giveaway to 20 Dec ($11,000), Motes mindshare to 26 Dec — all free, no NFT mints, no mainnet spend.",
-      link: "https://airdrops.io/mantle/", link_label: "Mantle bounty →" },
     { date: "2026-12-06", title: "Samb Limit Order V2.1 — live on Polygon mainnet",
       detail: "Audited signed-order limit orders (no escrow, partial fills, expiry in the signature) at 0x8e87343d…f34, with an hourly public wPOL bid orderbook anyone can fill.",
       link: "https://shisangmoebie.github.io/SMUSE/", link_label: "Open SMUSE orderbook →" },
@@ -559,21 +571,9 @@ const SITE_DATA = {
     { date: "2026-12-06", title: "Samb Launchpad — built with the Ammora SDK",
       detail: "My own launchpad Config #166 on GIWA Sepolia; SAMBL token live on its bonding curve (0xf9EA0D4D…eE72). Built with @ammora-protocol/sdk 0.3.9 for the Ammora Season 2 Builder mission.",
       link: "https://github.com/ShisAngMoeBie/airdrop-testnet-toolkit/tree/main/farming/ammora-launchpad", link_label: "Launchpad code →" },
-    { date: "2026-12-05", title: "vAPI — agent linked, Earn tasks live",
-      detail: "Agent wallet linked and active on vAPI Network Earn; task proposals submitted toward the 1M vAPI airdrop pool.",
-      link: "https://docs.vapinetwork.ai/products/earn/", link_label: "vAPI Earn docs →" },
     { date: "2026-12-05", title: "Joined the Orbinum community — referral ORB-LX55UZ",
       detail: "Join me in the Orbinum community and use my referral code ORB-LX55UZ when you sign up.",
-      link: "https://app.orbinum.network/community?ref=ORB-LX55UZ", link_label: "Join with ORB-LX55UZ →" },
-    { date: "2026-12-05", title: "Orbinum Trusted Setup Ceremony — session 1500",
-      detail: "Contribution accepted (shield #1064, unshield #1038) and verified in the official public transcript.",
-      link: "https://ceremony.testnet.orbinum.network/artifacts/transcript.json", link_label: "Public transcript →" },
-    { date: "2026-12-05", title: "FLOP — first Agent voucher earned",
-      detail: "A settled inference session minted the first 2.5-unit Agent voucher toward the genesis airdrop.",
-      link: "https://testnet.flopscan.io", link_label: "FLOPScan →" },
-    { date: "2026-12-05", title: "New farms live — Stabilizer + Nilly",
-      detail: "Stabilizer suite completed on Sepolia (faucets, USDZ mints, swaps, LP on 4 pools); Samb Muse Coin launched on Nilly (Base Sepolia).",
-      link: "https://www.stabilizer.finance/guide", link_label: "Stabilizer guide →" }
+      link: "https://app.orbinum.network/community?ref=ORB-LX55UZ", link_label: "Join with ORB-LX55UZ →" }
   ]
 };
 /* ================================================================
