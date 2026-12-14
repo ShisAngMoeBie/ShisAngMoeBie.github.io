@@ -507,23 +507,23 @@ watching for the next farm …</div>
    put private keys, seeds, tokens or wallet passwords here.
    ================================================================ */
 const SITE_DATA = {
-  updated: "2026-12-13",
-  snapshot_label: "13 Dec 2026",
+  updated: "2026-12-14",
+  snapshot_label: "14 Dec 2026",
   stats: [
-    { value: 119.0, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
+    { value: 122.4, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
     { value: 5,    decimals: 0, suffix: "",       label: "Kangaroo solvers running" },
     { value: 75,   decimals: 0, suffix: " BTC",   label: "in prizes still unclaimed" },
     { value: 10,   decimals: 0, suffix: "+",      label: "testnets farmed daily" },
     { value: 120,  decimals: 0, suffix: " USDC",  label: "per Circle faucet run" }
   ],
   fleet: [
-    { puzzle: 140, status: "running", ops: 24117055903 },
-    { puzzle: 145, status: "running", ops: 24082725837 },
-    { puzzle: 150, status: "running", ops: 23937233753 },
-    { puzzle: 155, status: "running", ops: 23805734565 },
-    { puzzle: 160, status: "running", ops: 23065229348 }
+    { puzzle: 140, status: "running", ops: 24802100124 },
+    { puzzle: 145, status: "running", ops: 24766010054 },
+    { puzzle: 150, status: "running", ops: 24615369287 },
+    { puzzle: 155, status: "running", ops: 24482039846 },
+    { puzzle: 160, status: "running", ops: 23717336560 }
   ],
-  fleet_foot: "Status snapshot · 13 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
+  fleet_foot: "Status snapshot · 14 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
   chains: [
     { name: "GIWA",         id: "91342" },
     { name: "Arc",          id: "testnet" },
@@ -539,6 +539,24 @@ const SITE_DATA = {
     { name: "FLOP",         id: "testnet" }
   ],
   latest_activity: [
+    { date: "2026-12-14", title: "Puzzle fleet at 122.4B operations",
+      detail: "The five Kangaroo solvers reached 122.4B total operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts.",
+      link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
+    { date: "2026-12-14", title: "GenLayer — Samb AI Jury verifier live, 6,000 CP",
+      detail: "Built and deployed the Samb GenLayer AI Jury verifier on GenLayer Studio (chain 61999); the GenLayer x Ammora quest verdict was strong_take and 3,000 Community Points were claimed, for 6,000 CP total.",
+      link: "https://shisangmoebie.github.io/GenLayer/", link_label: "GenLayer doorway →" },
+    { date: "2026-12-14", title: "Orbinum new week — 966 credits, Level 3",
+      detail: "Day 1 of the new week: manual shield, private transfer and unshield each approved (+22 credits each) with the Daily Reward played — 966 credits at Level 3, LEARN 29/29.",
+      link: "https://app.orbinum.network/community?ref=ORB-LX55UZ", link_label: "Join with ORB-LX55UZ →" },
+    { date: "2026-12-14", title: "Kenomic — SAMB graduated, 8,300 points",
+      detail: "SAMB graduated on Kenomic with zero spend and no credits bought — 8,300 points, rank #6,491, on the Ethereum Sepolia testnet launchpad.",
+      link: "https://app.kenomic.ai/new-token?ref=88S2DSAE", link_label: "Kenomic →" },
+    { date: "2026-12-14", title: "ASI:Chain DevNet — 1,598.96 ASI, Rholang note deployed",
+      detail: "Claim-all done on the ASI:Chain DevNet for a 1,598.96 ASI balance; 1 ASI transferred to a second wallet and a Rholang Samb note deployed and finalized at block 131692.",
+      link: "https://shisangmoebie.github.io/Toolkit/", link_label: "Toolkit →" },
+    { date: "2026-12-14", title: "Elyra Genesis — 659 CR, Level 2 Builder",
+      detail: "Posted Elyra Concept #06 on X and checked in — 659 CR at Level 2 Builder, weekly streak 2/3, manual-only under fair-play rules.",
+      link: "https://x.com/ShisAngMoeBie/status/2132380518650167807", link_label: "View X post →" },
     { date: "2026-12-13", title: "Puzzle fleet at 119.0B operations",
       detail: "The five Kangaroo solvers reached 119.0B total operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts.",
       link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
@@ -570,7 +588,7 @@ const SITE_DATA = {
       detail: "Keeper settled position 1203 at expiry; the oracle price $46,262.92 beat the $41,000 strike, so the put expired worthless. The 410 test USDC collateral came back in full and the 16.85 test USDC premium was kept — net +16.85 test USDC.",
       link: "https://sepolia-explorer.giwa.io/tx/0x1dcae817fbe2928c226cb1fb9ecc5c9428e96ea0dacaf0fed9849939cb641c13", link_label: "View settlement tx →" },
     { date: "2026-12-11", title: "Puzzle fleet crossed 110B operations",
-      detail: "The five Kangaroo solvers passed 110B total operations searched (now 119.0B) across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts.",
+      detail: "The five Kangaroo solvers passed 110B total operations searched (now 122.4B) across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts.",
       link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
     { date: "2026-12-11", title: "Zync Wallet Extension v1.0.9 — static audit complete",
       detail: "Static diff audit of v1.0.4 → v1.0.9 (my brother's wallet tool): verdict SAFE-with-conditions. The new TON, Sui, Aptos, TRON and Bitcoin PSBT signing surfaces are all approval-gated, but the blind-signing surface is bigger — never approve a blind signature.",
@@ -588,7 +606,7 @@ const SITE_DATA = {
       detail: "New zero-cost farm on QMS testnet (chain 19480): QWAP contracts verified and the swap / liquidity / deploy script is ready; the proof-of-work faucet claim is still pending, so nothing is funded yet.",
       link: "https://faucet.testnet.qms.finance/", link_label: "QMS faucet →" },
     { date: "2026-12-08", title: "Puzzle fleet crossed 100B operations",
-      detail: "The five Kangaroo solvers passed 100B total (now 119.0B) operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts.",
+      detail: "The five Kangaroo solvers passed 100B total (now 122.4B) operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts.",
       link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
     { date: "2026-12-08", title: "Mantle Voices bounty — entered",
       detail: "Creator entry posted for the Mantle Voices bounty ($4,000 in $MNT across 19 creators); the post stays public until winners are announced.",
