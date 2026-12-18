@@ -1,11 +1,11 @@
 {
- "generated_at": 1797575896,
+ "generated_at": 1797577216,
  "contract": "0x8e87343D8858acCC11DD15C2f99e7cfDF9831F34",
  "chain_id": 137,
  "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
  "pricing": "lottery",
  "bid_wpol_each": 0.0001,
- "total_wpol": 0.0090000000008,
+ "total_wpol": 0.0094000000007,
  "overlap": false,
  "max_bid_ratio": "0.5",
  "trillion_rule": "supply-pct",
@@ -14,53 +14,42 @@
  "edge_bps": null,
  "generator": "nfsw_polygon_bid_maker 2.7 (GhostBird lottery audit pass 2026-12-07)",
  "risk": {
-  "orders": 98,
+  "orders": 101,
   "above_market": 0,
-  "below_market": 98,
+  "below_market": 101,
   "wpol_at_risk_if_above_filled": 0.0,
   "above_1000x": 0,
-  "pools_under_1000_wpol": 31,
+  "pools_under_1000_wpol": 30,
   "sell_check_tiers": {
-   "legacy-quote-and-transfer": 7,
+   "legacy-quote-and-transfer": 12,
+   "inconclusive": 1,
    "override": 1,
-   "legacy-pair-origin": 90
+   "legacy-pair-origin": 87
   },
-  "capped_to_below_market": 60,
+  "capped_to_below_market": 59,
   "supply_unknown": 0,
-  "supply_read_onchain": 7,
+  "supply_read_onchain": 13,
   "supply_tiers": {
-   "unit": 80,
+   "unit": 84,
    "gap": 10,
-   "trillion": 8
+   "trillion": 7
   }
  },
  "skipped": [
   {
-   "symbol": "WETH",
+   "symbol": "SPADE",
    "reason": "pair read failed: {\"code\": -32001, \"message\": \"You've reached the usage limit for your current pla"
   },
   {
-   "symbol": "WBTC",
+   "symbol": "GAIA",
    "reason": "pair read failed: {\"code\": -32001, \"message\": \"You've reached the usage limit for your current pla"
   },
   {
-   "symbol": "USDC.E",
+   "symbol": "CULO",
    "reason": "pair read failed: {\"code\": -32001, \"message\": \"You've reached the usage limit for your current pla"
   },
   {
-   "symbol": "SAND",
-   "reason": "pair read failed: {\"code\": -32001, \"message\": \"You've reached the usage limit for your current pla"
-  },
-  {
-   "symbol": "WAVAX",
-   "reason": "pair read failed: {\"code\": -32001, \"message\": \"You've reached the usage limit for your current pla"
-  },
-  {
-   "symbol": "DAI",
-   "reason": "pair read failed: {\"code\": -32001, \"message\": \"You've reached the usage limit for your current pla"
-  },
-  {
-   "symbol": "LUCHOW",
+   "symbol": "PUP",
    "reason": "pair read failed: {\"code\": -32001, \"message\": \"You've reached the usage limit for your current pla"
   },
   {
@@ -70,6 +59,222 @@
  ],
  "orders": [
   {
+   "symbol": "WETH",
+   "order": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619",
+    "sellAmount": 100000000000000,
+    "buyAmount": 100000000000000,
+    "expiry": 1797662425,
+    "salt": 1797576025688882000
+   },
+   "buy_amount_human": 0.0001,
+   "expiry": 1797662425,
+   "pricing": "lottery",
+   "live_raw_per_wpol": 41444457398635.266,
+   "snapshot_dev_bps": 487.6,
+   "bid_vs_market_x": 4.144445739863527e-05,
+   "bid_vs_ref_x": 4.3568895279761506e-05,
+   "capped": false,
+   "supply_tier": "unit",
+   "supply_whole": 82863.83142632726,
+   "supply_source": "onchain",
+   "pool_wpol": 2513570.04412668,
+   "sell_check": "legacy-quote-and-transfer",
+   "edge_bps": null,
+   "order_str": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619",
+    "sellAmount": "100000000000000",
+    "buyAmount": "100000000000000",
+    "expiry": "1797662425",
+    "salt": "1797576025688882000"
+   },
+   "signature": "0x2919b2c9105fad0d8133d4a45cda562ce5a6f3d670e58706b6b044321ff69deb6cfc4c0da43082b43dfe4bff4ace209bf0826f0c01c83db8055da0f31142b8231c"
+  },
+  {
+   "symbol": "WBTC",
+   "order": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x5D49c278340655B56609FdF8976eb0612aF3a0C3",
+    "sellAmount": 100000000000000,
+    "buyAmount": 10000,
+    "expiry": 1797662425,
+    "salt": 1797576025688882001
+   },
+   "buy_amount_human": 0.0001,
+   "expiry": 1797662425,
+   "pricing": "lottery",
+   "live_raw_per_wpol": 112.00289072456538,
+   "snapshot_dev_bps": 2109.03,
+   "bid_vs_market_x": 1.1200289072456538e-06,
+   "bid_vs_ref_x": 1.1200289072456538e-06,
+   "capped": false,
+   "supply_tier": "unit",
+   "supply_whole": 0.23369274,
+   "supply_source": "onchain",
+   "pool_wpol": 3.6874048279310845,
+   "sell_check": "inconclusive",
+   "edge_bps": null,
+   "order_str": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x5D49c278340655B56609FdF8976eb0612aF3a0C3",
+    "sellAmount": "100000000000000",
+    "buyAmount": "10000",
+    "expiry": "1797662425",
+    "salt": "1797576025688882001"
+   },
+   "signature": "0xc1a43c23a8a786a2a52ef0657c0503020588cc854f756a246c4450a0002724e923c436670ff8f042daff020100270ba8ea42b35efa89becd2a6a55ddf8ec1a921b"
+  },
+  {
+   "symbol": "USDC.E",
+   "order": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+    "sellAmount": 100000000000000,
+    "buyAmount": 100,
+    "expiry": 1797662425,
+    "salt": 1797576025688882002
+   },
+   "buy_amount_human": 0.0001,
+   "expiry": 1797662425,
+   "pricing": "lottery",
+   "live_raw_per_wpol": 59348.60339791729,
+   "snapshot_dev_bps": 162.29,
+   "bid_vs_market_x": 0.05934860339791729,
+   "bid_vs_ref_x": 0.060327656686349075,
+   "capped": false,
+   "supply_tier": "unit",
+   "supply_whole": 938566427.399346,
+   "supply_source": "onchain",
+   "pool_wpol": 3972756.648512374,
+   "sell_check": "legacy-quote-and-transfer",
+   "edge_bps": null,
+   "order_str": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+    "sellAmount": "100000000000000",
+    "buyAmount": "100",
+    "expiry": "1797662425",
+    "salt": "1797576025688882002"
+   },
+   "signature": "0x410c8c785ccc65e73b214a16c3e90d153dca472a374a35736d50850381811f9a34f65c6d4169e041b0dd31d96f6a7474a924960997ab42e750ac0631da05e1ea1b"
+  },
+  {
+   "symbol": "SAND",
+   "order": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0xBbba073C31bF03b8ACf7c28EF0738DeCF3695683",
+    "sellAmount": 100000000000000,
+    "buyAmount": 431442221088274,
+    "expiry": 1797662425,
+    "salt": 1797576025688882003
+   },
+   "buy_amount_human": 0.000431442221088274,
+   "expiry": 1797662425,
+   "pricing": "lottery",
+   "live_raw_per_wpol": 2.0944829337411845e+18,
+   "snapshot_dev_bps": 290.78,
+   "bid_vs_market_x": 0.48546081754772186,
+   "bid_vs_ref_x": 0.4999999999999997,
+   "capped": true,
+   "supply_tier": "unit",
+   "supply_whole": 121004804.8382934,
+   "supply_source": "onchain",
+   "pool_wpol": 1015292.4414948077,
+   "sell_check": "legacy-quote-and-transfer",
+   "edge_bps": null,
+   "order_str": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0xBbba073C31bF03b8ACf7c28EF0738DeCF3695683",
+    "sellAmount": "100000000000000",
+    "buyAmount": "431442221088274",
+    "expiry": "1797662425",
+    "salt": "1797576025688882003"
+   },
+   "signature": "0xb4f57d0745da82729e9b9eeebd1b5cf82d5df531719afa732df84457d894d7430ee6efaa3618d7310d472b376c5077b46b78f28fa4d637a8d14eea15b3d8bb131c"
+  },
+  {
+   "symbol": "WAVAX",
+   "order": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x2C89bbc92BD86F8075d1DEcc58C7F4E0107f286b",
+    "sellAmount": 100000000000000,
+    "buyAmount": 100000000000000,
+    "expiry": 1797662425,
+    "salt": 1797576025688882004
+   },
+   "buy_amount_human": 0.0001,
+   "expiry": 1797662425,
+   "pricing": "lottery",
+   "live_raw_per_wpol": 1.5660920444222696e+16,
+   "snapshot_dev_bps": 67.19,
+   "bid_vs_market_x": 0.015660920444222695,
+   "bid_vs_ref_x": 0.015660920444222695,
+   "capped": false,
+   "supply_tier": "unit",
+   "supply_whole": 31202.355361201033,
+   "supply_source": "onchain",
+   "pool_wpol": 56904.7507321897,
+   "sell_check": "legacy-quote-and-transfer",
+   "edge_bps": null,
+   "order_str": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x2C89bbc92BD86F8075d1DEcc58C7F4E0107f286b",
+    "sellAmount": "100000000000000",
+    "buyAmount": "100000000000000",
+    "expiry": "1797662425",
+    "salt": "1797576025688882004"
+   },
+   "signature": "0x0c0e7b7098a8d5679f6d2745d8ebbc1ca196874ddb1f3078d66f5a1ba7ab68e068f66b3dfdac42914c5d65ee25c36ffd4b3bab9a22d4e197b8a813268dc322661b"
+  },
+  {
+   "symbol": "DAI",
+   "order": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x8f3Cf7ad23Cd3CaDbD9735AFf958023239c6A063",
+    "sellAmount": 100000000000000,
+    "buyAmount": 100000000000000,
+    "expiry": 1797662425,
+    "salt": 1797576025688882005
+   },
+   "buy_amount_human": 0.0001,
+   "expiry": 1797662425,
+   "pricing": "lottery",
+   "live_raw_per_wpol": 5.9414569409585416e+16,
+   "snapshot_dev_bps": 442.69,
+   "bid_vs_market_x": 0.059414569409585415,
+   "bid_vs_ref_x": 0.06216664370973705,
+   "capped": false,
+   "supply_tier": "unit",
+   "supply_whole": 447996944.1642068,
+   "supply_source": "onchain",
+   "pool_wpol": 40893.64065288307,
+   "sell_check": "legacy-quote-and-transfer",
+   "edge_bps": null,
+   "order_str": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0x8f3Cf7ad23Cd3CaDbD9735AFf958023239c6A063",
+    "sellAmount": "100000000000000",
+    "buyAmount": "100000000000000",
+    "expiry": "1797662425",
+    "salt": "1797576025688882005"
+   },
+   "signature": "0x708073beb8a8907c8899267fcf627bed4aa830cb40e3319015383be066b7e73e0a4b85c5200423368a1e8c266bd313b6acc6b0a1de4a4358dffb71fe48f740c01b"
+  },
+  {
    "symbol": "MANA",
    "order": {
     "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
@@ -77,11 +282,11 @@
     "buyToken": "0xA1c57f48F0Deb89f569dFbE6E2B7f46D33606fD4",
     "sellAmount": 100000000000000,
     "buyAmount": 242876583540351,
-    "expiry": 1797660980,
-    "salt": 1797574580400619006
+    "expiry": 1797662425,
+    "salt": 1797576025688882006
    },
    "buy_amount_human": 0.000242876583540351,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.205384321484157e+18,
    "snapshot_dev_bps": 74.1,
@@ -100,10 +305,10 @@
     "buyToken": "0xA1c57f48F0Deb89f569dFbE6E2B7f46D33606fD4",
     "sellAmount": "100000000000000",
     "buyAmount": "242876583540351",
-    "expiry": "1797660980",
-    "salt": "1797574580400619006"
+    "expiry": "1797662425",
+    "salt": "1797576025688882006"
    },
-   "signature": "0x80374799edb7fdbf4a8f8ff2546fa88ef5d719ebc8d40d76d98e0ff6f8d9f87c78a642f62164e4c8577424cf09ed29cf598fd746d2a999a0023b194e0f64ec0e1c"
+   "signature": "0x4156eea30441c8a53ccc5ec94d2da86ed70245d0027136b3ad7250fe4bcb1dfa534f680f4eeb94cfea9ffbe7c57eb307ba9fcb209ad54011d4a1c70abe7594791c"
   },
   {
    "symbol": "USDC",
@@ -113,11 +318,11 @@
     "buyToken": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
     "sellAmount": 100000000000000,
     "buyAmount": 100,
-    "expiry": 1797660980,
-    "salt": 1797574580400619007
+    "expiry": 1797662425,
+    "salt": 1797576025688882007
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 59291.48296753403,
    "snapshot_dev_bps": 83.64,
@@ -125,7 +330,7 @@
    "bid_vs_ref_x": 0.05979158313951451,
    "capped": false,
    "supply_tier": "unit",
-   "supply_whole": 597688648.181956,
+   "supply_whole": 597585708.967493,
    "supply_source": "onchain",
    "pool_wpol": 9196.61136319658,
    "sell_check": "legacy-quote-and-transfer",
@@ -136,10 +341,10 @@
     "buyToken": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
     "sellAmount": "100000000000000",
     "buyAmount": "100",
-    "expiry": "1797660980",
-    "salt": "1797574580400619007"
+    "expiry": "1797662425",
+    "salt": "1797576025688882007"
    },
-   "signature": "0x6ff877f3b27a87932512f089f0be591fb6b1ea21587c0a0ac3fe7d66101e524441744e7d49ad30311a49bcd4a5d7d659e9ed6d90ade5b9f18807540d4412b95a1c"
+   "signature": "0xaea97a98cf232c4c8f8473bf4c5bcb7990e3f75c51239d7e18779d1a673ec38b03af92b424d7856b66f6f489954230c0f1fd76049e666bdf9a20dca603a55f4c1c"
   },
   {
    "symbol": "LDO",
@@ -149,11 +354,11 @@
     "buyToken": "0xC3C7d422809852031b44ab29EEC9F1EfF2A58756",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619008
+    "expiry": 1797662425,
+    "salt": 1797576025688882008
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.908941594274151e+17,
    "snapshot_dev_bps": 585.64,
@@ -172,10 +377,10 @@
     "buyToken": "0xC3C7d422809852031b44ab29EEC9F1EfF2A58756",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619008"
+    "expiry": "1797662425",
+    "salt": "1797576025688882008"
    },
-   "signature": "0xd37e2193f846367627b92b9df40bb9581e4916f73ac3f5be0cb4147fde08e9470e1d6125395b05beabab967c1e980a32ac260a88e1d64250c902497f7c5f8d211b"
+   "signature": "0xf8ba72d14100263e47658d05bdf94bb3a0fd2d6c6c07dea46ac342616428b9fd2e5cbe3000c625466f8e7cfc46f55ab85bd29873ad21282afdbd2c9329fb0b7f1b"
   },
   {
    "symbol": "UNI",
@@ -185,11 +390,11 @@
     "buyToken": "0xb33EaAd8d922B1083446DC23f610c2567fB5180f",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619009
+    "expiry": 1797662425,
+    "salt": 1797576025688882009
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.4834846038450246e+16,
    "snapshot_dev_bps": 402.32,
@@ -208,10 +413,10 @@
     "buyToken": "0xb33EaAd8d922B1083446DC23f610c2567fB5180f",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619009"
+    "expiry": "1797662425",
+    "salt": "1797576025688882009"
    },
-   "signature": "0x9c03d2ad9bc216aca8446cd1b89ab8737aab076548340afd460bc369e74c15931cd7ad8a9292554c044435226b23a1924c6c2cc0a63053faf1c5f73f476308681b"
+   "signature": "0x62161fbaf922b72f904d9922f9905d709166f57accb8cac5973774fb2222024f662d4ae77502ffe1a127007aa3062afe041f567da4d7d1ec358bca0278396bac1c"
   },
   {
    "symbol": "AAVE",
@@ -221,11 +426,11 @@
     "buyToken": "0xD6DF932A45C0f255f85145f286eA0b292B21C90B",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619010
+    "expiry": 1797662425,
+    "salt": 1797576025688882010
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 646056560184048.9,
    "snapshot_dev_bps": 1301.5,
@@ -244,10 +449,10 @@
     "buyToken": "0xD6DF932A45C0f255f85145f286eA0b292B21C90B",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619010"
+    "expiry": "1797662425",
+    "salt": "1797576025688882010"
    },
-   "signature": "0x6107651e316d828f9e2b3e02bd04a80be11d97e795423853a99647e83eb32c55606d1b0f951f69eaba9d858bbe9ea0dd7e7eb4b2d3a863cb39c1e86d289f6c3a1c"
+   "signature": "0xc2c8764fde1e80ec7fc7488fd81406c811f33de8377ccd9f0a24bec77396b9146e1b185cc10d33716a32dfae490f9aef28ceb205e367d682881b1886fc6886b91c"
   },
   {
    "symbol": "LINK",
@@ -257,21 +462,21 @@
     "buyToken": "0x53E0bca35eC356BD5ddDFebbD1Fc0fD03FaBad39",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619011
+    "expiry": 1797662425,
+    "salt": 1797576025688882011
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
-   "live_raw_per_wpol": 7910086621831631.0,
-   "snapshot_dev_bps": 308.05,
-   "bid_vs_market_x": 0.007910086621831632,
+   "live_raw_per_wpol": 7895938252329685.0,
+   "snapshot_dev_bps": 325.38,
+   "bid_vs_market_x": 0.007895938252329685,
    "bid_vs_ref_x": 0.008161500410683262,
    "capped": false,
    "supply_tier": "unit",
    "supply_whole": 1139514.9516519902,
    "supply_source": "onchain",
-   "pool_wpol": 1952.6440269688383,
+   "pool_wpol": 1954.3952975223879,
    "sell_check": "legacy-quote-and-transfer",
    "edge_bps": null,
    "order_str": {
@@ -280,10 +485,10 @@
     "buyToken": "0x53E0bca35eC356BD5ddDFebbD1Fc0fD03FaBad39",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619011"
+    "expiry": "1797662425",
+    "salt": "1797576025688882011"
    },
-   "signature": "0xc72e3491d7ee548f6bc356351162926a0f5f3690529d73ad6e5181b1bd8b4267329e8fac07b43fec931ffdcb0e974c2d4fd7948f216304cb26cb78135530079f1c"
+   "signature": "0xea873d2b1bcf2c572ef65f3ca8246a2e36133b71a003595dcfbc6ea834b1f9fb15d5b083247c01752f7570ffe318ffa8fef8456afdd53e7b3559c776e02b9eb81c"
   },
   {
    "symbol": "CRV",
@@ -293,11 +498,11 @@
     "buyToken": "0x172370d5Cd63279eFa6d502DAB29171933a610AF",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619012
+    "expiry": 1797662425,
+    "salt": 1797576025688882012
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 4.5647735021484915e+17,
    "snapshot_dev_bps": 509.28,
@@ -316,10 +521,10 @@
     "buyToken": "0x172370d5Cd63279eFa6d502DAB29171933a610AF",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619012"
+    "expiry": "1797662425",
+    "salt": "1797576025688882012"
    },
-   "signature": "0xe988625e1f2bad6257046fe1c6c76aa72af26ed6217dc53952ad3ec7f8ea8cd1762c41c8157a10dacbd3db4e530d6c4452c3c20944f7a8203ff957960f9dce431c"
+   "signature": "0xae3226b34e92ee0c2cbe66ef79c4939a608ea10bfc3a5e0fd748573fbe21a37518233f73de15ff477f5770b3968b935c9dc0f8b8ef63faa6504076f473b4992f1b"
   },
   {
    "symbol": "POLYDOGE",
@@ -329,11 +534,11 @@
     "buyToken": "0x8A953CfE442c5E8855cc6c61b1293FA648BAE472",
     "sellAmount": 100000,
     "buyAmount": 8550533669953620000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619013
+    "expiry": 1797662425,
+    "salt": 1797576025688882013
    },
    "buy_amount_human": 8.55053366995362,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery-trillion",
    "live_raw_per_wpol": 4.760111441657139e+26,
    "snapshot_dev_bps": 1258.76,
@@ -352,10 +557,10 @@
     "buyToken": "0x8A953CfE442c5E8855cc6c61b1293FA648BAE472",
     "sellAmount": "100000",
     "buyAmount": "8550533669953620000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619013"
+    "expiry": "1797662425",
+    "salt": "1797576025688882013"
    },
-   "signature": "0xee1fb01f1df59ba458076b52f3e51261ad684e23f2e8681f5f772d43d6a778f50abc36a6fb24df269bfd49c96694089018c4b149f46acfe4d01ca257e488bf801b"
+   "signature": "0x9a60e28d4d8e7dd7185e132b789d0c0906a29cc1bba52f1055226b82978e9d8506b8b861c7d870ec2e37257e999662f398f768333ddcfc05df69f852132351151c"
   },
   {
    "symbol": "KOM",
@@ -365,11 +570,11 @@
     "buyToken": "0xC004e2318722EA2b15499D6375905d75Ee5390B8",
     "sellAmount": 100000000000000,
     "buyAmount": 74976997,
-    "expiry": 1797660980,
-    "salt": 1797574580400619014
+    "expiry": 1797662425,
+    "salt": 1797576025688882014
    },
    "buy_amount_human": 0.74976997,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 372296224434.7402,
    "snapshot_dev_bps": 69.05,
@@ -388,10 +593,10 @@
     "buyToken": "0xC004e2318722EA2b15499D6375905d75Ee5390B8",
     "sellAmount": "100000000000000",
     "buyAmount": "74976997",
-    "expiry": "1797660980",
-    "salt": "1797574580400619014"
+    "expiry": "1797662425",
+    "salt": "1797576025688882014"
    },
-   "signature": "0x9d86ffdd196cb20b632a1db5cad2861060636e07e753764e068c00c330b257cf18f2ce6fa30433fd0ec80e67395cffd51e647ed49d6654513a60900edfe484e01b"
+   "signature": "0xadbc18839673408b62f30b9c9da925c892e21c5bdf85401fd93fbd99bdaed84a35a3d0ef217fc917772c7c1719b62cad2238eb9e110758a0d13adc02e561a6c01b"
   },
   {
    "symbol": "PGEN",
@@ -401,11 +606,11 @@
     "buyToken": "0x01d35cbC2070a3B76693Ce2b6364Eae24eb88591",
     "sellAmount": 100000000000000,
     "buyAmount": 1328508327000973222,
-    "expiry": 1797660980,
-    "salt": 1797574580400619015
+    "expiry": 1797662425,
+    "salt": 1797576025688882015
    },
    "buy_amount_human": 1.3285083270009732,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 6.515513548937473e+21,
    "snapshot_dev_bps": 191.23,
@@ -424,10 +629,10 @@
     "buyToken": "0x01d35cbC2070a3B76693Ce2b6364Eae24eb88591",
     "sellAmount": "100000000000000",
     "buyAmount": "1328508327000973222",
-    "expiry": "1797660980",
-    "salt": "1797574580400619015"
+    "expiry": "1797662425",
+    "salt": "1797576025688882015"
    },
-   "signature": "0xc450a96ddef50cd6378b78c059e4cb2019a4e812627816e7e5c1ab32744cd69a071ec4b11a64ddd8db3c994e7129683e94e9e8519d4708796dfb9662f36cc06f1b"
+   "signature": "0x74f861001596a9f9331f82bb0efe4a097077478b04aca6a3c0776fcd3428057e75a09e82f7dd371619177896744683e3083ee53abb1d9adbb628f10c5d3b44751b"
   },
   {
    "symbol": "SPEPE",
@@ -437,11 +642,11 @@
     "buyToken": "0xfcA466F2fA8E667a517C9C6cfa99Cf985be5d9B1",
     "sellAmount": 100000000000000,
     "buyAmount": 6969111690820000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619016
+    "expiry": 1797662425,
+    "salt": 1797576025688882016
    },
    "buy_amount_human": 6969111.69082,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.2649305896010149e+25,
    "snapshot_dev_bps": 0.0,
@@ -460,10 +665,10 @@
     "buyToken": "0xfcA466F2fA8E667a517C9C6cfa99Cf985be5d9B1",
     "sellAmount": "100000000000000",
     "buyAmount": "6969111690820000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619016"
+    "expiry": "1797662425",
+    "salt": "1797576025688882016"
    },
-   "signature": "0x2bcd9a43a9e557384d42a0ab845536d35d0ac9775bff9111b33958e2906bb389110cf709df26bd1341a0abbb6db09ffbad28eb21f606c2ab9bd49a628611f80f1b"
+   "signature": "0x8386afcb3970b5370c5412da07a96884ea47c8ad90d5f538a0361e7ebe6fc06a1c6e1e4081d5637e286aec3c29df251529d9b1f7e862f4eed8f620ecb17093801b"
   },
   {
    "symbol": "AMUSDC",
@@ -473,11 +678,11 @@
     "buyToken": "0x1a13F4Ca1d028320A707D99520AbFefca3998b7F",
     "sellAmount": 100000000000000,
     "buyAmount": 100,
-    "expiry": 1797660980,
-    "salt": 1797574580400619017
+    "expiry": 1797662425,
+    "salt": 1797576025688882017
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 59893.957126727444,
    "snapshot_dev_bps": 910.54,
@@ -496,10 +701,10 @@
     "buyToken": "0x1a13F4Ca1d028320A707D99520AbFefca3998b7F",
     "sellAmount": "100000000000000",
     "buyAmount": "100",
-    "expiry": "1797660980",
-    "salt": "1797574580400619017"
+    "expiry": "1797662425",
+    "salt": "1797576025688882017"
    },
-   "signature": "0x4cd558d4cc38e3db923f714aab9c9607378f06f1860185626db3147e5dc4078b687e00bb2a97a9f30697f451274223f008d1a107f82e49065b8f1bb48c7301221c"
+   "signature": "0x806ec7dd158748bd1e84fef8918328a65ae22d88eda1c04007d792200b10d54e20c8bf2215e182adfb8b68543e5de66730636f2135e9cc49ffebc2ba219b8e791c"
   },
   {
    "symbol": "E8",
@@ -509,11 +714,11 @@
     "buyToken": "0x08e175A1eac9744a0F1cCaeb8F669af6a2BDa3Ce",
     "sellAmount": 100000,
     "buyAmount": 1000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619018
+    "expiry": 1797662425,
+    "salt": 1797576025688882018
    },
    "buy_amount_human": 1.0,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery-trillion",
    "live_raw_per_wpol": 8.417236901610078e+16,
    "snapshot_dev_bps": 33.64,
@@ -532,10 +737,10 @@
     "buyToken": "0x08e175A1eac9744a0F1cCaeb8F669af6a2BDa3Ce",
     "sellAmount": "100000",
     "buyAmount": "1000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619018"
+    "expiry": "1797662425",
+    "salt": "1797576025688882018"
    },
-   "signature": "0x9c33fadbeab8e1564f9ee2c62fca8bce72a7140807d60ec752e5f702d2110b4e7c338b9e14963e5c8205edbb91392a225c8c598032949c0adae8f3b644e6af891b"
+   "signature": "0x83eefa38497e6572683594cdd82fab22fcd388f5978ed58cdb0ca0bf5ad5ddef18d012059322e0b82ec095fd5b5523fb58a534fa4acc38312e71f99ad03a93d11b"
   },
   {
    "symbol": "EXO",
@@ -545,11 +750,11 @@
     "buyToken": "0xbd8005612124DC30601E22D8B5d188A89767c640",
     "sellAmount": 100000000000000,
     "buyAmount": 120000000000000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619019
+    "expiry": 1797662425,
+    "salt": 1797576025688882019
    },
    "buy_amount_human": 120000.0,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 7.388686039034745e+20,
    "snapshot_dev_bps": 102.01,
@@ -568,10 +773,10 @@
     "buyToken": "0xbd8005612124DC30601E22D8B5d188A89767c640",
     "sellAmount": "100000000000000",
     "buyAmount": "120000000000000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619019"
+    "expiry": "1797662425",
+    "salt": "1797576025688882019"
    },
-   "signature": "0x1d240971d2e567092c16a8119c987f2046062169822b6cfc30ebcd17fa3dd82f7b4e04103c282f473f639e8d89c172c035eb513d104cda5ee78486138fbe181b1c"
+   "signature": "0x484f8ebb8161c9dbefc0bc4d603338ab55748a5d37b1ce14f288d019ab7f86c87d553aaa2305be01c7ebca03c98b5fbd016deeb6ef4535b41e039bd2a9ae15fe1b"
   },
   {
    "symbol": "ADDY",
@@ -581,11 +786,11 @@
     "buyToken": "0xc3FdbadC7c795EF1D6Ba111e06fF8F16A20Ea539",
     "sellAmount": 100000000000000,
     "buyAmount": 2302684858001751,
-    "expiry": 1797660980,
-    "salt": 1797574580400619020
+    "expiry": 1797662425,
+    "salt": 1797576025688882020
    },
    "buy_amount_human": 0.002302684858001751,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.1089461431856226e+19,
    "snapshot_dev_bps": 368.23,
@@ -604,10 +809,10 @@
     "buyToken": "0xc3FdbadC7c795EF1D6Ba111e06fF8F16A20Ea539",
     "sellAmount": "100000000000000",
     "buyAmount": "2302684858001751",
-    "expiry": "1797660980",
-    "salt": "1797574580400619020"
+    "expiry": "1797662425",
+    "salt": "1797576025688882020"
    },
-   "signature": "0x639c0402be0deff17fc4f9775e4b371db051f68339b514b1767f9c96fb45f6b47f81f89f7b530b140e6d3b8eb38fa66599ede3cdf098a3a560f33d0e6ead79141c"
+   "signature": "0xfb266eba435c48a03ca8f4954d66820c28bc837a80f91e8443cf6b937edbb859641c5ded4934760013c56baf1dbfdc0950505bc492902948a494d8d2466aa2671c"
   },
   {
    "symbol": "AURORA",
@@ -617,11 +822,11 @@
     "buyToken": "0x0c8C8Ae8bc3a69dC8482C01CEacfB588bb516B01",
     "sellAmount": 100000000000000,
     "buyAmount": 18408670791388412,
-    "expiry": 1797660980,
-    "salt": 1797574580400619021
+    "expiry": 1797662425,
+    "salt": 1797576025688882021
    },
    "buy_amount_human": 0.01840867079138841,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 8.892918932497598e+19,
    "snapshot_dev_bps": 338.34,
@@ -640,10 +845,10 @@
     "buyToken": "0x0c8C8Ae8bc3a69dC8482C01CEacfB588bb516B01",
     "sellAmount": "100000000000000",
     "buyAmount": "18408670791388412",
-    "expiry": "1797660980",
-    "salt": "1797574580400619021"
+    "expiry": "1797662425",
+    "salt": "1797576025688882021"
    },
-   "signature": "0x4b49688d5d072eb7d4dedb3d55f8d0f18d09c331dcfdd32014acb87134a34f8811f0550a62aa82f563412594d3cf5c4805fafb6b0e096ed4a17a754011cc45a61c"
+   "signature": "0xa1f9f18571aaec84b276892487c30b6d934f9ffc489fbf19e81230114b51e5b9040ba8eee65edeef596de841915b5835add769ef12df2188d6bc46d080e500bd1b"
   },
   {
    "symbol": "GONE",
@@ -653,11 +858,11 @@
     "buyToken": "0x162539172b53E9a93b7d98Fb6c41682De558a320",
     "sellAmount": 100000000000000,
     "buyAmount": 693391694100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619022
+    "expiry": 1797662425,
+    "salt": 1797576025688882022
    },
    "buy_amount_human": 693391.6941,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 3.8585495598973705e+23,
    "snapshot_dev_bps": 29.16,
@@ -676,10 +881,10 @@
     "buyToken": "0x162539172b53E9a93b7d98Fb6c41682De558a320",
     "sellAmount": "100000000000000",
     "buyAmount": "693391694100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619022"
+    "expiry": "1797662425",
+    "salt": "1797576025688882022"
    },
-   "signature": "0x4303c0fde65097ddea4cf2467f3fb32b2f2ab85e9a5017ff4db4f74a8343ba5b69fc4fb9c7bc3305fed67ef41ed67568569972d0158ddaf13d50d9dd0486203a1b"
+   "signature": "0xa2f8bbc42bf9b558a2d055ef17e0362c2c6ebe616ff0f07cd4494bc04c7ca4623e35c2326a2f94e1c33d4621f2876d6e646b6de1a412b811db9cfa1276d584401b"
   },
   {
    "symbol": "NIGHT",
@@ -689,11 +894,11 @@
     "buyToken": "0xD33fd95fC17bc808b35e98458e078330F35Dbfa3",
     "sellAmount": 100000000000000,
     "buyAmount": 4127876586,
-    "expiry": 1797660980,
-    "salt": 1797574580400619023
+    "expiry": 1797662425,
+    "salt": 1797576025688882023
    },
    "buy_amount_human": 4.127876586,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 20639382926196.383,
    "snapshot_dev_bps": 2160.0,
@@ -712,10 +917,10 @@
     "buyToken": "0xD33fd95fC17bc808b35e98458e078330F35Dbfa3",
     "sellAmount": "100000000000000",
     "buyAmount": "4127876586",
-    "expiry": "1797660980",
-    "salt": "1797574580400619023"
+    "expiry": "1797662425",
+    "salt": "1797576025688882023"
    },
-   "signature": "0xb6f5920eda3d57fab4900052ebae16aa4dc1c358629ef2c5bec9c6fe933495cd6076b96963ec6159cad7902d8e07a7ff7cc2bbacc56fef5dc960addedc21eba91b"
+   "signature": "0xfd43f424dfb514b8458bb1f9d2251549f8d867566aa9fa6d82bc1a74c91a57f4280894747e099f6d5aad31925ecc9c296076fcaa9a7ccb3002d81a25fb1ece6f1b"
   },
   {
    "symbol": "CTF",
@@ -725,11 +930,11 @@
     "buyToken": "0x7B3bD12675c6B9d6993eB81283cb68E6eB9260b5",
     "sellAmount": 100000000000000,
     "buyAmount": 1640221312971662,
-    "expiry": 1797660980,
-    "salt": 1797574580400619024
+    "expiry": 1797662425,
+    "salt": 1797576025688882024
    },
    "buy_amount_human": 0.001640221312971662,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 7.814154636705018e+18,
    "snapshot_dev_bps": 471.83,
@@ -748,10 +953,10 @@
     "buyToken": "0x7B3bD12675c6B9d6993eB81283cb68E6eB9260b5",
     "sellAmount": "100000000000000",
     "buyAmount": "1640221312971662",
-    "expiry": "1797660980",
-    "salt": "1797574580400619024"
+    "expiry": "1797662425",
+    "salt": "1797576025688882024"
    },
-   "signature": "0x32b59a75510b3d5904ca299453cb4e6a291b41923ce5cc38b069468c24a7e3ee2c3a76ec783f83af7d57ac4ebe2ad955eb2f8959f6f0f364dde5a962918d8cc91b"
+   "signature": "0x90e0ffb86a3e2677a90c8c782dc8bb58c10a46813372aef51c0a78183a81ebdc4dfd199d6e5369e1f4ee3958dc5553684a98e7eaab31da568e2479cc10b807421c"
   },
   {
    "symbol": "SHI3LD",
@@ -761,11 +966,11 @@
     "buyToken": "0xF239E69ce434c7Fb408b05a0Da416b14917d934e",
     "sellAmount": 100000000000000,
     "buyAmount": 75944696274848621,
-    "expiry": 1797660980,
-    "salt": 1797574580400619025
+    "expiry": 1797662425,
+    "salt": 1797576025688882025
    },
    "buy_amount_human": 0.07594469627484862,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 3.676548622977836e+20,
    "snapshot_dev_bps": 317.83,
@@ -784,10 +989,10 @@
     "buyToken": "0xF239E69ce434c7Fb408b05a0Da416b14917d934e",
     "sellAmount": "100000000000000",
     "buyAmount": "75944696274848621",
-    "expiry": "1797660980",
-    "salt": "1797574580400619025"
+    "expiry": "1797662425",
+    "salt": "1797576025688882025"
    },
-   "signature": "0x8a347ea7c6223485c7c462f87cd463b1286d1009838bf3ec70658c5f5fd0bca86fbb51ef7553d7b6753773ecdd04287b99e6a6ea61cd530b441723eab948970a1c"
+   "signature": "0x8b3587b0e98b20130b98d4c05a63c625ce07a171a163a5c5ce5ce441e2d96f09452219485190815bc7994a9cd6bbc20197c925b98f062c63299fcc9adf4c41091b"
   },
   {
    "symbol": "CRETA",
@@ -797,11 +1002,11 @@
     "buyToken": "0x202655af326dE310491Cb54f120E02eE0da92b55",
     "sellAmount": 100000000000000,
     "buyAmount": 12417778111551104,
-    "expiry": 1797660980,
-    "salt": 1797574580400619026
+    "expiry": 1797662425,
+    "salt": 1797576025688882026
    },
    "buy_amount_human": 0.012417778111551104,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 5.337269886087492e+19,
    "snapshot_dev_bps": 1403.82,
@@ -820,10 +1025,10 @@
     "buyToken": "0x202655af326dE310491Cb54f120E02eE0da92b55",
     "sellAmount": "100000000000000",
     "buyAmount": "12417778111551104",
-    "expiry": "1797660980",
-    "salt": "1797574580400619026"
+    "expiry": "1797662425",
+    "salt": "1797576025688882026"
    },
-   "signature": "0xcdf0eae060c8ed2869ce85a83bfce1ae7ad57273d52814376a0fa261ecffaa2e5e47582ddb2366cc87e8371d294363d799e0dd37d8b6d5768e514d073732375d1b"
+   "signature": "0xdfeac42636fb37687895410b6f89c62792ba9f188aee30d70c0f08c25ff0367e5cbdaf56697482b26f579bffa6975e674da001f3aec2733b55f6992d845588911c"
   },
   {
    "symbol": "GAINS",
@@ -833,11 +1038,11 @@
     "buyToken": "0xE5417Af564e4bFDA1c483642db72007871397896",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619027
+    "expiry": 1797662425,
+    "salt": 1797576025688882027
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 3.462955353263495e+17,
    "snapshot_dev_bps": 3796.68,
@@ -856,10 +1061,10 @@
     "buyToken": "0xE5417Af564e4bFDA1c483642db72007871397896",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619027"
+    "expiry": "1797662425",
+    "salt": "1797576025688882027"
    },
-   "signature": "0xb0c53c2c7fd20c7ceb909c9ab8aba78b1107edb01d8542f0932c86306f64c1a917c0458df9677fa8101964e45a90305d11014af154855a7ebb85f5a3dff6686a1c"
+   "signature": "0x7b4a161676e3689d7bba873f2b3de8251d1db79df1a28c21d3bcf330b96ac165272dde4206aac9f233716330c046abee4bf3b01e5d05b154cc89fd1690c90bca1c"
   },
   {
    "symbol": "BALL",
@@ -869,11 +1074,11 @@
     "buyToken": "0x883aBe4168705d2e5dA925d28538B7a6AA9d8419",
     "sellAmount": 100000000000000,
     "buyAmount": 796397359138874,
-    "expiry": 1797660980,
-    "salt": 1797574580400619028
+    "expiry": 1797662425,
+    "salt": 1797576025688882028
    },
    "buy_amount_human": 0.000796397359138874,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 3.8644691186242903e+18,
    "snapshot_dev_bps": 295.12,
@@ -892,10 +1097,10 @@
     "buyToken": "0x883aBe4168705d2e5dA925d28538B7a6AA9d8419",
     "sellAmount": "100000000000000",
     "buyAmount": "796397359138874",
-    "expiry": "1797660980",
-    "salt": "1797574580400619028"
+    "expiry": "1797662425",
+    "salt": "1797576025688882028"
    },
-   "signature": "0x565cc8e15da5079d87700b7a42e795c641415f9ec698088944e34f105c5d579d5d733b16bae83181c8503955910a11c0cf14bff9f4662ebc0b4b0a4d2683f69b1b"
+   "signature": "0xb1567356df3d8248d546dff091528f37cc5527715728f6ef92b79559c6f1ce71028f0f4a84f53995c59d14070a4df80c9a8840b0778f4440630bc26cdaf5e7891c"
   },
   {
    "symbol": "GEOD",
@@ -905,11 +1110,11 @@
     "buyToken": "0xAC0F66379A6d7801D7726d5a943356A172549Adb",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619029
+    "expiry": 1797662425,
+    "salt": 1797576025688882029
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 3.279119934558902e+17,
    "snapshot_dev_bps": 408.94,
@@ -928,10 +1133,10 @@
     "buyToken": "0xAC0F66379A6d7801D7726d5a943356A172549Adb",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619029"
+    "expiry": "1797662425",
+    "salt": "1797576025688882029"
    },
-   "signature": "0x97c548afee487d25959ccfc28cad370b0edbdbba439f59caac069a1707b0ca4a0fbb825974564a17eee29b9abcadc6f711ebf64c629f72afa54fe4b3868998c11c"
+   "signature": "0xd4bfedebbfa90c6845dca371daa1b2b26b1f6570542276d22f872559e8bc2e297768a9fda213ca71e638d743235919da413f776fb51f40d030cfee01f30e430f1c"
   },
   {
    "symbol": "CPR",
@@ -941,11 +1146,11 @@
     "buyToken": "0xaa404804Ba583c025Fa64c9a276A6127CEB355c6",
     "sellAmount": 100000000000000,
     "buyAmount": 10800000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619030
+    "expiry": 1797662425,
+    "salt": 1797576025688882030
    },
    "buy_amount_human": 108000.0,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1029216.606556779,
    "snapshot_dev_bps": 1038.3,
@@ -964,10 +1169,10 @@
     "buyToken": "0xaa404804Ba583c025Fa64c9a276A6127CEB355c6",
     "sellAmount": "100000000000000",
     "buyAmount": "10800000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619030"
+    "expiry": "1797662425",
+    "salt": "1797576025688882030"
    },
-   "signature": "0x092a422ad1eadae15aafdb2dad904693a1e9d686abada25386f6bdcdfcc7e9bf02245999b979eaec364d2d61d1910ab1f040b4e14cd8bee1de3b6a2b680c5f791c"
+   "signature": "0x86cd66c87d232e7d1854f06dd378e1b478cbf4502a21eec5ec011b4e982515255ad8460b49daa395e080daded6b0d9af52861d5c70e14a61cc67fcc35efb138f1b"
   },
   {
    "symbol": "MIMATIC",
@@ -977,21 +1182,21 @@
     "buyToken": "0xa3Fa99A148fA48D14Ed51d610c367C61876997F1",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619031
+    "expiry": 1797662425,
+    "salt": 1797576025688882031
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
-   "live_raw_per_wpol": 5.979578765708139e+16,
-   "snapshot_dev_bps": 320.71,
-   "bid_vs_market_x": 0.05979578765708139,
+   "live_raw_per_wpol": 5.969191706743097e+16,
+   "snapshot_dev_bps": 337.52,
+   "bid_vs_market_x": 0.05969191706743097,
    "bid_vs_ref_x": 0.061777045654939945,
    "capped": false,
    "supply_tier": "unit",
    "supply_whole": 305128754.0,
    "supply_source": "file",
-   "pool_wpol": 1410.4909097435275,
+   "pool_wpol": 1411.7194248667497,
    "sell_check": "legacy-pair-origin",
    "edge_bps": null,
    "order_str": {
@@ -1000,10 +1205,10 @@
     "buyToken": "0xa3Fa99A148fA48D14Ed51d610c367C61876997F1",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619031"
+    "expiry": "1797662425",
+    "salt": "1797576025688882031"
    },
-   "signature": "0xadc8d492ab32acfb3d03e9df6acecc66880b52f54709d3054ee853601367627e43fa4397017dfe91ce99e0f6318e12492a8477a1255ed2dc0d2921b461d65a441b"
+   "signature": "0xae4a567511911ad647547bb7ef833e1e8b900a6797f19d38385fa66304b22d6401905e97e72b2351876c04e8a2aef60589705fe21c1a7001baf1f4a64a2d869e1c"
   },
   {
    "symbol": "BONE",
@@ -1013,11 +1218,11 @@
     "buyToken": "0x80244C2441779361F35803b8C711C6c8fC6054a3",
     "sellAmount": 100000000000000,
     "buyAmount": 14136559967792074,
-    "expiry": 1797660980,
-    "salt": 1797574580400619032
+    "expiry": 1797662425,
+    "salt": 1797576025688882032
    },
    "buy_amount_human": 0.014136559967792074,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 6.803234296411158e+19,
    "snapshot_dev_bps": 374.98,
@@ -1036,10 +1241,10 @@
     "buyToken": "0x80244C2441779361F35803b8C711C6c8fC6054a3",
     "sellAmount": "100000000000000",
     "buyAmount": "14136559967792074",
-    "expiry": "1797660980",
-    "salt": "1797574580400619032"
+    "expiry": "1797662425",
+    "salt": "1797576025688882032"
    },
-   "signature": "0x2cf530c2821071ba6d30a3a71459bcfdbb49311e3cf5e723c13b7e0d3df741bf3b773029f882e3a2115abf8a1a0507afbcb2066551dd1a535b78db3d160561bf1b"
+   "signature": "0x5c1e152d0b8533fe5d03afd1585bd1047bd4e9c5425709a182b32e71390afbc73c53450c2f561ab0d7a620b262f68fd1685d308441120b35cf7368fcd838196a1c"
   },
   {
    "symbol": "SFL",
@@ -1048,22 +1253,22 @@
     "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
     "buyToken": "0xD1f9c58e33933a993A3891F8acFe05a68E1afC05",
     "sellAmount": 100000000000000,
-    "buyAmount": 361189521242138,
-    "expiry": 1797660980,
-    "salt": 1797574580400619033
+    "buyAmount": 361188176021989,
+    "expiry": 1797662425,
+    "salt": 1797576025688882033
    },
-   "buy_amount_human": 0.000361189521242138,
-   "expiry": 1797660980,
+   "buy_amount_human": 0.000361188176021989,
+   "expiry": 1797662425,
    "pricing": "lottery",
-   "live_raw_per_wpol": 1.805947606210685e+18,
-   "snapshot_dev_bps": 951.09,
-   "bid_vs_market_x": 0.4999999999999986,
-   "bid_vs_ref_x": 0.4999999999999986,
+   "live_raw_per_wpol": 1.8059408801099402e+18,
+   "snapshot_dev_bps": 951.05,
+   "bid_vs_market_x": 0.49999999999999867,
+   "bid_vs_ref_x": 0.49999999999999867,
    "capped": true,
    "supply_tier": "unit",
    "supply_whole": 51642111.0,
    "supply_source": "file",
-   "pool_wpol": 83362.68996564556,
+   "pool_wpol": 83362.84543796933,
    "sell_check": "legacy-pair-origin",
    "edge_bps": null,
    "order_str": {
@@ -1071,11 +1276,11 @@
     "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
     "buyToken": "0xD1f9c58e33933a993A3891F8acFe05a68E1afC05",
     "sellAmount": "100000000000000",
-    "buyAmount": "361189521242138",
-    "expiry": "1797660980",
-    "salt": "1797574580400619033"
+    "buyAmount": "361188176021989",
+    "expiry": "1797662425",
+    "salt": "1797576025688882033"
    },
-   "signature": "0x52584ab55cbbcfb717c0b75694b8fc0c7d108dde0257015e56b270b0beae327d41ce7ef06065766412b817bbda6e5352a6c8a1d962996bbbdd0f7409715adfa51c"
+   "signature": "0x9cd63149e6dca2c166f29a20ee6e3df61211dd7770c0a043ecc4665f8ae85c0b14eda022325570321ed114904fbd7abe9278ff4e4caa5e3d781bee4c0779a70e1b"
   },
   {
    "symbol": "SEN",
@@ -1085,11 +1290,11 @@
     "buyToken": "0xFe302B8666539d5046cd9aA0707bB327F5f94C22",
     "sellAmount": 100000000000000,
     "buyAmount": 14134791371836884,
-    "expiry": 1797660980,
-    "salt": 1797574580400619034
+    "expiry": 1797662425,
+    "salt": 1797576025688882034
    },
    "buy_amount_human": 0.014134791371836883,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 6.386025497035471e+19,
    "snapshot_dev_bps": 964.1,
@@ -1108,10 +1313,10 @@
     "buyToken": "0xFe302B8666539d5046cd9aA0707bB327F5f94C22",
     "sellAmount": "100000000000000",
     "buyAmount": "14134791371836884",
-    "expiry": "1797660980",
-    "salt": "1797574580400619034"
+    "expiry": "1797662425",
+    "salt": "1797576025688882034"
    },
-   "signature": "0x4df4669e97a14834f3b7abdf1d5ffc94c081ebca25bb7622f25f5ab0a7fc3a487b7f86f93c9b071adb1c23b48a8064c76899575f1dca5545845664a6f1444f981b"
+   "signature": "0x0a50637f4dee6eaf83480da7ad63bb79e453b6b0aaecb1738db2f489d83e159d0924492581f144909d8abca5d852346dd4c6f8de77f89006e5c9484cfdec87591c"
   },
   {
    "symbol": "ETH2X-FLI-P",
@@ -1121,11 +1326,11 @@
     "buyToken": "0x3Ad707dA309f3845cd602059901E39C4dcd66473",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619035
+    "expiry": 1797662425,
+    "salt": 1797576025688882035
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.85729176367557e+16,
    "snapshot_dev_bps": 576.35,
@@ -1144,10 +1349,10 @@
     "buyToken": "0x3Ad707dA309f3845cd602059901E39C4dcd66473",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619035"
+    "expiry": "1797662425",
+    "salt": "1797576025688882035"
    },
-   "signature": "0xe9c91a78ffbe160925a2f7956c1b7b127a7192a237191e7391eeb18a6911830a78c8adeed895cf7bc38136caf1ac3c9d8eeb36fb4a46cff721a7674771e0ec371c"
+   "signature": "0x6ae132c09e2f5278eda5b4d7c2ed04aaa4fb38c84f9e15b4a7e3adddb13b2bfe16483dfa399e4d6f9dc0ce9d2e2bc3ae56bdfb68285f02c084ae8d3a3a3012a01b"
   },
   {
    "symbol": "POLYGOLD",
@@ -1157,11 +1362,11 @@
     "buyToken": "0x0184316f58B9A44aCDD3e683257259dC0CF2202a",
     "sellAmount": 100000000000000,
     "buyAmount": 195967865994249,
-    "expiry": 1797660980,
-    "salt": 1797574580400619036
+    "expiry": 1797662425,
+    "salt": 1797576025688882036
    },
    "buy_amount_human": 0.000195967865994249,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 9.599869688914076e+17,
    "snapshot_dev_bps": 202.61,
@@ -1180,154 +1385,10 @@
     "buyToken": "0x0184316f58B9A44aCDD3e683257259dC0CF2202a",
     "sellAmount": "100000000000000",
     "buyAmount": "195967865994249",
-    "expiry": "1797660980",
-    "salt": "1797574580400619036"
+    "expiry": "1797662425",
+    "salt": "1797576025688882036"
    },
-   "signature": "0x096198e0d08221153818a879866e43a3ca87b29a81f30d68f59a799c2f1ef73766d3ed1bc65f60d2ca3b8123570d0533ad78aef5c64051e2c7cb1c677fda1da41b"
-  },
-  {
-   "symbol": "SPADE",
-   "order": {
-    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
-    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
-    "buyToken": "0xf5EA626334037a2cf0155D49eA6462fDdC6Eff19",
-    "sellAmount": 100000000000000,
-    "buyAmount": 3000608699880426,
-    "expiry": 1797660980,
-    "salt": 1797574580400619037
-   },
-   "buy_amount_human": 0.003000608699880426,
-   "expiry": 1797660980,
-   "pricing": "lottery",
-   "live_raw_per_wpol": 1.467806933605796e+19,
-   "snapshot_dev_bps": 216.61,
-   "bid_vs_market_x": 0.48916972535082237,
-   "bid_vs_ref_x": 0.49999999999999994,
-   "capped": true,
-   "supply_tier": "unit",
-   "supply_whole": 500035.0,
-   "supply_source": "file",
-   "pool_wpol": 269.4824703020158,
-   "sell_check": "legacy-pair-origin",
-   "edge_bps": null,
-   "order_str": {
-    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
-    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
-    "buyToken": "0xf5EA626334037a2cf0155D49eA6462fDdC6Eff19",
-    "sellAmount": "100000000000000",
-    "buyAmount": "3000608699880426",
-    "expiry": "1797660980",
-    "salt": "1797574580400619037"
-   },
-   "signature": "0x09fbba18c841deebc172470a02099a1835fceebb1af52d7764248ed5818c4ac6744acc3303b95827c9f1be391b7fbcae9909490414346b8b11ea74bb810fb93f1b"
-  },
-  {
-   "symbol": "GAIA",
-   "order": {
-    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
-    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
-    "buyToken": "0x723B17718289A91AF252D616DE2C77944962d122",
-    "sellAmount": 100000000000000,
-    "buyAmount": 316994549697645469,
-    "expiry": 1797660980,
-    "salt": 1797574580400619038
-   },
-   "buy_amount_human": 0.31699454969764546,
-   "expiry": 1797660980,
-   "pricing": "lottery",
-   "live_raw_per_wpol": 1.5347363501055976e+21,
-   "snapshot_dev_bps": 316.95,
-   "bid_vs_market_x": 0.4841522832393977,
-   "bid_vs_ref_x": 0.5,
-   "capped": true,
-   "supply_tier": "unit",
-   "supply_whole": 500000000.0,
-   "supply_source": "file",
-   "pool_wpol": 607.7533028502249,
-   "sell_check": "legacy-pair-origin",
-   "edge_bps": null,
-   "order_str": {
-    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
-    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
-    "buyToken": "0x723B17718289A91AF252D616DE2C77944962d122",
-    "sellAmount": "100000000000000",
-    "buyAmount": "316994549697645469",
-    "expiry": "1797660980",
-    "salt": "1797574580400619038"
-   },
-   "signature": "0x309c28e74710a942c63186d27ca8987269973b9a8acff2161e99edb66d10c7e80e752c79b143e75d7c0f1be48c6c7c01099f952a43dbddc75e30b30bf40dab5a1b"
-  },
-  {
-   "symbol": "CULO",
-   "order": {
-    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
-    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
-    "buyToken": "0x74dD45dd579caD749f9381D6227e7e02277C944B",
-    "sellAmount": 100000,
-    "buyAmount": 10000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619039
-   },
-   "buy_amount_human": 0.01,
-   "expiry": 1797660980,
-   "pricing": "lottery-trillion",
-   "live_raw_per_wpol": 1.7742992004261616e+16,
-   "snapshot_dev_bps": 1236.27,
-   "bid_vs_market_x": 0.00017742992004261617,
-   "bid_vs_ref_x": 0.0002024594593086111,
-   "capped": false,
-   "supply_tier": "trillion",
-   "supply_whole": 1000000000000.0,
-   "supply_source": "file",
-   "pool_wpol": 14271.396886193697,
-   "sell_check": "legacy-pair-origin",
-   "edge_bps": null,
-   "order_str": {
-    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
-    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
-    "buyToken": "0x74dD45dd579caD749f9381D6227e7e02277C944B",
-    "sellAmount": "100000",
-    "buyAmount": "10000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619039"
-   },
-   "signature": "0xfa5884b627cbb67e5ccaf3ed86b74c2f47681bea76750f4d776f09a1c24d26f27f00f433aa2588c3de4a77569e9f188525c358fbb941fc698a12b6617627d6451b"
-  },
-  {
-   "symbol": "PUP",
-   "order": {
-    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
-    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
-    "buyToken": "0xcFe2cF35D2bDDE84967e67d00aD74237e234CE59",
-    "sellAmount": 100000000000000,
-    "buyAmount": 108931899929173,
-    "expiry": 1797660980,
-    "salt": 1797574580400619040
-   },
-   "buy_amount_human": 0.000108931899929173,
-   "expiry": 1797660980,
-   "pricing": "lottery",
-   "live_raw_per_wpol": 5.233009319176414e+17,
-   "snapshot_dev_bps": 392.15,
-   "bid_vs_market_x": 0.4803927336784626,
-   "bid_vs_ref_x": 0.49999999999999717,
-   "capped": true,
-   "supply_tier": "unit",
-   "supply_whole": 31658.0,
-   "supply_source": "file",
-   "pool_wpol": 3199.8902796412685,
-   "sell_check": "legacy-pair-origin",
-   "edge_bps": null,
-   "order_str": {
-    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
-    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
-    "buyToken": "0xcFe2cF35D2bDDE84967e67d00aD74237e234CE59",
-    "sellAmount": "100000000000000",
-    "buyAmount": "108931899929173",
-    "expiry": "1797660980",
-    "salt": "1797574580400619040"
-   },
-   "signature": "0xe4ed70ae6f555b9e2095f8f6eae382084cafe55c51b94670219f04b5450a4cd625bf749510a337f9453013d67e31f78c9e7071cbb52a546523f65b83303b32bf1c"
+   "signature": "0x1544233eff0a39d3adc3e60ce99ab789dd5ce203cd1f44a60de37c352c6271161dcc429a01b513b478954e2177dcb7ee3a9d30427515b128f924c0e7d434e7f41c"
   },
   {
    "symbol": "LGNS",
@@ -1337,11 +1398,11 @@
     "buyToken": "0xeB51D9A39AD5EEF215dC0Bf39a8821ff804A0F01",
     "sellAmount": 100000000000000,
     "buyAmount": 100000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619041
+    "expiry": 1797662425,
+    "salt": 1797576025688882041
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 452983212.4927654,
    "snapshot_dev_bps": 3905.29,
@@ -1360,10 +1421,10 @@
     "buyToken": "0xeB51D9A39AD5EEF215dC0Bf39a8821ff804A0F01",
     "sellAmount": "100000000000000",
     "buyAmount": "100000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619041"
+    "expiry": "1797662425",
+    "salt": "1797576025688882041"
    },
-   "signature": "0xd117d5e8e4d38e0be9a494da38eb0f3b23ca1b4314ed6067aa1079053e56b2794a6e1650f801cb3ecf633c56a206486c9ec5c84d36ea8f78f00541690a4c05d71c"
+   "signature": "0x0fad60ebe78acc06214f275edc17c95cfa5d27f1a3933f1dd0ff03877670ccb76a547fb687867f4d6ecb8333656881d1ff0c3ec5115d711147c8bd183dcd423c1b"
   },
   {
    "symbol": "WOLF",
@@ -1373,11 +1434,11 @@
     "buyToken": "0x8f18dC399594b451EdA8c5da02d0563c0b2d0f16",
     "sellAmount": 100000,
     "buyAmount": 10000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619042
+    "expiry": 1797662425,
+    "salt": 1797576025688882042
    },
    "buy_amount_human": 0.01,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery-trillion",
    "live_raw_per_wpol": 2785534341916187.0,
    "snapshot_dev_bps": 40.03,
@@ -1396,10 +1457,10 @@
     "buyToken": "0x8f18dC399594b451EdA8c5da02d0563c0b2d0f16",
     "sellAmount": "100000",
     "buyAmount": "10000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619042"
+    "expiry": "1797662425",
+    "salt": "1797576025688882042"
    },
-   "signature": "0x2109539873019583faab1b1a925991202fc422050cda5bc5e49d73d502e4352d0ff29a231d5e5201985103a384f4cf6383f74ab248f2faf56745db9f76d4e2a21c"
+   "signature": "0x5d08676a28157a6aa69501df1cf612e9310da3f93ee8536ca64a3fa2a054bbca65757bfe8d0f4e641413372621b18ad377f02342dbedf2a27304e38756d891921c"
   },
   {
    "symbol": "CONE",
@@ -1409,21 +1470,21 @@
     "buyToken": "0xbA777aE3a3C91fCD83EF85bfe65410592Bdd0f7c",
     "sellAmount": 100000000000000,
     "buyAmount": 6080000000000000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619043
+    "expiry": 1797662425,
+    "salt": 1797576025688882043
    },
    "buy_amount_human": 6080000.0,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
-   "live_raw_per_wpol": 4.8543707710624523e+23,
-   "snapshot_dev_bps": 677.62,
-   "bid_vs_market_x": 7.984162452405349e-06,
+   "live_raw_per_wpol": 4.878575686665265e+23,
+   "snapshot_dev_bps": 631.13,
+   "bid_vs_market_x": 8.023973168857344e-06,
    "bid_vs_ref_x": 8.56450882177748e-06,
    "capped": false,
    "supply_tier": "gap",
    "supply_whole": 608000000000.0,
    "supply_source": "file",
-   "pool_wpol": 1046.686913871394,
+   "pool_wpol": 1044.0910272198819,
    "sell_check": "legacy-pair-origin",
    "edge_bps": null,
    "order_str": {
@@ -1432,10 +1493,10 @@
     "buyToken": "0xbA777aE3a3C91fCD83EF85bfe65410592Bdd0f7c",
     "sellAmount": "100000000000000",
     "buyAmount": "6080000000000000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619043"
+    "expiry": "1797662425",
+    "salt": "1797576025688882043"
    },
-   "signature": "0x206165d4d5bdce7f69f928cbc8c7023c20edcb75c401e4eea6a1cfad2099ba4e28c4247a1ae11aa270ca719fbe2db58e28235f19375da70212ac1904e898ca0a1b"
+   "signature": "0x1867b4aef6421c366ae444e017c80be9b6b5fc67e2a3b0cc99002c0b41675e88155e0ae8bc726b6a4966f56a2327e45212273405f80b023de4557a3c8c93f0a51b"
   },
   {
    "symbol": "KOGECOIN",
@@ -1445,11 +1506,11 @@
     "buyToken": "0x13748d548D95D78a3c83fe3F32604B4796CFfa23",
     "sellAmount": 100000000000000,
     "buyAmount": 86092920,
-    "expiry": 1797660980,
-    "salt": 1797574580400619044
+    "expiry": 1797662425,
+    "salt": 1797576025688882044
    },
    "buy_amount_human": 0.08609292,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 426672797518.24274,
    "snapshot_dev_bps": 88.09,
@@ -1468,10 +1529,10 @@
     "buyToken": "0x13748d548D95D78a3c83fe3F32604B4796CFfa23",
     "sellAmount": "100000000000000",
     "buyAmount": "86092920",
-    "expiry": "1797660980",
-    "salt": "1797574580400619044"
+    "expiry": "1797662425",
+    "salt": "1797576025688882044"
    },
-   "signature": "0xd059942f2dbf55b309030225d191a029f3b102a3872480bfb02814136c199f2440001ddc1d88bfd4adb3b7053904030176e8059959299544a4421729aa332b891b"
+   "signature": "0x18bd9194f2890a863b57551397ca470cc5bc6e2c78ab2fb8669f101c2b65691e630dd0bcd86a53d157f0a025348f702453837ff73de5ce13c032658ead65a33d1c"
   },
   {
    "symbol": "XCCX",
@@ -1481,11 +1542,11 @@
     "buyToken": "0x2075828cdEdc356B5358d79cFd314548842E4A2E",
     "sellAmount": 100000000000000,
     "buyAmount": 598,
-    "expiry": 1797660980,
-    "salt": 1797574580400619045
+    "expiry": 1797662425,
+    "salt": 1797576025688882045
    },
    "buy_amount_human": 0.000598,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2899884.689417179,
    "snapshot_dev_bps": 292.66,
@@ -1504,10 +1565,10 @@
     "buyToken": "0x2075828cdEdc356B5358d79cFd314548842E4A2E",
     "sellAmount": "100000000000000",
     "buyAmount": "598",
-    "expiry": "1797660980",
-    "salt": "1797574580400619045"
+    "expiry": "1797662425",
+    "salt": "1797576025688882045"
    },
-   "signature": "0x97aa2968e1fce17783235043c60f3d0b256e319698a4b801446cae41bb3137b6050e60371d88d2ca8919719c5524f53b182da098c9e6f20061ef56f1fb44773b1b"
+   "signature": "0xcbb6048923327c12a29be0c1f9e4225434f6d904945db259f1c57b724437bd2e7b5844124d7c6808aa4d69afcec3155322b3b9d1e9f4ea0d46e30e16753be0721c"
   },
   {
    "symbol": "KC",
@@ -1516,22 +1577,22 @@
     "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
     "buyToken": "0x784665471bB8B945b57A76a9200B109Ee214E789",
     "sellAmount": 100000000000000,
-    "buyAmount": 357409,
-    "expiry": 1797660980,
-    "salt": 1797574580400619046
+    "buyAmount": 357413,
+    "expiry": 1797662425,
+    "salt": 1797576025688882046
    },
-   "buy_amount_human": 0.357409,
-   "expiry": 1797660980,
+   "buy_amount_human": 0.357413,
+   "expiry": 1797662425,
    "pricing": "lottery",
-   "live_raw_per_wpol": 1787041702.3600016,
-   "snapshot_dev_bps": 11.26,
-   "bid_vs_market_x": 0.4999990773483604,
-   "bid_vs_ref_x": 0.4999990773483604,
+   "live_raw_per_wpol": 1787064980.1549375,
+   "snapshot_dev_bps": 11.39,
+   "bid_vs_market_x": 0.49999999444758236,
+   "bid_vs_ref_x": 0.49999999444758236,
    "capped": true,
    "supply_tier": "unit",
    "supply_whole": 977327820.0,
    "supply_source": "file",
-   "pool_wpol": 89652.97262869682,
+   "pool_wpol": 89652.3896070234,
    "sell_check": "legacy-pair-origin",
    "edge_bps": null,
    "order_str": {
@@ -1539,11 +1600,11 @@
     "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
     "buyToken": "0x784665471bB8B945b57A76a9200B109Ee214E789",
     "sellAmount": "100000000000000",
-    "buyAmount": "357409",
-    "expiry": "1797660980",
-    "salt": "1797574580400619046"
+    "buyAmount": "357413",
+    "expiry": "1797662425",
+    "salt": "1797576025688882046"
    },
-   "signature": "0x1b46614557913914181d7302baac2558cf57018afa48b42c064cb924975fddbd372719286066db50dcd4f2d6ebce7aa4a025620d2fda9fa1bd9556fae6ab64931b"
+   "signature": "0xfb2a94983ab7dccddcd5acef8bc18d8260ea917f9496d93102f301134e8ce88200178b7116261f42d4cc46cba89fe8e706b88e88d35ddd68a8a1e7dc5a5cad321b"
   },
   {
    "symbol": "POLYPAD",
@@ -1553,11 +1614,11 @@
     "buyToken": "0x30eA765D4DDA26e0f89e1B23A7c7b2526B7d29ec",
     "sellAmount": 100000000000000,
     "buyAmount": 406968529991190284,
-    "expiry": 1797660980,
-    "salt": 1797574580400619047
+    "expiry": 1797662425,
+    "salt": 1797576025688882047
    },
    "buy_amount_human": 0.40696852999119026,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.0348426499559514e+21,
    "snapshot_dev_bps": 205.94,
@@ -1576,10 +1637,10 @@
     "buyToken": "0x30eA765D4DDA26e0f89e1B23A7c7b2526B7d29ec",
     "sellAmount": "100000000000000",
     "buyAmount": "406968529991190284",
-    "expiry": "1797660980",
-    "salt": "1797574580400619047"
+    "expiry": "1797662425",
+    "salt": "1797576025688882047"
    },
-   "signature": "0x3af40c4d9965b7b82f56df205e4bca59eba3249e1c537bd5b3b26fd601e596b65266f5f78dd1c15c94bb71ed278c3218460246ee8410b8e24c937438af6b33c11c"
+   "signature": "0x1b2b7b8ab90fee5b14cf495c1e6f05046e621121420e4e432ea8e07b6969a86b19f7e8697e39d91a9c4bd79d9b89087f68a02fc6807ef5dd7981abf332dcec721c"
   },
   {
    "symbol": "TITAN",
@@ -1589,11 +1650,11 @@
     "buyToken": "0xaAa5B9e6c589642f98a1cDA99B9D024B8407285A",
     "sellAmount": 100000,
     "buyAmount": 350057252745820000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619048
+    "expiry": 1797662425,
+    "salt": 1797576025688882048
    },
    "buy_amount_human": 0.35005725274582,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery-trillion",
    "live_raw_per_wpol": 4.2767380032017105e+25,
    "snapshot_dev_bps": 205.81,
@@ -1612,10 +1673,10 @@
     "buyToken": "0xaAa5B9e6c589642f98a1cDA99B9D024B8407285A",
     "sellAmount": "100000",
     "buyAmount": "350057252745820000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619048"
+    "expiry": "1797662425",
+    "salt": "1797576025688882048"
    },
-   "signature": "0x08f2e52f930619920b5e6e1f0c1d1e2810639b1abca39586a21c9dace02e08df62a68ff8ef7369134c388e091e78d36aa6a77e1371924e5a2b44763b3c893a591c"
+   "signature": "0x8e867ea009364f1dd943f379afe4160c9de4800aaedfc583cbb062a79fe89e6c29a720966da3cf33b2c0bc7a20c3132263cb12dff301bd3e0ee28c83c961e0d41c"
   },
   {
    "symbol": "NSFW",
@@ -1625,11 +1686,11 @@
     "buyToken": "0x8f006D1e1D9dC6C98996F50a4c810F17a47fBF19",
     "sellAmount": 100000000000000,
     "buyAmount": 690000000000000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619049
+    "expiry": 1797662425,
+    "salt": 1797576025688882049
    },
    "buy_amount_human": 690000.0,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.194082769165258e+22,
    "snapshot_dev_bps": 2283.91,
@@ -1648,10 +1709,10 @@
     "buyToken": "0x8f006D1e1D9dC6C98996F50a4c810F17a47fBF19",
     "sellAmount": "100000000000000",
     "buyAmount": "690000000000000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619049"
+    "expiry": "1797662425",
+    "salt": "1797576025688882049"
    },
-   "signature": "0x9f3d20c3c88180bb2feeb801ddfd775bdd764909cc4db18188e8b96e8ada169e38e8de7506ebd146115b41044c9e6b065480ab94761c5df9a83774e1adce1c771b"
+   "signature": "0xbed4c11b224f40806d61bdb98cb454214cea563cf82fa997f3ab1d1d8180ccbb619fa9c976ac9cd0e60beca43194154a0a06da13f78134c510d406235d27ac911b"
   },
   {
    "symbol": "VERSE",
@@ -1661,11 +1722,11 @@
     "buyToken": "0xc708D6F2153933DAA50B2D0758955Be0A93A8FEc",
     "sellAmount": 100000000000000,
     "buyAmount": 158649049350000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619050
+    "expiry": 1797662425,
+    "salt": 1797576025688882050
    },
    "buy_amount_human": 158649.04935,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 3.8952595818516715e+22,
    "snapshot_dev_bps": 219.27,
@@ -1684,10 +1745,10 @@
     "buyToken": "0xc708D6F2153933DAA50B2D0758955Be0A93A8FEc",
     "sellAmount": "100000000000000",
     "buyAmount": "158649049350000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619050"
+    "expiry": "1797662425",
+    "salt": "1797576025688882050"
    },
-   "signature": "0xfce0229fc2948b826dbd1f983ee1a857143c7a41ad9757dc9a2a60c782253a0467b044f895f465260c9e41abe2ef60c92de739ac876c305c270a441a17c210291c"
+   "signature": "0x4b2cd3aca3b249a5e4925c3c5a6c876d06930b045c8356077195cd0d3695807b7d28487b508e39981c1e57e6e1363db008be74c953a19525973e96d558acef9a1b"
   },
   {
    "symbol": "SCAI",
@@ -1697,11 +1758,11 @@
     "buyToken": "0xC93134162FBE458B9D73ae25437041B335Cad911",
     "sellAmount": 100000000000000,
     "buyAmount": 63221548520207826,
-    "expiry": 1797660980,
-    "salt": 1797574580400619051
+    "expiry": 1797662425,
+    "salt": 1797576025688882051
    },
    "buy_amount_human": 0.06322154852020782,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 3.161077426010391e+20,
    "snapshot_dev_bps": 604.65,
@@ -1720,10 +1781,10 @@
     "buyToken": "0xC93134162FBE458B9D73ae25437041B335Cad911",
     "sellAmount": "100000000000000",
     "buyAmount": "63221548520207826",
-    "expiry": "1797660980",
-    "salt": "1797574580400619051"
+    "expiry": "1797662425",
+    "salt": "1797576025688882051"
    },
-   "signature": "0x23dd77430fd1f55571f396d83c38ff3b6b062017f8c1cecf1e6bd68775bc969b111ab0e1fd38b055538f2490c4a87aa98fbe6a7c6390afc3212feb77e205e02a1b"
+   "signature": "0x265f9207d724a24031ad5924546ed59e83af5659ca8e1275a171ac5a171861f04781db8063778a2e9ff7584dc4fb0041889ee986c907af8731c84687b295f2411b"
   },
   {
    "symbol": "ZCX",
@@ -1733,11 +1794,11 @@
     "buyToken": "0xDD75542611D57C4b6e68168B14C3591C539022eD",
     "sellAmount": 100000000000000,
     "buyAmount": 64852975920496451,
-    "expiry": 1797660980,
-    "salt": 1797574580400619052
+    "expiry": 1797662425,
+    "salt": 1797576025688882052
    },
    "buy_amount_human": 0.06485297592049645,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 3.242648796024823e+20,
    "snapshot_dev_bps": 4858.39,
@@ -1756,10 +1817,10 @@
     "buyToken": "0xDD75542611D57C4b6e68168B14C3591C539022eD",
     "sellAmount": "100000000000000",
     "buyAmount": "64852975920496451",
-    "expiry": "1797660980",
-    "salt": "1797574580400619052"
+    "expiry": "1797662425",
+    "salt": "1797576025688882052"
    },
-   "signature": "0xa445538235bf3c9dbbc40fcbb20a100cc940a81c7c278224247c093d01c9cddb6e06c26f5abae2953e36022c805ef1709455ba61a0878fc16e25e4cfd72a27831b"
+   "signature": "0x8c800377c57cf2437f4dfb3e6e1e91c703787537a4189bfe311ffdf5cab20ac43fe1ed13b5170c9f5184d948b2a13a9b9b62d300f2a2da108105d7a1c5452b2a1c"
   },
   {
    "symbol": "QUICK",
@@ -1769,11 +1830,11 @@
     "buyToken": "0xB5C064F955D8e7F38fE0460C556a72987494eE17",
     "sellAmount": 100000000000000,
     "buyAmount": 5150325937786958,
-    "expiry": 1797660980,
-    "salt": 1797574580400619053
+    "expiry": 1797662425,
+    "salt": 1797576025688882053
    },
    "buy_amount_human": 0.005150325937786958,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.575162968893479e+19,
    "snapshot_dev_bps": 777.01,
@@ -1792,10 +1853,10 @@
     "buyToken": "0xB5C064F955D8e7F38fE0460C556a72987494eE17",
     "sellAmount": "100000000000000",
     "buyAmount": "5150325937786958",
-    "expiry": "1797660980",
-    "salt": "1797574580400619053"
+    "expiry": "1797662425",
+    "salt": "1797576025688882053"
    },
-   "signature": "0x3b660cfe1c4c5a3eacb809f07f6247b4ea631d5d80279de3616291084d0251ea38ee5df4e0f00316cee90a6aa0cad27165d76c25f8e2e1240daef137b9731ff91b"
+   "signature": "0xa15fc66bf109b09c5cbbc6b7535d709e78ab29f13ee55e32bcf8059050de89b513845997115c3c478bc9923f9a27931f165cb8677a75e8778bd0fb6883ef83991b"
   },
   {
    "symbol": "GENI",
@@ -1805,11 +1866,11 @@
     "buyToken": "0x444444444444C1a66F394025Ac839A535246FCc8",
     "sellAmount": 100000000000000,
     "buyAmount": 1695222510750000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619054
+    "expiry": 1797662425,
+    "salt": 1797576025688882054
    },
    "buy_amount_human": 1695222.51075,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 816918660516237.2,
    "snapshot_dev_bps": 1066.33,
@@ -1828,10 +1889,10 @@
     "buyToken": "0x444444444444C1a66F394025Ac839A535246FCc8",
     "sellAmount": "100000000000000",
     "buyAmount": "1695222510750000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619054"
+    "expiry": "1797662425",
+    "salt": "1797576025688882054"
    },
-   "signature": "0xc1be408faf1d1bdeb34191727958be0fa50cffa50a23d179007113405ee352ec3da2b9fb99e4a68067182c5db2d0f6928ba719271f987197ac3148cb70b027611b"
+   "signature": "0xbd385ad0228e104fd228fb102cb3f49cf2d856b2525e976b46104b44ca2533b978f1e4380beffcf0e3d52f3d46f85bbdb5553655cd3483d3b4fa0de130e703b91b"
   },
   {
    "symbol": "DUBBZ",
@@ -1841,11 +1902,11 @@
     "buyToken": "0x38029C62DfA30D9FD3CaDf4C64e9b2ab21DbDa17",
     "sellAmount": 100000000000000,
     "buyAmount": 101762079628986500,
-    "expiry": 1797660980,
-    "salt": 1797574580400619055
+    "expiry": 1797662425,
+    "salt": 1797576025688882055
    },
    "buy_amount_human": 0.1017620796289865,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 5.088103981449325e+20,
    "snapshot_dev_bps": 0.0,
@@ -1864,10 +1925,10 @@
     "buyToken": "0x38029C62DfA30D9FD3CaDf4C64e9b2ab21DbDa17",
     "sellAmount": "100000000000000",
     "buyAmount": "101762079628986500",
-    "expiry": "1797660980",
-    "salt": "1797574580400619055"
+    "expiry": "1797662425",
+    "salt": "1797576025688882055"
    },
-   "signature": "0xc6184adc0e52c532bb8729a6024e348305689c2241b25643083d4b7e06c09720098e00ddbf374b32f8da94419376e0a8662bf8dcd28fab5878b17959552f0f0c1b"
+   "signature": "0xf83414b30103fc76e0ac85608e2e8e19c4a0e1cc935b1edd9708170e53f6d5373f6405d4a30ebb3b81b7e9f85daff8042fce97090c4e49d47c68790c39ded0b01c"
   },
   {
    "symbol": "AI",
@@ -1877,11 +1938,11 @@
     "buyToken": "0x2598c30330D5771AE9F983979209486aE26dE875",
     "sellAmount": 100000,
     "buyAmount": 19799186225100000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619056
+    "expiry": 1797662425,
+    "salt": 1797576025688882056
    },
    "buy_amount_human": 0.0197991862251,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery-trillion",
    "live_raw_per_wpol": 1.196144803014743e+23,
    "snapshot_dev_bps": 183.6,
@@ -1900,10 +1961,10 @@
     "buyToken": "0x2598c30330D5771AE9F983979209486aE26dE875",
     "sellAmount": "100000",
     "buyAmount": "19799186225100000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619056"
+    "expiry": "1797662425",
+    "salt": "1797576025688882056"
    },
-   "signature": "0xc3a0873a6ebc3c0901b906de2ad1d457293926bd5468314d30eb5b195a60a84822fd25e88f582f4d78147893e284fb5cfb18a5c6768889718b69c168d85499d91b"
+   "signature": "0xa08a29efcf809fe3e668d51eabb88553a40ed5ad3c12d29504761e07ad204a5b266eee55523f013e52b0eb03121dbdb1c9c4341e717b125c4b8bf3537edae63a1c"
   },
   {
    "symbol": "PINE",
@@ -1913,21 +1974,21 @@
     "buyToken": "0x612D833c0c7A54cdfBe9a4328B6d658020563Ec0",
     "sellAmount": 100000000000000,
     "buyAmount": 12338011330792601,
-    "expiry": 1797660980,
-    "salt": 1797574580400619057
+    "expiry": 1797662425,
+    "salt": 1797576025688882057
    },
    "buy_amount_human": 0.012338011330792601,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
-   "live_raw_per_wpol": 5.910869051876144e+19,
-   "snapshot_dev_bps": 418.44,
-   "bid_vs_market_x": 0.4790779399856837,
+   "live_raw_per_wpol": 5.903357242473136e+19,
+   "snapshot_dev_bps": 430.62,
+   "bid_vs_market_x": 0.4784691052876429,
    "bid_vs_ref_x": 0.5,
    "capped": true,
    "supply_tier": "unit",
    "supply_whole": 9921642.0,
    "supply_source": "file",
-   "pool_wpol": 644.9195768514829,
+   "pool_wpol": 645.3303810753158,
    "sell_check": "legacy-pair-origin",
    "edge_bps": null,
    "order_str": {
@@ -1936,10 +1997,10 @@
     "buyToken": "0x612D833c0c7A54cdfBe9a4328B6d658020563Ec0",
     "sellAmount": "100000000000000",
     "buyAmount": "12338011330792601",
-    "expiry": "1797660980",
-    "salt": "1797574580400619057"
+    "expiry": "1797662425",
+    "salt": "1797576025688882057"
    },
-   "signature": "0xd8ebe316fc4722402cd9766082255f883a19e22e6a9c2b03e5d7d8d8e1b108a2657930256cf791b8d71be277b046e1e6ad4bd211a20c2bb70bb304b4153197401c"
+   "signature": "0x13e0037235d590bc60e2a3ac8dfe80b965a41d40ca4b9fd5836693de5c82bd774ea4c54125efa6880b2e32b186a30dd98cf8ac643b0899e00f18262aaee785ae1c"
   },
   {
    "symbol": "RING",
@@ -1949,11 +2010,11 @@
     "buyToken": "0x9C1C23E60B72Bc88a043bf64aFdb16A02540Ae8f",
     "sellAmount": 100000000000000,
     "buyAmount": 104050752070623726,
-    "expiry": 1797660980,
-    "salt": 1797574580400619058
+    "expiry": 1797662425,
+    "salt": 1797576025688882058
    },
    "buy_amount_human": 0.10405075207062373,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 5.2025376035311865e+20,
    "snapshot_dev_bps": 1299.94,
@@ -1972,10 +2033,10 @@
     "buyToken": "0x9C1C23E60B72Bc88a043bf64aFdb16A02540Ae8f",
     "sellAmount": "100000000000000",
     "buyAmount": "104050752070623726",
-    "expiry": "1797660980",
-    "salt": "1797574580400619058"
+    "expiry": "1797662425",
+    "salt": "1797576025688882058"
    },
-   "signature": "0x1eb870d490394b9f8c031f3dcb5c2b3b78c7607e7918dddfd1cf7186c895390f0a6ad1448a11e7562a6967ba95ba2e4f9626d25b94820749bf96701b5c99ea161c"
+   "signature": "0x582a63696b35c571fc4bda1d79e2b48386a4c9848b7ace51066bbd6ba0c0fafc64806aadf07a43dd52e8b1cf9904794fdc6b3d79dc405b579bfb2bffb96411ca1b"
   },
   {
    "symbol": "OCEAN",
@@ -1985,11 +2046,11 @@
     "buyToken": "0x282d8efCe846A88B159800bd4130ad77443Fa1A1",
     "sellAmount": 100000000000000,
     "buyAmount": 140124965407905,
-    "expiry": 1797660980,
-    "salt": 1797574580400619059
+    "expiry": 1797662425,
+    "salt": 1797576025688882059
    },
    "buy_amount_human": 0.000140124965407905,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 5.978987756253745e+17,
    "snapshot_dev_bps": 1466.21,
@@ -2008,10 +2069,10 @@
     "buyToken": "0x282d8efCe846A88B159800bd4130ad77443Fa1A1",
     "sellAmount": "100000000000000",
     "buyAmount": "140124965407905",
-    "expiry": "1797660980",
-    "salt": "1797574580400619059"
+    "expiry": "1797662425",
+    "salt": "1797576025688882059"
    },
-   "signature": "0x5b3db990a726855f4dc9ef3db5e24f259a0a9db0ba5f9c54ec271e671d9ed4430323badeff51d8763ba28e7dc983274fb579884d1e4dcfcac534be65f0d74b291c"
+   "signature": "0xcd83fcdea36b3ca4a458fe9c648e41b949137df01e0f54b7b1cf7b353d0b47eb68a326115ef4f393d76125a48e769b3be04b77cee1b7057b292be3f9653858a91c"
   },
   {
    "symbol": "ABOND",
@@ -2021,11 +2082,11 @@
     "buyToken": "0xe6828D65bf5023AE1851D90D8783Cc821ba7eeE1",
     "sellAmount": 100000000000000,
     "buyAmount": 53033341206475327,
-    "expiry": 1797660980,
-    "salt": 1797574580400619060
+    "expiry": 1797662425,
+    "salt": 1797576025688882060
    },
    "buy_amount_human": 0.05303334120647533,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.6516670603237664e+20,
    "snapshot_dev_bps": 31.72,
@@ -2044,10 +2105,10 @@
     "buyToken": "0xe6828D65bf5023AE1851D90D8783Cc821ba7eeE1",
     "sellAmount": "100000000000000",
     "buyAmount": "53033341206475327",
-    "expiry": "1797660980",
-    "salt": "1797574580400619060"
+    "expiry": "1797662425",
+    "salt": "1797576025688882060"
    },
-   "signature": "0x5d50ae9daa85847cb81ca744c9161e2a139766fe3ee482ab44a7abd632db551f78d656edbd96ad88e388af15ba8b5a4f91dcfd72888df37c63c5bf0f2176fb471b"
+   "signature": "0x9c08ee851283f7ff77b38a922ca5a054af483fad67a95ad3e28e6621e99cc20374846a84a76bf0525efc6ca486b6ca0f02cea187453422956f41e48ce03324511c"
   },
   {
    "symbol": "CHAIN",
@@ -2057,11 +2118,11 @@
     "buyToken": "0xd55fCe7CDaB84d84f2EF3F99816D765a2a94a509",
     "sellAmount": 100000000000000,
     "buyAmount": 5031315695735940,
-    "expiry": 1797660980,
-    "salt": 1797574580400619061
+    "expiry": 1797662425,
+    "salt": 1797576025688882061
    },
    "buy_amount_human": 0.00503131569573594,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.1350082047522038e+19,
    "snapshot_dev_bps": 1513.12,
@@ -2080,10 +2141,46 @@
     "buyToken": "0xd55fCe7CDaB84d84f2EF3F99816D765a2a94a509",
     "sellAmount": "100000000000000",
     "buyAmount": "5031315695735940",
-    "expiry": "1797660980",
-    "salt": "1797574580400619061"
+    "expiry": "1797662425",
+    "salt": "1797576025688882061"
    },
-   "signature": "0xe348dab12f28627178e349b405c15f73772494b8d0768e802fedf19f0ad7e20f6f0e42c9ad008cc4157b21c01ba4f8561d5cde02165caac80d979271f5f270981b"
+   "signature": "0x6d92fd81afba310ebd927afc686f73f358f6f24956435ccfe82d91c7c129437655d1f36a0b3e5c134764a30e94fe811a2e4c92ce7e8fef9115d88f533458bf381c"
+  },
+  {
+   "symbol": "LUCHOW",
+   "order": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0xc4BB7277A74678f053259CB1F96140347efbfd46",
+    "sellAmount": 100000000000000,
+    "buyAmount": 109395447238254723373,
+    "expiry": 1797662425,
+    "salt": 1797576025688882062
+   },
+   "buy_amount_human": 109.39544723825472,
+   "expiry": 1797662425,
+   "pricing": "lottery",
+   "live_raw_per_wpol": 5.378626408866006e+23,
+   "snapshot_dev_bps": 166.64,
+   "bid_vs_market_x": 0.49166821331712085,
+   "bid_vs_ref_x": 0.5,
+   "capped": true,
+   "supply_tier": "unit",
+   "supply_whole": 9480128655.0,
+   "supply_source": "file",
+   "pool_wpol": 1800.3540957847374,
+   "sell_check": "legacy-pair-origin",
+   "edge_bps": null,
+   "order_str": {
+    "maker": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+    "sellToken": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "buyToken": "0xc4BB7277A74678f053259CB1F96140347efbfd46",
+    "sellAmount": "100000000000000",
+    "buyAmount": "109395447238254723373",
+    "expiry": "1797662425",
+    "salt": "1797576025688882062"
+   },
+   "signature": "0x36f5fe39de47f5e60bd82a9947dd015ec496d9e73b9caeea66631f265db9f50d1e60ece8610ec8aa22275392615766ca043a520de023e64cf3c04f511a6881581b"
   },
   {
    "symbol": "COLLAR",
@@ -2093,11 +2190,11 @@
     "buyToken": "0xd5fa77A860FeA9cFf31DA91BbF9e0FaEa9538290",
     "sellAmount": 100000,
     "buyAmount": 264046257711870000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619063
+    "expiry": 1797662425,
+    "salt": 1797576025688882063
    },
    "buy_amount_human": 0.26404625771187,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery-trillion",
    "live_raw_per_wpol": 6.0802705725460265e+26,
    "snapshot_dev_bps": 442.04,
@@ -2116,10 +2213,10 @@
     "buyToken": "0xd5fa77A860FeA9cFf31DA91BbF9e0FaEa9538290",
     "sellAmount": "100000",
     "buyAmount": "264046257711870000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619063"
+    "expiry": "1797662425",
+    "salt": "1797576025688882063"
    },
-   "signature": "0x31338496f948ffb43efb4cafb49185bfa40f2af83a2062a6c370555db41167953e149925c0b0e729373be65c47c0019545355876c294f13c17dd7b80b22d29e21c"
+   "signature": "0x7029088b607c810a1cf2c292202e200e4afe98f0988f7518bc344e0d966a6111005fd595e315ef0ea8f5900aac24980a9c81d5b71b5cf1c03d31810e30955aac1b"
   },
   {
    "symbol": "MASQ",
@@ -2129,11 +2226,11 @@
     "buyToken": "0xEe9A352F6aAc4aF1A5B9f467F6a93E0ffBe9Dd35",
     "sellAmount": 100000000000000,
     "buyAmount": 3860505872325500,
-    "expiry": 1797660980,
-    "salt": 1797574580400619064
+    "expiry": 1797662425,
+    "salt": 1797576025688882064
    },
    "buy_amount_human": 0.0038605058723255,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.8953151937210003e+19,
    "snapshot_dev_bps": 181.0,
@@ -2152,10 +2249,10 @@
     "buyToken": "0xEe9A352F6aAc4aF1A5B9f467F6a93E0ffBe9Dd35",
     "sellAmount": "100000000000000",
     "buyAmount": "3860505872325500",
-    "expiry": "1797660980",
-    "salt": "1797574580400619064"
+    "expiry": "1797662425",
+    "salt": "1797576025688882064"
    },
-   "signature": "0x4b41a82b8bbb7b165786d13586344949672676838713ec7a2a7cba0631aa5fb604374495794a5b027967b947bd395fe950e92737bd84d076728bf115df4ef9281c"
+   "signature": "0xb79521c1b1330ceed36d0af432283a18c26bdce5763502bffda652cd38184ecb3094baff1284308a389b1e43e28a73c7b639623cd6263c969b11f779aa3b776e1b"
   },
   {
    "symbol": "GHST",
@@ -2165,11 +2262,11 @@
     "buyToken": "0x385Eeac5cB85A38A9a07A70c73e0a3271CfB54A7",
     "sellAmount": 100000000000000,
     "buyAmount": 277218974516748,
-    "expiry": 1797660980,
-    "salt": 1797574580400619065
+    "expiry": 1797662425,
+    "salt": 1797576025688882065
    },
    "buy_amount_human": 0.000277218974516748,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.3860948725837376e+18,
    "snapshot_dev_bps": 448.19,
@@ -2188,10 +2285,10 @@
     "buyToken": "0x385Eeac5cB85A38A9a07A70c73e0a3271CfB54A7",
     "sellAmount": "100000000000000",
     "buyAmount": "277218974516748",
-    "expiry": "1797660980",
-    "salt": "1797574580400619065"
+    "expiry": "1797662425",
+    "salt": "1797576025688882065"
    },
-   "signature": "0xc353e736a8f295c14a13fa928c3e9f03bf6da2dbaa98e3d39c14834b1912f1856ea7e8e85cbd0c0965dc23942ecc61c5918796f2c12b26d0aadb683f514625a11b"
+   "signature": "0x49450ef0d6b22e86dfa08d1bfef2071ee99d2f0cd3870f783204260e3b201b314ed0ba0d2c5953f4eda50650670dc2fea9bd66f0fbc78b87f4186f41219bfee51c"
   },
   {
    "symbol": "SUPER",
@@ -2201,11 +2298,11 @@
     "buyToken": "0xa1428174F516F527fafdD146b883bB4428682737",
     "sellAmount": 100000000000000,
     "buyAmount": 130745457494184,
-    "expiry": 1797660980,
-    "salt": 1797574580400619066
+    "expiry": 1797662425,
+    "salt": 1797576025688882066
    },
    "buy_amount_human": 0.000130745457494184,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 6.537272874709181e+17,
    "snapshot_dev_bps": 285.26,
@@ -2224,10 +2321,10 @@
     "buyToken": "0xa1428174F516F527fafdD146b883bB4428682737",
     "sellAmount": "100000000000000",
     "buyAmount": "130745457494184",
-    "expiry": "1797660980",
-    "salt": "1797574580400619066"
+    "expiry": "1797662425",
+    "salt": "1797576025688882066"
    },
-   "signature": "0x4682ac45664da5ddd7191f5b5db45ad42ce311d86216fb7f98be1707aae9011e76050c034294a1e94bce30349944bc5d447b1c7cb4a281db96daca43bf07a7e51c"
+   "signature": "0x38b2013d73c5765cc5be70eb340d4808fa64b8f80d080a5e366ecab71f3566e23c1f23aed2d39a2f4dea9a2c552299aa1bcd22c696b0099bae9c6f45d13aa2941c"
   },
   {
    "symbol": "IFARM",
@@ -2237,11 +2334,11 @@
     "buyToken": "0xab0b2ddB9C7e440fAc8E140A89c0dbCBf2d7Bbff",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619067
+    "expiry": 1797662425,
+    "salt": 1797576025688882067
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 7052083835123331.0,
    "snapshot_dev_bps": 1528.24,
@@ -2260,10 +2357,10 @@
     "buyToken": "0xab0b2ddB9C7e440fAc8E140A89c0dbCBf2d7Bbff",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619067"
+    "expiry": "1797662425",
+    "salt": "1797576025688882067"
    },
-   "signature": "0x9335f8157d1d32bb97661d88a03683889adae6aac8df90b4f8263a292a1c12f17213fb47620f99b77e3cd78208fde78086b6c114f331fb77757171e34005f9a01c"
+   "signature": "0xe284c1c955c893b19896cf2ebdc19aac20cf8f7b9c1556ba7daaf2cf877c9ac90691d83655b16a363df04e9d58dc3c54f7652ff5def9752603d80ebb27d402a81b"
   },
   {
    "symbol": "CTSI",
@@ -2273,11 +2370,11 @@
     "buyToken": "0x2727Ab1c2D22170ABc9b595177B2D5C6E1Ab7B7B",
     "sellAmount": 100000000000000,
     "buyAmount": 834747627871528,
-    "expiry": 1797660980,
-    "salt": 1797574580400619068
+    "expiry": 1797662425,
+    "salt": 1797576025688882068
    },
    "buy_amount_human": 0.000834747627871528,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 4.1728663062989046e+18,
    "snapshot_dev_bps": 2.09,
@@ -2296,10 +2393,10 @@
     "buyToken": "0x2727Ab1c2D22170ABc9b595177B2D5C6E1Ab7B7B",
     "sellAmount": "100000000000000",
     "buyAmount": "834747627871528",
-    "expiry": "1797660980",
-    "salt": "1797574580400619068"
+    "expiry": "1797662425",
+    "salt": "1797576025688882068"
    },
-   "signature": "0xdc1cbd030cc25994a238f7c33d9f825c600ab38badee465ff92650ac2914722c1102885daed69ce4c279e3f5a28569c48b7214ddb7fc367b38b7026fa9fcf6a91c"
+   "signature": "0x468dc76d54b22e07c8e61187f80aedbe008fbbd4394c662f1063cc851e8e0d8060b19799d2837ed79c23851761081733226ed09ac6a0b2576d33a46139e84e0c1c"
   },
   {
    "symbol": "HEX",
@@ -2309,11 +2406,11 @@
     "buyToken": "0x23D29D30e35C5e8D321e1dc9A8a61BFD846D4C5C",
     "sellAmount": 100000000000000,
     "buyAmount": 3192301,
-    "expiry": 1797660980,
-    "salt": 1797574580400619070
+    "expiry": 1797662425,
+    "salt": 1797576025688882070
    },
    "buy_amount_human": 0.03192301,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 14556960330.629671,
    "snapshot_dev_bps": 879.96,
@@ -2332,10 +2429,10 @@
     "buyToken": "0x23D29D30e35C5e8D321e1dc9A8a61BFD846D4C5C",
     "sellAmount": "100000000000000",
     "buyAmount": "3192301",
-    "expiry": "1797660980",
-    "salt": "1797574580400619070"
+    "expiry": "1797662425",
+    "salt": "1797576025688882070"
    },
-   "signature": "0x499fbfa31dc9cba502d7b8bd2dfdf331e51c70c8070b6f75d1dd400a224c36d11a481f12279390f0bc3ec594f1d37e32859301f60e353d1760eee4850ff14a2f1c"
+   "signature": "0x516fc623417d75b6ef183527fb4984fa55cccfb21ccad59f4722269a67c92064631e39d79ff68a3148df0d54c7bff3a5fdd393abffd239101a46dda4c23bc7ce1c"
   },
   {
    "symbol": "SWAP",
@@ -2345,11 +2442,11 @@
     "buyToken": "0x3809dcDd5dDe24B37AbE64A5a339784c3323c44F",
     "sellAmount": 100000000000000,
     "buyAmount": 436800856418060,
-    "expiry": 1797660980,
-    "salt": 1797574580400619071
+    "expiry": 1797662425,
+    "salt": 1797576025688882071
    },
    "buy_amount_human": 0.00043680085641806,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.1840042820902953e+18,
    "snapshot_dev_bps": 526.38,
@@ -2368,10 +2465,10 @@
     "buyToken": "0x3809dcDd5dDe24B37AbE64A5a339784c3323c44F",
     "sellAmount": "100000000000000",
     "buyAmount": "436800856418060",
-    "expiry": "1797660980",
-    "salt": "1797574580400619071"
+    "expiry": "1797662425",
+    "salt": "1797576025688882071"
    },
-   "signature": "0xe11dc8d66c49571e570145beacc8e1d2682c294eae8f95a46f6f88facb8fe45c21588d7c7de6ac990b6d7e50811cdc62fd534b081542fc6667e7500dca9c2a431b"
+   "signature": "0xf26460ae9404d821695c7ff0a9a9e6be2843cd92dede8d513dbf0e9a7ad7eb97298bce0e70ed7c2e5ba55749dee258b076d0a0d392c714bf5d0fe11eb7defa5c1b"
   },
   {
    "symbol": "KRW",
@@ -2381,11 +2478,11 @@
     "buyToken": "0x6c3B2f402CD7d22AE2C319B9d2f16f57927a4A17",
     "sellAmount": 100000000000000,
     "buyAmount": 12096158047862914594,
-    "expiry": 1797660980,
-    "salt": 1797574580400619072
+    "expiry": 1797662425,
+    "salt": 1797576025688882072
    },
    "buy_amount_human": 12.096158047862914,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 5.883030674232497e+22,
    "snapshot_dev_bps": 272.89,
@@ -2404,10 +2501,10 @@
     "buyToken": "0x6c3B2f402CD7d22AE2C319B9d2f16f57927a4A17",
     "sellAmount": "100000000000000",
     "buyAmount": "12096158047862914594",
-    "expiry": "1797660980",
-    "salt": "1797574580400619072"
+    "expiry": "1797662425",
+    "salt": "1797576025688882072"
    },
-   "signature": "0x564b603598036b293bd643f7ec477468604b268b8ab83b147341a38616b1b1285281a01a2514c6470810380582bc9b9127dc2ddfc5214d1277e5ff82ee1746f31b"
+   "signature": "0xa467ec5fbde5929340e52614c04460db63543a4ad62a93929f87aa19671c923368ed03b55e25f74fed0d9fcc0574e55a44d13adf4c72e8ff7c7696f0a883bdb01c"
   },
   {
    "symbol": "TEL",
@@ -2417,21 +2514,21 @@
     "buyToken": "0xdF7837DE1F2Fa4631D716CF2502f8b230F1dcc32",
     "sellAmount": 100000000000000,
     "buyAmount": 39355165,
-    "expiry": 1797660980,
-    "salt": 1797574580400619073
+    "expiry": 1797662425,
+    "salt": 1797576025688882073
    },
    "buy_amount_human": 393551.65,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
-   "live_raw_per_wpol": 3963.1869045308185,
-   "snapshot_dev_bps": 2426.98,
-   "bid_vs_market_x": 1.007030946136503e-08,
-   "bid_vs_ref_x": 1.007030946136503e-08,
+   "live_raw_per_wpol": 3979.755695121676,
+   "snapshot_dev_bps": 2478.93,
+   "bid_vs_market_x": 1.0112410137580863e-08,
+   "bid_vs_ref_x": 1.0112410137580863e-08,
    "capped": false,
    "supply_tier": "gap",
    "supply_whole": 39355164685.0,
    "supply_source": "file",
-   "pool_wpol": 27534.90931130306,
+   "pool_wpol": 27477.956281096947,
    "sell_check": "legacy-pair-origin",
    "edge_bps": null,
    "order_str": {
@@ -2440,10 +2537,10 @@
     "buyToken": "0xdF7837DE1F2Fa4631D716CF2502f8b230F1dcc32",
     "sellAmount": "100000000000000",
     "buyAmount": "39355165",
-    "expiry": "1797660980",
-    "salt": "1797574580400619073"
+    "expiry": "1797662425",
+    "salt": "1797576025688882073"
    },
-   "signature": "0xffd619e9113be2df831d404aa22efe2ea2cef186dc25530b0a837be1318f0ea940d62da92863453ecc39bbceb8b1592d9459fe65ece0900a3e515d3a6190da0f1c"
+   "signature": "0x37208a7f5c6f5765e34de73b3756459f09230d58cc4df6937f6a049607c2225836956500faaf74b3451e263cd5fcda0965eef60fd12945bd8513a8005f7948b41b"
   },
   {
    "symbol": "COSMIC",
@@ -2453,11 +2550,11 @@
     "buyToken": "0xa5Eb60CA85898f8b26e18fF7c7E43623ccbA772C",
     "sellAmount": 100000000000000,
     "buyAmount": 243989052699256323,
-    "expiry": 1797660980,
-    "salt": 1797574580400619074
+    "expiry": 1797662425,
+    "salt": 1797576025688882074
    },
    "buy_amount_human": 0.24398905269925633,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.1613132015474314e+21,
    "snapshot_dev_bps": 480.61,
@@ -2476,10 +2573,10 @@
     "buyToken": "0xa5Eb60CA85898f8b26e18fF7c7E43623ccbA772C",
     "sellAmount": "100000000000000",
     "buyAmount": "243989052699256323",
-    "expiry": "1797660980",
-    "salt": "1797574580400619074"
+    "expiry": "1797662425",
+    "salt": "1797576025688882074"
    },
-   "signature": "0x0205c30abec6b16102b98df8aa5d9dcaf46a26115b271f216812b24718b0e3916a131359b2e3c00b54a5068a244216eb194f754bdb2c279aaa7ec8840282976d1b"
+   "signature": "0xb12358f49923eaea6aba698181035094abe8f43e6c2de74f1acfb78731c4357c4463db95de10a4341f48048c8edac802e3eee685582fd7ceadaff0fc73df5c1e1c"
   },
   {
    "symbol": "PLR",
@@ -2489,11 +2586,11 @@
     "buyToken": "0xa6b37fC85d870711C56FbcB8afe2f8dB049AE774",
     "sellAmount": 100000000000000,
     "buyAmount": 29896778700741400,
-    "expiry": 1797660980,
-    "salt": 1797574580400619075
+    "expiry": 1797662425,
+    "salt": 1797576025688882075
    },
    "buy_amount_human": 0.0298967787007414,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.49483893503707e+20,
    "snapshot_dev_bps": 687.61,
@@ -2512,10 +2609,10 @@
     "buyToken": "0xa6b37fC85d870711C56FbcB8afe2f8dB049AE774",
     "sellAmount": "100000000000000",
     "buyAmount": "29896778700741400",
-    "expiry": "1797660980",
-    "salt": "1797574580400619075"
+    "expiry": "1797662425",
+    "salt": "1797576025688882075"
    },
-   "signature": "0x62c4893606867195db11304cf763eda79e5dd53582d4fd0d62ca3a48a30fbc6f4be1fd749fe94edb3ab847eeab77c53b4fd70f81b21a4e6ad75850d9d86277eb1c"
+   "signature": "0xe9758f65cfcb55c840d71b6fd59cd33c3c579fe20bdb19e03ed3b06643ad9d522c5b9e87e84b1ff6a7078aa97ef3385d50b79f80671ea2e198cce501f64952111c"
   },
   {
    "symbol": "GUARD",
@@ -2525,11 +2622,11 @@
     "buyToken": "0xB0B2Ef34D412d73b0Ff90A709D1779A20655165A",
     "sellAmount": 100000000000000,
     "buyAmount": 4872011993066658,
-    "expiry": 1797660980,
-    "salt": 1797574580400619076
+    "expiry": 1797662425,
+    "salt": 1797576025688882076
    },
    "buy_amount_human": 0.004872011993066658,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.4360059965333287e+19,
    "snapshot_dev_bps": 145.88,
@@ -2548,10 +2645,10 @@
     "buyToken": "0xB0B2Ef34D412d73b0Ff90A709D1779A20655165A",
     "sellAmount": "100000000000000",
     "buyAmount": "4872011993066658",
-    "expiry": "1797660980",
-    "salt": "1797574580400619076"
+    "expiry": "1797662425",
+    "salt": "1797576025688882076"
    },
-   "signature": "0x5bcd57fe5deacc43c8a4f09f967a5f874e720bba7e7d864ce55994e2b3950d6e22ac159084dfc05d2fcd4edffa2f6dd4e4c1ba743f410d677de6110178ed1ef71c"
+   "signature": "0x596b7b822aea218b9ae8475ebdbc9223e32dbf68d1b4b503f296a4ed9777f5bc3102a00b231bf7599301cf525d1753cec03f763f9700c10427fe55479c2fb8451b"
   },
   {
    "symbol": "SURE",
@@ -2561,11 +2658,11 @@
     "buyToken": "0xF88332547c680F755481Bf489D890426248BB275",
     "sellAmount": 100000000000000,
     "buyAmount": 197308372502811374,
-    "expiry": 1797660980,
-    "salt": 1797574580400619077
+    "expiry": 1797662425,
+    "salt": 1797576025688882077
    },
    "buy_amount_human": 0.19730837250281139,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 7.594501783178361e+20,
    "snapshot_dev_bps": 2301.9,
@@ -2584,10 +2681,10 @@
     "buyToken": "0xF88332547c680F755481Bf489D890426248BB275",
     "sellAmount": "100000000000000",
     "buyAmount": "197308372502811374",
-    "expiry": "1797660980",
-    "salt": "1797574580400619077"
+    "expiry": "1797662425",
+    "salt": "1797576025688882077"
    },
-   "signature": "0xef9ca4e0658b61a9e4427ebbf25dda68f3cf4fe5f2d913d52332ce861c4ee59700849e09ac6c5c8916b3f9b5dc36902af2a67a13ca15768ab82f7d51c91484f51b"
+   "signature": "0xaa2ce70573e209da78e8e48ab7b71588a476787772e2fc046f93825774cb55f17adfd9200220d6124a42b8d4aa3d131e033394d00d3f6b9f2d68eb8472f4c6261b"
   },
   {
    "symbol": "GBYTE",
@@ -2597,11 +2694,11 @@
     "buyToken": "0xAB5F7a0e20b0d056Aed4Aa4528C78da45BE7308b",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619078
+    "expiry": 1797662425,
+    "salt": 1797576025688882078
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.419508004504903e+16,
    "snapshot_dev_bps": 1261.3,
@@ -2620,10 +2717,10 @@
     "buyToken": "0xAB5F7a0e20b0d056Aed4Aa4528C78da45BE7308b",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619078"
+    "expiry": "1797662425",
+    "salt": "1797576025688882078"
    },
-   "signature": "0x5ddf78aea35d4cfdc8c491c1e1633113230a1382d8c5ff4c9d6c182da289d265281b0ca0de9cddebcccfa2f8f33d6d5a24e559248cf2f67cec8792dcdfaedcfc1c"
+   "signature": "0xe63096b4d0d49748825fb272c6071b704a941d47bda50baefd73cd6f74c943d869353f29609b98d90323b4879cf59611456744129429dd17e7b9d8b9090127481b"
   },
   {
    "symbol": "CYC",
@@ -2633,11 +2730,11 @@
     "buyToken": "0xcFb54a6D2dA14ABeCD231174FC5735B4436965D8",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619079
+    "expiry": 1797662425,
+    "salt": 1797576025688882079
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 9.54974852634482e+16,
    "snapshot_dev_bps": 6778.69,
@@ -2656,10 +2753,10 @@
     "buyToken": "0xcFb54a6D2dA14ABeCD231174FC5735B4436965D8",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619079"
+    "expiry": "1797662425",
+    "salt": "1797576025688882079"
    },
-   "signature": "0x58606da1209f59bbebed46f58da3802f51d879330d775fe431ad290b9e11ca950be6ebc80f507268c16f21c94b5163eb15d626aa7f70c359772466168a5df4de1b"
+   "signature": "0x01d0241514a70fe7e2eb55a731650c2f9e8a26baa15707dae6645d5386503436273849cc345f8dbfd697e401acf8b465d401411ce63f429335d7b4fcb9ce8c831c"
   },
   {
    "symbol": "MCHC",
@@ -2669,11 +2766,11 @@
     "buyToken": "0xee7666aACAEFaa6efeeF62ea40176d3eB21953B9",
     "sellAmount": 100000000000000,
     "buyAmount": 5067508433765139,
-    "expiry": 1797660980,
-    "salt": 1797574580400619080
+    "expiry": 1797662425,
+    "salt": 1797576025688882080
    },
    "buy_amount_human": 0.005067508433765139,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.4854725646637863e+19,
    "snapshot_dev_bps": 190.55,
@@ -2692,10 +2789,10 @@
     "buyToken": "0xee7666aACAEFaa6efeeF62ea40176d3eB21953B9",
     "sellAmount": "100000000000000",
     "buyAmount": "5067508433765139",
-    "expiry": "1797660980",
-    "salt": "1797574580400619080"
+    "expiry": "1797662425",
+    "salt": "1797576025688882080"
    },
-   "signature": "0x9a3c22cbca9038320b5cc0d23b713c79488f1641462ab37c39dd9e6dbf1ea0ce13f5e3526dfe5b640627e7dfe6a62ff440a3e04320816c589dd39ae29321e9741c"
+   "signature": "0xc024a53da86d50f5603988fa020e7a98382bac587d7b8e496dcf23826852ce59347a6211aa2f7f40135da5c2d91c53f1c47c78c0e13c4cf77a32a03cbc05ee591c"
   },
   {
    "symbol": "ADS",
@@ -2705,11 +2802,11 @@
     "buyToken": "0x598e49f01bEfeB1753737934a5b11fea9119C796",
     "sellAmount": 100000000000000,
     "buyAmount": 10000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619081
+    "expiry": 1797662425,
+    "salt": 1797576025688882081
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 22331100145.439674,
    "snapshot_dev_bps": 116.32,
@@ -2728,10 +2825,10 @@
     "buyToken": "0x598e49f01bEfeB1753737934a5b11fea9119C796",
     "sellAmount": "100000000000000",
     "buyAmount": "10000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619081"
+    "expiry": "1797662425",
+    "salt": "1797576025688882081"
    },
-   "signature": "0x7c782372d4398b67f8bff74f474ada4682105c3864cd0b8281ba412f5359671c3cbbef92159baec9ca747273f09a7aec62aee7b26007a1d43c64809bec5fced21b"
+   "signature": "0x900052d84201dca6e02a1601fa27ef6bbd2c324e8079b18e63a44b9edddabc1252ac57f1a51e0c00836f92703d6cfe8a0bdf20bb1ac38ecafd963693f687f65e1c"
   },
   {
    "symbol": "IOEN",
@@ -2741,11 +2838,11 @@
     "buyToken": "0xd0e9c8f5Fae381459cf07Ec506C1d2896E8b5df6",
     "sellAmount": 100000000000000,
     "buyAmount": 30147116836560044,
-    "expiry": 1797660980,
-    "salt": 1797574580400619082
+    "expiry": 1797662425,
+    "salt": 1797576025688882082
    },
    "buy_amount_human": 0.030147116836560045,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.4610024855674631e+20,
    "snapshot_dev_bps": 307.51,
@@ -2764,10 +2861,10 @@
     "buyToken": "0xd0e9c8f5Fae381459cf07Ec506C1d2896E8b5df6",
     "sellAmount": "100000000000000",
     "buyAmount": "30147116836560044",
-    "expiry": "1797660980",
-    "salt": "1797574580400619082"
+    "expiry": "1797662425",
+    "salt": "1797576025688882082"
    },
-   "signature": "0x7c7fa6c4fc01df6e50638fbc21bd5a5008556c05b90c0df98a703be13e425efd61a0228f1cf9ea0c3413ba38cbeb4a699b5cf655e84699e5e80103181d1b17621c"
+   "signature": "0x708dd2f783cdcd823f5b318462f4e8e36795c6a783e8b88e7cb3ebb46ea1ebe92e03b220828da590e627b3a24cb7ed7b2ad31ba80b4a42a442148dcb7a0847ed1b"
   },
   {
    "symbol": "GAJ",
@@ -2777,11 +2874,11 @@
     "buyToken": "0xF4B0903774532AEe5ee567C02aaB681a81539e92",
     "sellAmount": 100000000000000,
     "buyAmount": 5493687341015622,
-    "expiry": 1797660980,
-    "salt": 1797574580400619083
+    "expiry": 1797662425,
+    "salt": 1797576025688882083
    },
    "buy_amount_human": 0.005493687341015622,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.6501249546105016e+19,
    "snapshot_dev_bps": 352.11,
@@ -2800,10 +2897,10 @@
     "buyToken": "0xF4B0903774532AEe5ee567C02aaB681a81539e92",
     "sellAmount": "100000000000000",
     "buyAmount": "5493687341015622",
-    "expiry": "1797660980",
-    "salt": "1797574580400619083"
+    "expiry": "1797662425",
+    "salt": "1797576025688882083"
    },
-   "signature": "0xa7989861a296b11f5743333dbf095b1d770adf9f3c70262e22ebd0d5f91daf713e0d3554092de6e26d6a1fef1e247586aeb67f72690227302566455a603e69391c"
+   "signature": "0x0be372f269661df7a772ba8ec1ae94d47622a7d66bbf95e4743c5c61c04fb8140c84e12d6e793d6b5e06185ec557bd1995d9ab5023e985a89b2d247fab99690c1c"
   },
   {
    "symbol": "CNTR",
@@ -2813,11 +2910,11 @@
     "buyToken": "0xdae89dA41a96956e9e70320Ac9c0dd077070D3a5",
     "sellAmount": 100000000000000,
     "buyAmount": 1994641790801374566,
-    "expiry": 1797660980,
-    "salt": 1797574580400619084
+    "expiry": 1797662425,
+    "salt": 1797576025688882084
    },
    "buy_amount_human": 1.9946417908013745,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 9.603012089424074e+21,
    "snapshot_dev_bps": 371.19,
@@ -2836,10 +2933,10 @@
     "buyToken": "0xdae89dA41a96956e9e70320Ac9c0dd077070D3a5",
     "sellAmount": "100000000000000",
     "buyAmount": "1994641790801374566",
-    "expiry": "1797660980",
-    "salt": "1797574580400619084"
+    "expiry": "1797662425",
+    "salt": "1797576025688882084"
    },
-   "signature": "0x7c87e2870e00a55fe8ed1233fefc307b1b5af9dd4cf509a66271f5941e5a5e4c3b7e6f0c3e19e73232bad9042abab3e330ba9d4d972e1e445231c98b71160ea51c"
+   "signature": "0x009216844107b3bc6aba480dec3fb77a0433dacb25459016944d4e7a9bfce034761290f88c585ba8f747255cde60323292c15821acd36899dbbaae3c2e4262b51b"
   },
   {
    "symbol": "KIT",
@@ -2849,11 +2946,11 @@
     "buyToken": "0x4D0Def42Cf57D6f27CD4983042a55dce1C9F853c",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619085
+    "expiry": 1797662425,
+    "salt": 1797576025688882085
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 4.038241152096193e+17,
    "snapshot_dev_bps": 573.06,
@@ -2872,10 +2969,10 @@
     "buyToken": "0x4D0Def42Cf57D6f27CD4983042a55dce1C9F853c",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619085"
+    "expiry": "1797662425",
+    "salt": "1797576025688882085"
    },
-   "signature": "0xa9372e4dfc06fd4eb4d45dfc2b59f6bed3fba51491a7c28409c5bc877c66b43f072564a3407a5b5cc8ceb6dc709d099b1bce446a644a92b381f31b787dc316b41b"
+   "signature": "0x78323e8cfb1868bb2ae53d357a0f24d4a56e0cb2e4146368a5e23a6baa3ce56109dd0fc7f6bbe84718dea44490315cd068c496da081191b298622507dc0f1ca21c"
   },
   {
    "symbol": "BCMC",
@@ -2885,11 +2982,11 @@
     "buyToken": "0xc10358f062663448a3489fC258139944534592ac",
     "sellAmount": 100000000000000,
     "buyAmount": 131756989797063985,
-    "expiry": 1797660980,
-    "salt": 1797574580400619086
+    "expiry": 1797662425,
+    "salt": 1797576025688882086
    },
    "buy_amount_human": 0.131756989797064,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 6.587849489853199e+20,
    "snapshot_dev_bps": 418.06,
@@ -2908,10 +3005,10 @@
     "buyToken": "0xc10358f062663448a3489fC258139944534592ac",
     "sellAmount": "100000000000000",
     "buyAmount": "131756989797063985",
-    "expiry": "1797660980",
-    "salt": "1797574580400619086"
+    "expiry": "1797662425",
+    "salt": "1797576025688882086"
    },
-   "signature": "0x6d8def8252a2a198fefe3208af76ba76cd9938d69409682b9f4c613787d4e85155fb2404d1cd6b87eef7c1385df0437f1e194707754c05e2fdeaee0f684c3cd71b"
+   "signature": "0x069b35a583367398a8c6cdd7f966ffc093aa5fb98a69b35b5267070b8098652d234d1772c5cba411cdeef9696dfdc352d3ce2f69d0bdf9ff8aaa9816e60c1acc1c"
   },
   {
    "symbol": "IXS",
@@ -2921,11 +3018,11 @@
     "buyToken": "0x1BA17C639BdaeCd8DC4AAc37df062d17ee43a1b8",
     "sellAmount": 100000000000000,
     "buyAmount": 823774505801918,
-    "expiry": 1797660980,
-    "salt": 1797574580400619087
+    "expiry": 1797662425,
+    "salt": 1797576025688882087
    },
    "buy_amount_human": 0.000823774505801918,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 3.8025330030712694e+18,
    "snapshot_dev_bps": 768.02,
@@ -2944,10 +3041,10 @@
     "buyToken": "0x1BA17C639BdaeCd8DC4AAc37df062d17ee43a1b8",
     "sellAmount": "100000000000000",
     "buyAmount": "823774505801918",
-    "expiry": "1797660980",
-    "salt": "1797574580400619087"
+    "expiry": "1797662425",
+    "salt": "1797576025688882087"
    },
-   "signature": "0x7d4f2348da44a023980032b1b7b30b0387385cdfc00fd6ac42a4565ca93e88481a2d20fb55dff6b56b13aab472c53a35dab46f97233addbc062562d317b10bab1c"
+   "signature": "0x4af8b82636c6a9e2db6ce876eed85a49a1c3594b2c11aaa43a83e86adc40ecf67a7cb99004ecac76322ff474b10975360a100260baa5e3c8f733f3f759f89fc91c"
   },
   {
    "symbol": "ELON",
@@ -2957,11 +3054,11 @@
     "buyToken": "0xE0339c80fFDE91F3e20494Df88d4206D86024cdF",
     "sellAmount": 100000,
     "buyAmount": 27363114509360000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619088
+    "expiry": 1797662425,
+    "salt": 1797576025688882088
    },
    "buy_amount_human": 0.02736311450936,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery-trillion",
    "live_raw_per_wpol": 6.476091935312058e+24,
    "snapshot_dev_bps": 4666.47,
@@ -2980,10 +3077,10 @@
     "buyToken": "0xE0339c80fFDE91F3e20494Df88d4206D86024cdF",
     "sellAmount": "100000",
     "buyAmount": "27363114509360000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619088"
+    "expiry": "1797662425",
+    "salt": "1797576025688882088"
    },
-   "signature": "0xcb09c82822858b3683d2a194cfdf5248f311b7dc2564b9edd0af8eb8ea43aa336a601c8621b4ee44f03bcd49118b091bbb77b25004cc90b1936a4f52bb61f0e51b"
+   "signature": "0x51a8d1830904d067478741511e35720ce3a527da1f10406628f5c7fdd85ee19525544a36e362f8b1c0ef2cbf985306fefa693c74acb9f3eb07bb45c6ff2693471c"
   },
   {
    "symbol": "FODL",
@@ -2993,11 +3090,11 @@
     "buyToken": "0x5314bA045a459f63906Aa7C76d9F337DcB7d6995",
     "sellAmount": 100000000000000,
     "buyAmount": 59712869891380486,
-    "expiry": 1797660980,
-    "salt": 1797574580400619089
+    "expiry": 1797662425,
+    "salt": 1797576025688882089
    },
    "buy_amount_human": 0.059712869891380485,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 2.9856434945690246e+20,
    "snapshot_dev_bps": 0.04,
@@ -3016,10 +3113,10 @@
     "buyToken": "0x5314bA045a459f63906Aa7C76d9F337DcB7d6995",
     "sellAmount": "100000000000000",
     "buyAmount": "59712869891380486",
-    "expiry": "1797660980",
-    "salt": "1797574580400619089"
+    "expiry": "1797662425",
+    "salt": "1797576025688882089"
    },
-   "signature": "0xe0e332ea66fb0fa95e27ddd29550bd013e436d7ae4cf645cff5a49db98f8314d2c7b7f06c7b793698d280a24e084a7cb0b23c05d019309a1df2ddda96de628991c"
+   "signature": "0xe7e127260be7019a8dbc72f481f2e08c457a99bdfc8d88c326760a3e963f9e1708803c3eb7f01fb053355bdbe299f2acac14af862594523a7c5e843ff5909ddd1c"
   },
   {
    "symbol": "DAFI",
@@ -3029,11 +3126,11 @@
     "buyToken": "0x638Df98Ad8069a15569dA5a6b01181804c47e34c",
     "sellAmount": 100000000000000,
     "buyAmount": 193739376598516138,
-    "expiry": 1797660980,
-    "salt": 1797574580400619090
+    "expiry": 1797662425,
+    "salt": 1797576025688882090
    },
    "buy_amount_human": 0.19373937659851614,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 9.287023953209273e+20,
    "snapshot_dev_bps": 412.87,
@@ -3052,10 +3149,10 @@
     "buyToken": "0x638Df98Ad8069a15569dA5a6b01181804c47e34c",
     "sellAmount": "100000000000000",
     "buyAmount": "193739376598516138",
-    "expiry": "1797660980",
-    "salt": "1797574580400619090"
+    "expiry": "1797662425",
+    "salt": "1797576025688882090"
    },
-   "signature": "0x14ab24369d2d1fb6072b49445e7327326c2fb80bf22725d05a7d4486aff3ffae6f8f4e76299a543038561acd432cb2c008b8963c1b38b7e220edfa4bf6cb74aa1c"
+   "signature": "0x8d1cfb45d2e82bdce5ea0e36bb118e5cf16c8215504336565c74633d134f580209bd329c84272550344107ea304e9d04409f820a417aa64abfe4c0a2b3c7b76a1b"
   },
   {
    "symbol": "UST",
@@ -3065,11 +3162,11 @@
     "buyToken": "0xE6469Ba6D2fD6130788E0eA9C0a0515900563b59",
     "sellAmount": 100000000000000,
     "buyAmount": 3984,
-    "expiry": 1797660980,
-    "salt": 1797574580400619091
+    "expiry": 1797662425,
+    "salt": 1797576025688882091
    },
    "buy_amount_human": 0.003984,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 19738833.94193365,
    "snapshot_dev_bps": 89.5,
@@ -3088,10 +3185,10 @@
     "buyToken": "0xE6469Ba6D2fD6130788E0eA9C0a0515900563b59",
     "sellAmount": "100000000000000",
     "buyAmount": "3984",
-    "expiry": "1797660980",
-    "salt": "1797574580400619091"
+    "expiry": "1797662425",
+    "salt": "1797576025688882091"
    },
-   "signature": "0xdb10bad265c20f1e1f207e6b3ba3767923e4acc212d53f980b9511ab3f39dafa02ba7fe662586adcac810e9dbe86accccd0e00f2fd37096c5e179795fc418c631c"
+   "signature": "0x5ef54646287a787228429a07691096d461e8b834170d7981e24a7598e5f5405b7b50dec6ae895096774707acbd4d7014bb1124bacb6f15616d0774f03013c4a21c"
   },
   {
    "symbol": "DWEB",
@@ -3101,11 +3198,11 @@
     "buyToken": "0x8839e639F210B80ffea73AedF51baed8DAc04499",
     "sellAmount": 100000000000000,
     "buyAmount": 32205764179605698,
-    "expiry": 1797660980,
-    "salt": 1797574580400619092
+    "expiry": 1797662425,
+    "salt": 1797576025688882092
    },
    "buy_amount_human": 0.032205764179605696,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.5824658403945287e+20,
    "snapshot_dev_bps": 172.78,
@@ -3124,10 +3221,10 @@
     "buyToken": "0x8839e639F210B80ffea73AedF51baed8DAc04499",
     "sellAmount": "100000000000000",
     "buyAmount": "32205764179605698",
-    "expiry": "1797660980",
-    "salt": "1797574580400619092"
+    "expiry": "1797662425",
+    "salt": "1797576025688882092"
    },
-   "signature": "0x52412af7930e727e016944bf3ce3f2bae7019c7006cfe58c16f9fdbe512c8d7a4aace683434365465dcef7840bb87714c2ee52bcdac9926bc4894c8492fa444e1b"
+   "signature": "0x735bde8dbb36368d6b54c2683afaf503913794bed9d151ade25c385a1c161b4d2e0fabde680355739de325816be4f73710f40c353f0701d542f299315a224f3f1c"
   },
   {
    "symbol": "TOWER",
@@ -3137,11 +3234,11 @@
     "buyToken": "0x2bC07124D8dAc638E290f401046Ad584546BC47b",
     "sellAmount": 100000000000000,
     "buyAmount": 139211718292081487,
-    "expiry": 1797660980,
-    "salt": 1797574580400619093
+    "expiry": 1797662425,
+    "salt": 1797576025688882093
    },
    "buy_amount_human": 0.13921171829208148,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 6.960585914604074e+20,
    "snapshot_dev_bps": 184.75,
@@ -3160,10 +3257,10 @@
     "buyToken": "0x2bC07124D8dAc638E290f401046Ad584546BC47b",
     "sellAmount": "100000000000000",
     "buyAmount": "139211718292081487",
-    "expiry": "1797660980",
-    "salt": "1797574580400619093"
+    "expiry": "1797662425",
+    "salt": "1797576025688882093"
    },
-   "signature": "0x4e67b362d990838ff3386861a0cdf655d4be8cfc044fb2761a30d971ea9bbd5b0cf6edcd6e1d77b6ab5e03763be26847cee25ac382abf0fb3f089415cd7574881c"
+   "signature": "0xa9c46595042db00aef65d89542a5d0a11fa4f5da2ba6749ddeec6fd59ca0ba6539bce74339fe58d2dba837ee7e4edd0f0492e24fd9a3f2370e09891c52cab02b1b"
   },
   {
    "symbol": "UFI",
@@ -3173,11 +3270,11 @@
     "buyToken": "0x3c205C8B3e02421Da82064646788c82f7bd753B9",
     "sellAmount": 100000000000000,
     "buyAmount": 15863556048669604,
-    "expiry": 1797660980,
-    "salt": 1797574580400619094
+    "expiry": 1797662425,
+    "salt": 1797576025688882094
    },
    "buy_amount_human": 0.015863556048669604,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 6.001892150553698e+19,
    "snapshot_dev_bps": 2433.11,
@@ -3196,10 +3293,10 @@
     "buyToken": "0x3c205C8B3e02421Da82064646788c82f7bd753B9",
     "sellAmount": "100000000000000",
     "buyAmount": "15863556048669604",
-    "expiry": "1797660980",
-    "salt": "1797574580400619094"
+    "expiry": "1797662425",
+    "salt": "1797576025688882094"
    },
-   "signature": "0x0cd69fc319a94c839080ef8bd0e32b3bfce06ea1fd95d1d6f31fbffa78f4be583039a8a731ea687e6e4914a08ced536640b4965be37f6a104d7cc1fe8e2969701c"
+   "signature": "0xba018485a2f0b5a914fc19b76915d41e0551af2a887524f25a429f2bbe57d92d1c0c472bbaf6e294691676628302079756a30c163cdec9740611f9ae25299ef61c"
   },
   {
    "symbol": "REVV",
@@ -3209,11 +3306,11 @@
     "buyToken": "0x70c006878a5A50Ed185ac4C87d837633923De296",
     "sellAmount": 100000000000000,
     "buyAmount": 193350469101586285,
-    "expiry": 1797660980,
-    "salt": 1797574580400619095
+    "expiry": 1797662425,
+    "salt": 1797576025688882095
    },
    "buy_amount_human": 0.1933504691015863,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 9.26324665129712e+20,
    "snapshot_dev_bps": 418.18,
@@ -3232,10 +3329,10 @@
     "buyToken": "0x70c006878a5A50Ed185ac4C87d837633923De296",
     "sellAmount": "100000000000000",
     "buyAmount": "193350469101586285",
-    "expiry": "1797660980",
-    "salt": "1797574580400619095"
+    "expiry": "1797662425",
+    "salt": "1797576025688882095"
    },
-   "signature": "0x42785c8a32fb2abef35e54b49c028eb0d1e7731f3824eaf116da5f6dcd465abd504dc3bed544e6c6b7ad4646c62998443ebf0b249ed46fb76a521104084c1ba41b"
+   "signature": "0x3ac7663995b11c80d668ae58451769e5e9dc9ccea2b2e56e7e949c7f43e4bf64166e4681cc0802f78373293699f4e7e0e3eeee3c565b3cefe924214e361ef6db1c"
   },
   {
    "symbol": "STMATIC",
@@ -3245,11 +3342,11 @@
     "buyToken": "0x3A58a54C066FdC0f2D55FC9C89F0415C92eBf3C4",
     "sellAmount": 100000000000000,
     "buyAmount": 174305901609479,
-    "expiry": 1797660980,
-    "salt": 1797574580400619096
+    "expiry": 1797662425,
+    "salt": 1797576025688882096
    },
    "buy_amount_human": 0.000174305901609479,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 8.715295080473934e+17,
    "snapshot_dev_bps": 19.73,
@@ -3268,10 +3365,10 @@
     "buyToken": "0x3A58a54C066FdC0f2D55FC9C89F0415C92eBf3C4",
     "sellAmount": "100000000000000",
     "buyAmount": "174305901609479",
-    "expiry": "1797660980",
-    "salt": "1797574580400619096"
+    "expiry": "1797662425",
+    "salt": "1797576025688882096"
    },
-   "signature": "0x3916c5b19d4ff4f0b2ec2b229673a37a84663ef0867b83386aaa856e35b883786f2d5b540dae3b37c3b407d17e7863754bbad7099760fc28431bfc2da0290e5f1b"
+   "signature": "0x53f7e3f0895d8816111d0403658888da210b1b53e070cf92a5087df30b45528858a744e144e8b28e0a78b9b012a141fed559bf616e5c9309b2284cd7cb498e6f1b"
   },
   {
    "symbol": "PPC",
@@ -3281,11 +3378,11 @@
     "buyToken": "0x91E7E32C710661C44ae44D10Aa86135d91C3Ed65",
     "sellAmount": 100000000000000,
     "buyAmount": 100,
-    "expiry": 1797660980,
-    "salt": 1797574580400619097
+    "expiry": 1797662425,
+    "salt": 1797576025688882097
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 213555.51370528052,
    "snapshot_dev_bps": 369.18,
@@ -3304,10 +3401,10 @@
     "buyToken": "0x91E7E32C710661C44ae44D10Aa86135d91C3Ed65",
     "sellAmount": "100000000000000",
     "buyAmount": "100",
-    "expiry": "1797660980",
-    "salt": "1797574580400619097"
+    "expiry": "1797662425",
+    "salt": "1797576025688882097"
    },
-   "signature": "0x53ba953ea5a6fcadef8cf698dec06dd289a23bda33214ae7e82d5cbe3f0d842c0ea1c654a53ee54024f1e6451842e7607daad0cae9f80daa79943eae05279e491b"
+   "signature": "0xfa60e31bd81d86426adc561e80d7ce63591ed17adb189ffe5035016b30af00bb102b05ee5b6e9c6556588c985d8af4862796c7b6eb0e968b7d39866aca22d8991c"
   },
   {
    "symbol": "FLUID",
@@ -3317,11 +3414,11 @@
     "buyToken": "0xf50D05A1402d0adAfA880D36050736f9f6ee7dee",
     "sellAmount": 100000000000000,
     "buyAmount": 100000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619098
+    "expiry": 1797662425,
+    "salt": 1797576025688882098
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 5.7366410692904264e+16,
    "snapshot_dev_bps": 767.9,
@@ -3340,10 +3437,10 @@
     "buyToken": "0xf50D05A1402d0adAfA880D36050736f9f6ee7dee",
     "sellAmount": "100000000000000",
     "buyAmount": "100000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619098"
+    "expiry": "1797662425",
+    "salt": "1797576025688882098"
    },
-   "signature": "0x24d52f3c18c1e898ed0abec9b9c0479ee37c4f4db5d5f6fdb434175e795823f40e2ad32f47b6609507484c8e7317cc772757198aa3100ea8e822b71fd2123aa91b"
+   "signature": "0xe9caf79879e5bd2f7a64f5dabaf7355d20e1dc2b64f83cddc58c1c222e0d6f101e59ab5d310b66347284a95d8dc84db45cb881f253bd7bb9c590c29539625f731b"
   },
   {
    "symbol": "MATICX",
@@ -3353,11 +3450,11 @@
     "buyToken": "0xfa68FB4628DFF1028CFEc22b4162FCcd0d45efb6",
     "sellAmount": 100000000000000,
     "buyAmount": 168115335571200,
-    "expiry": 1797660980,
-    "salt": 1797574580400619099
+    "expiry": 1797662425,
+    "salt": 1797576025688882099
    },
    "buy_amount_human": 0.0001681153355712,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 8.405766778559956e+17,
    "snapshot_dev_bps": 51.04,
@@ -3376,10 +3473,10 @@
     "buyToken": "0xfa68FB4628DFF1028CFEc22b4162FCcd0d45efb6",
     "sellAmount": "100000000000000",
     "buyAmount": "168115335571200",
-    "expiry": "1797660980",
-    "salt": "1797574580400619099"
+    "expiry": "1797662425",
+    "salt": "1797576025688882099"
    },
-   "signature": "0xfc37e1520d297f0e92050da254f65492d1214f490baf81ef6f4ba109b18c535f7d1a13919b990e15d0483ac4736595b00e94749e529c6ad0b9fa6b8ac41bd20c1c"
+   "signature": "0x4bf387d8e7f6fbcb826716d3d9b3f0c6fa518e16e05babc009975f2fb359b17268aba08ca3509624171d9210299366d8922fe15723e939c1b306211848b269f01b"
   },
   {
    "symbol": "JM",
@@ -3389,11 +3486,11 @@
     "buyToken": "0x388D819724dD6d71760A38F00dc01D310d879771",
     "sellAmount": 100000000000000,
     "buyAmount": 373225174,
-    "expiry": 1797660980,
-    "salt": 1797574580400619100
+    "expiry": 1797662425,
+    "salt": 1797576025688882100
    },
    "buy_amount_human": 3.73225174,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1829134224547.9553,
    "snapshot_dev_bps": 198.23,
@@ -3412,10 +3509,10 @@
     "buyToken": "0x388D819724dD6d71760A38F00dc01D310d879771",
     "sellAmount": "100000000000000",
     "buyAmount": "373225174",
-    "expiry": "1797660980",
-    "salt": "1797574580400619100"
+    "expiry": "1797662425",
+    "salt": "1797576025688882100"
    },
-   "signature": "0xa6c98fe49fcdd7628d1f4a6e581619a74bb030e2a6f9b062a163ca84218df1d50571da7984d4d073996240462094388f38ef54b3ae5fa8c5e0f426828fcc31d21b"
+   "signature": "0xc74c39e3537194bde5895a6ef3f962a3c8c1e8356f847108f4211f74f70a97dd468339798dcbff638daf90155f5657d059e3ab3094fc727bd461ce60f555948f1c"
   },
   {
    "symbol": "JPYC",
@@ -3425,11 +3522,11 @@
     "buyToken": "0x431D5dfF03120AFA4bDf332c61A6e1766eF37BDB",
     "sellAmount": 100000000000000,
     "buyAmount": 1958405738806391,
-    "expiry": 1797660980,
-    "salt": 1797574580400619101
+    "expiry": 1797662425,
+    "salt": 1797576025688882101
    },
    "buy_amount_human": 0.001958405738806391,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 9.792028694031954e+18,
    "snapshot_dev_bps": 372.02,
@@ -3448,10 +3545,10 @@
     "buyToken": "0x431D5dfF03120AFA4bDf332c61A6e1766eF37BDB",
     "sellAmount": "100000000000000",
     "buyAmount": "1958405738806391",
-    "expiry": "1797660980",
-    "salt": "1797574580400619101"
+    "expiry": "1797662425",
+    "salt": "1797576025688882101"
    },
-   "signature": "0x1b78727a907208ab28c10f8476c0f3621caf67c8bbe20def313fee16239c68f37bf6d364654c067cbd5687741949cf16a40e3cf1f1b84da453c4e105cdf8b55c1c"
+   "signature": "0xf7d37e3aa03090f21fb69456b66bf189d2c3fbc18d14899e7bc411af95ccf0a57702664a4d8686d971f806c0af7ee7fb38ae82ed83a3ac4159b742dfa279b3b41b"
   },
   {
    "symbol": "PIKA",
@@ -3461,11 +3558,11 @@
     "buyToken": "0xFFb89d7637Cf4860884ED48b57Ae5562bF64e10F",
     "sellAmount": 100000000000000,
     "buyAmount": 9241305532120000000000000,
-    "expiry": 1797660980,
-    "salt": 1797574580400619102
+    "expiry": 1797662425,
+    "salt": 1797576025688882102
    },
    "buy_amount_human": 9241305.53212,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 5.568327804749754e+25,
    "snapshot_dev_bps": 0.0,
@@ -3484,10 +3581,10 @@
     "buyToken": "0xFFb89d7637Cf4860884ED48b57Ae5562bF64e10F",
     "sellAmount": "100000000000000",
     "buyAmount": "9241305532120000000000000",
-    "expiry": "1797660980",
-    "salt": "1797574580400619102"
+    "expiry": "1797662425",
+    "salt": "1797576025688882102"
    },
-   "signature": "0x38ab9e0ed90f33e23b3f86b6ace0f71bc06faa16048e36bc5fca2437aedcafe636d1957178ba2576d4f2c34c5294a5cdf28c632284842f6d518b2f1d9bdd249b1b"
+   "signature": "0xcbafcb90c1c22bf8ad389d880757907ec9e819f4ede324ffded4cb85e92e71593d05a80039c0e5c813831ea9482859ffa9aceee868eea703ab55d1650b796c971b"
   },
   {
    "symbol": "USDT0",
@@ -3497,21 +3594,21 @@
     "buyToken": "0xc2132D05D31c914a87C6611C10748AEb04B58e8F",
     "sellAmount": 100000000000000,
     "buyAmount": 100,
-    "expiry": 1797660980,
-    "salt": 1797574580400619103
+    "expiry": 1797662425,
+    "salt": 1797576025688882103
    },
    "buy_amount_human": 0.0001,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
-   "live_raw_per_wpol": 59263.30674677535,
-   "snapshot_dev_bps": 539.4,
-   "bid_vs_market_x": 0.05926330674677535,
+   "live_raw_per_wpol": 59669.193376206254,
+   "snapshot_dev_bps": 474.61,
+   "bid_vs_market_x": 0.059669193376206256,
    "bid_vs_ref_x": 0.06264225947798516,
    "capped": false,
    "supply_tier": "unit",
    "supply_whole": 753003999.0,
    "supply_source": "file",
-   "pool_wpol": 790057.516990438,
+   "pool_wpol": 787399.4132747096,
    "sell_check": "legacy-pair-origin",
    "edge_bps": null,
    "order_str": {
@@ -3520,10 +3617,10 @@
     "buyToken": "0xc2132D05D31c914a87C6611C10748AEb04B58e8F",
     "sellAmount": "100000000000000",
     "buyAmount": "100",
-    "expiry": "1797660980",
-    "salt": "1797574580400619103"
+    "expiry": "1797662425",
+    "salt": "1797576025688882103"
    },
-   "signature": "0xf30aada66b02711e9bdb6d4ff0c39b45a80e353c83676a115e149518ddf06f8a0e7754cec698661a6675882174693de8aa7551078930eedfcd3d1a96653632dd1b"
+   "signature": "0xe29ded9f5ab281edfb884cb32cd8c411b2e2697d3436475c16801d3ae34628f20f3f1712c1e3c6350f0af23f1a31b44394db4f07c4942a2f997b32bd096786c61b"
   },
   {
    "symbol": "PSP",
@@ -3533,11 +3630,11 @@
     "buyToken": "0x42d61D766B85431666B39B89C43011f24451bFf6",
     "sellAmount": 100000000000000,
     "buyAmount": 25281319839378900,
-    "expiry": 1797660980,
-    "salt": 1797574580400619104
+    "expiry": 1797662425,
+    "salt": 1797576025688882104
    },
    "buy_amount_human": 0.0252813198393789,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 1.264065991968945e+20,
    "snapshot_dev_bps": 229.12,
@@ -3556,10 +3653,10 @@
     "buyToken": "0x42d61D766B85431666B39B89C43011f24451bFf6",
     "sellAmount": "100000000000000",
     "buyAmount": "25281319839378900",
-    "expiry": "1797660980",
-    "salt": "1797574580400619104"
+    "expiry": "1797662425",
+    "salt": "1797576025688882104"
    },
-   "signature": "0x0f189414aa6a4be178b2d35b8dfd0c21c42c9180e9bfb242a08b2420dc26dffd1b3e9ba99bc79648aed6ec07058a6c16b33df0db0ee04b912524ce7b84da67081b"
+   "signature": "0x007c98633b5bed0fcf593aefb82dde959848f8ad641c509c01c9504262bb1c2e5b593d1734af9489e0821765c6dd1a8ad924553be20deef2b4d396985e2a5b251c"
   },
   {
    "symbol": "MARCO",
@@ -3569,11 +3666,11 @@
     "buyToken": "0xF31A621A0e75d90fdA320EeE52956D718Fa34615",
     "sellAmount": 100000000000000,
     "buyAmount": 93407785397546568,
-    "expiry": 1797660980,
-    "salt": 1797574580400619105
+    "expiry": 1797662425,
+    "salt": 1797576025688882105
    },
    "buy_amount_human": 0.09340778539754657,
-   "expiry": 1797660980,
+   "expiry": 1797662425,
    "pricing": "lottery",
    "live_raw_per_wpol": 4.6683361608386445e+20,
    "snapshot_dev_bps": 4.4,
@@ -3592,10 +3689,10 @@
     "buyToken": "0xF31A621A0e75d90fdA320EeE52956D718Fa34615",
     "sellAmount": "100000000000000",
     "buyAmount": "93407785397546568",
-    "expiry": "1797660980",
-    "salt": "1797574580400619105"
+    "expiry": "1797662425",
+    "salt": "1797576025688882105"
    },
-   "signature": "0x0ba92a0b8226fc691585ce6f0bd880e9e35494b244fb387aedd225d9d62f3b582a54ce3982b7e4312c300530fb60afd04f521d87a80dd9d0e6f0fffe6cee734f1b"
+   "signature": "0x88cea944e96888765013d60157f6e074ea963dd905b388a10934037f75d4d21942ca8a2358d6c0f1681876827c3f136f9de55887cb148f3962f2ec53bfb647141c"
   }
  ]
 }
