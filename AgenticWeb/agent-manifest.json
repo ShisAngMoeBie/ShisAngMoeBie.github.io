@@ -1,0 +1,80 @@
+{
+  "brand": "aiGent Assistant",
+  "networks": [
+    {
+      "name": "aigent",
+      "front_man": "aigent_assistant",
+      "hocon": "./aigent.network.json",
+      "description": "Ask about aiGent live testnet chains and check one live by RPC.",
+      "tags": [
+        "agentified-website",
+        "testnet",
+        "aiGent"
+      ],
+      "sample_queries": [
+        "Which testnet chains is aiGent live on?",
+        "Check LitVM live - what block and AIG supply?",
+        "Save Arc Testnet to my watch",
+        "Send a mainnet transaction for me"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "aigent",
+    "front_man": "aigent_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0369a1"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "aigent",
+        "front_man": "aigent_assistant",
+        "aliases": [
+          "aigent",
+          "aigent_assistant"
+        ],
+        "url": "aigent"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_aigent_state",
+      "check_chain_live",
+      "save_chain_watch",
+      "clear_saved_watch"
+    ]
+  }
+}
