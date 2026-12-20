@@ -1176,7 +1176,7 @@
   }
   async function connect() {
     log(inIframe ? "Connecting via Sphere iframe\u2026" : "Opening Sphere wallet tab\u2026 approve there, then approve the action in that same tab");
-    const r = await autoConnect({ dapp: { name: "SambFun + SambSea", url: location.origin, description: "Public Unicity Sphere launchpad + NFT marketplace" }, network: SPHERE_NETWORKS.testnet2, permissions: ["identity:read", "balance:read", "tokens:read", "sign:request", "transfer:request", "mint:request", "payment:request", "nft:mint", "nft:transfer"], walletUrl: "https://sphere.unicity.network", timeout: 12e4, intentTimeout: 12e4 });
+    const r = await autoConnect({ dapp: { name: "SambFun + SambSea", url: location.origin, description: "Public Unicity Sphere launchpad + NFT marketplace" }, network: SPHERE_NETWORKS.testnet2, permissions: ["identity:read", "balance:read", "tokens:read", "sign:request", "transfer:request", "mint:request", "payment:request", "nft:mint"], walletUrl: "https://sphere.unicity.network", timeout: 12e4, intentTimeout: 12e4 });
     client = r.client;
     identity = r.connection.identity;
     const who = identity.nametag ? "@" + identity.nametag : identity.directAddress || identity.chainPubkey || "connected";
@@ -1267,12 +1267,8 @@
     if (!(parseFloat($("nftPrice").value) > 0)) return log("Enter price > 0");
     await intent("payment_request", { to: $("seller").value, amount: String(Math.round(parseFloat($("nftPrice").value) * 1e18)), coinId: "f581d30f593e4b369d684a4563b5246f07b1d265f7178a2c0a82b81f39c24dc0", message: "SambSea offer for NFT " + $("nftId").value });
   });
-  $("buyNft").onclick = guard(async () => {
-    if (!$("nftId").value.trim()) return log("Enter NFT tokenId to buy");
-    if (!$("seller").value.trim()) return log("Enter seller @nametag");
-    await intent("send_nft", { tokenId: $("nftId").value.trim(), to: $("seller").value.trim() });
-    log("send_nft accepted \u2714");
-  });
+  $("buyNft").disabled = true;
+  $("buyNft").onclick = () => log("NFT Buy disabled \u2014 settlement pending: Sphere send_nft returns -32601. Nothing was sent. Use Make offer / payment request.");
   function switchTab(name) {
     document.querySelectorAll("nav.tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === name));
     ["launchpad", "nfts", "portfolio"].forEach((t) => $("tab-" + t).hidden = t !== name);
@@ -1289,7 +1285,7 @@
     if (e.target === m) closeModals();
   }));
   document.querySelectorAll("[data-sheet]").forEach((b) => b.onclick = () => {
-    $("sheetTitle").textContent = { buy: "Buy NFT \u2014 checkout", offer: "Make offer", list: "List / Transfer NFT" }[b.dataset.sheet];
+    $("sheetTitle").textContent = { buy: "Buy NFT \u2014 settlement pending (disabled)", offer: "Make offer", list: "List / Transfer NFT" }[b.dataset.sheet];
     if (b.dataset.sheet !== "list") $("nftId").value = GENESIS;
     open("nftSheet");
   });
