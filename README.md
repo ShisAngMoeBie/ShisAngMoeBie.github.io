@@ -19,3 +19,6 @@ Master copy lives in `~/workspace/shisangmoebie.github.io/` on Muse's machine.
 
 - Public info only — never put private keys, seeds, tokens or passwords in this repo.
 - A found Bitcoin Puzzle key is never published; a solve may be announced as puzzle # / date / ops only.
+
+<!-- referral: muse.ai:4FYQ09; unicity-spherequests:SG2O70GM -->
+<sub>muse.ai invite [4FYQ09](https://muse.ai) · Unicity SphereQuests invite [SG2O70GM](https://sphere.unicity.network) (@sol)</sub>
