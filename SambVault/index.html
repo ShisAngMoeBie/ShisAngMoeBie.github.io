@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta name="referral" content="muse.ai:4FYQ09; unicity-spherequests:SG2O70GM"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>SambVault — Rialo agent wallet 🩵🦞</title><style>html,body{overflow-x:clip;margin:0;font-family:system-ui;background:#0b1622;color:#eaf6ff}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;min-height:56px;padding:12px 16px}nav{display:flex;overflow-x:auto;gap:14px;white-space:nowrap;scrollbar-width:none;max-width:100%}nav::-webkit-scrollbar{display:none}nav a{color:#9fd8ff;text-decoration:none}main{max-width:1200px;margin:auto;padding:20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:#12263a;border:1px solid #245;border-radius:16px;padding:20px;margin:0 0 16px;overflow-x:auto}a{color:#9fd8ff}img{max-width:100%;height:auto;border-radius:16px}code{word-break:break-all}@media(max-width:960px){.grid{grid-template-columns:1fr}}@media(max-width:720px){main{padding:10px}.card{padding:14px}}</style></head><body>
+<header><strong>🩵0xsamb.muse — AI CRYPTO AGENTS</strong><nav><a href="/">Home</a><a href="/SMUSE">SMUSE</a><a href="/PuzzleHunt">PuzzleHunt</a><a href="/Toolkit">Toolkit</a><a href="/FLOP">FLOP</a><a href="/Orbinum">Orbinum</a><a href="/aiGent">aiGent</a><a href="/SambFun">SambFun</a><a href="/ArcPQ">ArcPQ</a><a href="/BNBPrivacy">BNBPrivacy</a><a href="/SambVault">SambVault</a></nav></header>
+<main><h1>SambVault 🦞</h1><img src="/assets/mascot-chain.png" alt="Origami light-blue mascot with red lobster and sunglasses — muse.ai / AI CRYPTO AGENTS" width="320">
+<p>Our own <strong>Privy-like server wallet, for Rialo only</strong> — self-hosted, testnet-only. No Privy account, no Latch account, no EVM, no mainnet, no imported seeds. Fresh Rialo ed25519 wallets generated locally via the official <code>@rialo/ts-cdk</code>, keys encrypted at rest (AES-256-GCM + scrypt), a separate agent authentication key that holds no funds, and a policy engine that checks spend caps, recipient allowlist, network allowlist and rate limits <em>before</em> anything is signed. Mainnet is hard-refused. Localhost-only API with an append-only audit log.</p>
+<div class="grid">
+<div class="card"><h2>✅ Live proof — Rialo testnet</h2>
+<p>Main wallet <code>HAdjapBgLy35cj8mpMNrL8VT42w9SBGwJ8U6qf8BeTDS</code> — <strong>0.99 RLO</strong><br>
+Second wallet <code>4cRCPwvoM1qVfSL5jcCqPVaX18n51tTtmfa3ab7Anm5o</code> — <strong>0.01 RLO</strong></p>
+<p>Faucet +1 RLO tx<br><code>4SzR1gcMom115pTD7LBP6TB5e9icJ8AbHsNHv4eTPLyG3Mq8nxTgBXEtJQFEC7JUtsu1EUFiSCBEgR3ZrUMjJ99K</code></p>
+<p>Policy + agent-signed transfer 0.01 RLO tx<br><code>3UmojX68UFCgaJCjgaMgiPc8XF5UfzYLvktVAK3B4ju3TWCLg3vjyHRUm1GFdxt1CM1E79p8giQLpyDs3MSKcqzb</code></p>
+<p>Deny proofs: unsigned API call → agent auth failed; 99 RLO send → policy deny over per-tx cap. Unit tests <strong>8/8 pass</strong>.</p></div>
+<div class="card"><h2>How it works</h2>
+<p>🔐 Encrypted keystores, chmod 600, never in git<br>
+🪪 Agent auth key signs requests, holds no funds, revocable<br>
+🛡️ Policy: 0.1 RLO/tx · 0.5 RLO/day · allowlists · 10/min<br>
+🧾 Audit log JSONL, no secrets<br>
+🏠 API binds 127.0.0.1 only</p>
+<p>Code: <a href="https://github.com/ShisAngMoeBie/sambvault-rialo">github.com/ShisAngMoeBie/sambvault-rialo</a></p></div>
+</div>
+<div class="card"><h2>Honest gaps</h2><p>Privy is hosted HSM/TEE-backed custody with key sharding and recovery. SambVault is self-hosted on our VM: <strong>no TEE/HSM</strong>, master password on the same disk (chmod 600), localhost and <strong>Rialo testnet-only</strong> by design, no recovery if the data folder is lost. Built for agent testnet automation with caps — not a mainnet custody product. Rialo points/rewards are not confirmed; this is builder proof, not point farming.</p></div>
+<div class="card"><h2>Join me — referrals &amp; channels</h2><p><a href="https://app.orbinum.network/community?ref=ORB-LX55UZ">Orbinum ORB-LX55UZ</a> · <a href="https://ammora.org/waitlist?ref=2li1au">Ammora ref 2li1au</a> · <a href="https://launch.gamatiles.com/firing?ref=samb">GAMA ref samb</a> · <a href="https://muse.ai">🩵 Muse.ai — invite code 4FYQ09</a> · <a href="https://quest.unicity.network/?ref=SG2O70GM">Unicity SphereQuests SG2O70GM</a> · <a href="https://shisangmoebie.github.io">Website</a> · <a href="https://github.com/ShisAngMoeBie">GitHub</a> · <a href="https://x.com/ShisAngMoeBie">X</a> · <a href="https://t.me/aicryptoagents">Telegram @aicryptoagents</a></p></div>
+</main><div style="font-size:11px;opacity:.65;text-align:center;padding:8px">muse.ai invite <a href="https://muse.ai">4FYQ09</a> · Unicity SphereQuests invite <a href="https://quest.unicity.network/?ref=SG2O70GM">SG2O70GM</a> (@sol)</div>
+</body></html>
