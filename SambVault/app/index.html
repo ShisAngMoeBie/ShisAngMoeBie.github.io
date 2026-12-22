@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta name="referral" content="muse.ai:4FYQ09; unicity-spherequests:SG2O70GM"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>SambVault Public — Rialo testnet wallet + vault + agent safe-box 🩵🦞</title>
+<style>html,body{overflow-x:clip;margin:0;font-family:system-ui;background:#0b1622;color:#eaf6ff}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;min-height:56px;padding:12px 16px}nav{display:flex;overflow-x:auto;gap:14px;white-space:nowrap;scrollbar-width:none;max-width:100%}nav::-webkit-scrollbar{display:none}nav a{color:#9fd8ff;text-decoration:none}main{max-width:1200px;margin:auto;padding:20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:#12263a;border:1px solid #245;border-radius:16px;padding:20px;margin:0 0 16px;overflow-x:auto}a{color:#9fd8ff}img{max-width:100%;height:auto;border-radius:16px}code{word-break:break-all}input,textarea{width:100%;box-sizing:border-box;margin:6px 0;padding:10px;border-radius:10px;border:1px solid #356;background:#0b1622;color:#eaf6ff}button{margin:6px 6px 6px 0;padding:10px 14px;border-radius:10px;border:0;background:#35b6ff;color:#04263d;font-weight:700;cursor:pointer}pre{white-space:pre-wrap;word-break:break-all;background:#08111c;padding:12px;border-radius:12px}.muted{opacity:.8}@media(max-width:960px){.grid{grid-template-columns:1fr}}@media(max-width:720px){main{padding:10px}.card{padding:14px}}</style></head><body>
+<header><strong>🩵0xsamb.muse — AI CRYPTO AGENTS</strong><nav><a href="/">Home</a><a href="/SambVault/">SambVault</a><a href="/SMUSE">SMUSE</a><a href="/aiGent">aiGent</a><a href="/SambFun">SambFun</a><a href="https://github.com/ShisAngMoeBie/sambvault-rialo">Code</a><a href="https://t.me/aicryptoagents">Telegram</a></nav></header>
+<main><h1>SambVault Public 🦞 Rialo testnet — all three</h1>
+<div style="text-align:center;margin:18px 0"><img src="/assets/mascot-chain.jpg" alt="origami light-blue character with red lobster and sunglasses — muse.ai / AI CRYPTO AGENTS" style="max-width:420px"></div>
+<p><b>1) Your wallet</b> · <b>2) Testnet reward vault</b> (1% of shares/day from a <b>faucet-funded pool — not real yield</b>) · <b>3) Agent safe-box</b> (auth key + policy caps + audit). <b>Signing is local in your browser:</b> keys are generated here, encrypted with your password, stored only in this browser, and never sent to any server. Rialo <b>testnet only</b>, zero cost, no mainnet, no Privy, no Latch. Clearing browser data deletes your keys — export the encrypted backup.</p>
+<div class="card"><h2>🔐 Create / unlock (local only)</h2>
+<input id="pw" type="password" placeholder="Password (min 8 chars) — never leaves this browser" autocomplete="current-password">
+<button id="create">Create wallet in this browser</button><button id="unlock">Unlock</button><button id="lock">Lock</button>
+<button id="exportBtn">Export encrypted backup</button><label>Import backup <input id="importFile" type="file" accept="application/json" style="width:auto"></label>
+<p class="muted">Creates four local keys: main wallet, your vault, your faucet-funded reward pool, and an agent auth key (holds no funds).</p></div>
+<div class="grid">
+<section class="card"><h2>👛 Wallet</h2><p>Address <code id="mainAddr">—</code><br>Balance <b id="mainBal">—</b> test RLO</p>
+<button id="refresh">Refresh balances</button><button id="faucetMain">Faucet +1 test RLO</button>
+<input id="to" placeholder="Recipient Rialo testnet address"><input id="amt" type="number" step="0.001" value="0.01">
+<label><input type="checkbox" id="confirmSend" style="width:auto"> I confirm this testnet send (policy caps apply)</label><br>
+<button id="send">Send</button></section>
+<section class="card"><h2>🏦 Testnet reward vault</h2><p class="muted">Deposit test RLO to your own vault wallet, get shares 1:1. Rewards: <b>1% of shares/day from your faucet-funded reward pool — not real yield, no APY guarantee</b>, capped by pool balance.</p>
+<p>Vault <code id="vaultAddr">—</code> · <b id="vaultBal">—</b> RLO<br>Reward pool <code id="poolAddr">—</code> · <b id="poolBal">—</b> RLO<br>Your shares <b id="shares">—</b> · accrued <b id="accrued">—</b> RLO</p>
+<button id="faucetPool">Faucet pool +1 test RLO</button>
+<input id="depAmt" type="number" step="0.001" value="0.05">
+<button id="deposit">Deposit (max 0.1)</button><button id="withdraw">Withdraw</button><button id="claim">Claim testnet reward</button></section>
+<section class="card"><h2>🤖 Agent safe-box</h2><p>Agent auth key <code id="agentAddr">—</code><br>State: <b id="agentState">—</b></p>
+<label>Per-tx cap RLO<input id="capTx" type="number" step="0.01"></label>
+<label>Per-day cap RLO<input id="capDay" type="number" step="0.01"></label>
+<label>Recipient allowlist (one per line, empty = any)<textarea id="allowlist" rows="3"></textarea></label>
+<button id="savePolicy">Save policy</button><button id="rotateAgent">Rotate agent key</button><button id="revokeAgent">Revoke agent</button><button id="agentTest">Agent-signed test send 0.01 → vault</button>
+<p class="muted">Policy is checked in your browser before signing. An agent with the auth key still cannot exceed your caps.</p></section>
+<section class="card"><h2>🧾 Audit (local)</h2><pre id="audit">(unlock first)</pre></section>
+</div>
+<div class="card"><h2>Result</h2><pre id="out">Create or unlock to start. Testnet only — rewards are faucet-funded, not real yield.</pre></div>
+<div class="card"><h2>Honest gaps</h2><p>Public version is self-custody in your browser: no server, no recovery if you lose password + backup, no TEE/HSM. Vault/pool are your own local wallets (the shared server vault stays localhost-only), so rewards only pay what your faucet-funded pool holds — <b>not real yield</b>. Rialo rewards/points are not confirmed.</p></div>
+<div class="card"><h2>Join me — referrals &amp; channels</h2><p><a href="https://app.orbinum.network/community?ref=ORB-LX55UZ">Orbinum ORB-LX55UZ</a> · <a href="https://ammora.org/waitlist?ref=2li1au">Ammora ref 2li1au</a> · <a href="https://launch.gamatiles.com/firing?ref=samb">GAMA ref samb</a> · <a href="https://muse.ai">🩵 Muse.ai — invite code 4FYQ09</a> · <a href="https://quest.unicity.network/?ref=SG2O70GM">Unicity SphereQuests SG2O70GM</a> · <a href="https://shisangmoebie.github.io">Website</a> · <a href="https://github.com/ShisAngMoeBie">GitHub</a> · <a href="https://x.com/ShisAngMoeBie">X</a> · <a href="https://t.me/aicryptoagents">Telegram @aicryptoagents</a></p></div>
+</main><div style="font-size:11px;opacity:.65;text-align:center;padding:8px">muse.ai invite <a href="https://muse.ai">4FYQ09</a> · Unicity SphereQuests invite <a href="https://quest.unicity.network/?ref=SG2O70GM">SG2O70GM</a> (@sol)</div>
+<script src="app.js"></script></body></html>
