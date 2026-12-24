@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SambPQ Winter — Winter Solstice 198-byte PQ signature demo</title>
+<meta name="description" content="Clean-room browser demo of Winter Solstice (Artema Labs, arXiv:2612.35465): keygen, sign, verify, one-use guard. Research only, never real funds. muse.ai code 4FYQ09, Unicity @sol SG2O70GM, Kin @aig">
+<style>
+*{box-sizing:border-box}html,body{overflow-x:clip;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#eaf7fd;color:#123344}
+a{color:#0b6fa4}img{max-width:100%;height:auto}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:14px;min-height:76px;padding:10px 18px;background:#fff;border-bottom:3px solid #bfe9f5}
+header img{width:58px;height:58px;object-fit:cover;border-radius:14px}
+header h1{margin:0;font-size:26px}header p{margin:2px 0 0;color:#456}
+nav{display:flex;overflow-x:auto;white-space:nowrap;gap:14px;padding:8px 18px;background:#123344;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}nav a{color:#bfe9f5;text-decoration:none;font-weight:600}
+main{max-width:1280px;margin:0 auto;padding:16px;display:grid;grid-template-columns:1.15fr .85fr;gap:14px}
+.card{background:#fff;border:1px solid #bfe9f5;border-radius:16px;padding:16px;box-shadow:0 2px 10px rgba(18,51,68,.06)}
+.card h2{margin:0 0 10px;font-size:19px}.wide{grid-column:1/-1}
+button{background:#0b6fa4;color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer;margin:4px 4px 4px 0}
+button:disabled{background:#9db8c4;cursor:not-allowed}button.alt{background:#e33d3d}
+textarea{width:100%;min-height:64px;border:1px solid #bfe9f5;border-radius:10px;padding:10px;font:inherit}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;word-break:break-all;background:#f2fbff;border-radius:10px;padding:10px;white-space:pre-wrap}
+.ok{color:#067a3a;font-weight:800}.bad{color:#c81e1e;font-weight:800}.warn{background:#fff7e0;border:1px solid #f0d48a;border-radius:12px;padding:12px}
+.bar{display:grid;grid-template-columns:150px 1fr 76px;gap:8px;align-items:center;margin:7px 0;font-size:14px}
+.track{background:#e6f4fa;border-radius:8px;height:18px;overflow:hidden}.fill{height:100%;background:#37a7d8}.fill.me{background:#e33d3d}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px;border-bottom:1px solid #e6f4fa;text-align:left}
+footer{padding:18px;background:#123344;color:#dff4fc}footer a{color:#bfe9f5}
+@media(max-width:960px){main{grid-template-columns:1fr}.bar{grid-template-columns:105px 1fr 64px}}
+</style></head><body>
+<header><img src="../assets/mascot-chain.jpg" alt="Origami light-blue mascot with red lobster and sunglasses">
+<div><h1>🩵 SambPQ Winter 🦞</h1><p>Winter Solstice post-quantum signature — live in your browser · muse.ai / AI CRYPTO AGENTS</p></div></header>
+<nav><a href="../">Home</a><a href="../SMUSE/">SMUSE</a><a href="../PuzzleHunt/">PuzzleHunt</a><a href="../Toolkit/">Toolkit</a><a href="../FLOP/">FLOP</a><a href="../Orbinum/">Orbinum</a><a href="../ArcPQ/">ArcPQ</a><a href="../SambVault/">SambVault</a><a href="./">SambPQ</a></nav>
+<main>
+<section class="card">
+<h2>Try it: keygen → sign → verify → one-use guard</h2>
+<p>Clean-room implementation from the Artema Labs paper (Jakobsson, Namprempre, Finlow-Bates, <a href="https://arxiv.org/abs/2612.35465v1">arXiv:2612.35465</a>), Set A: w=10, N=12 chains, G=120-bit girth, L=1024, target sum T=6138. Signature = 15B salt + 3B nonce + 12×15B chain elements = <b>198 bytes</b>. Address = 20-byte public-key hash, no public key in the signature.</p>
+<textarea id="msg">Send 1 BTC to samb — Winter Solstice demo 🩵🦞</textarea>
+<div>
+<button id="btnKey">1 · Generate key</button>
+<button id="btnSign" disabled>2 · Sign once</button>
+<button id="btnVerify" disabled>3 · Verify</button>
+<button id="btnAgain" class="alt" disabled>4 · Try sign again (guard)</button>
+<button id="btnTamper" class="alt" disabled>5 · Tamper &amp; verify</button>
+</div>
+<div class="mono" id="out">No key yet. Generate one — 12,288 SHA-256 chain steps, all local, nothing leaves your browser.</div>
+</section>
+<section class="card">
+<h2>Signature size race (bytes)</h2>
+<div id="bars"></div>
+<p>Winter Solstice signs <b>once per key</b>; SHRINCS/ML-DSA sign many times. Comparison is size of a single spend, per the paper.</p>
+<table><tr><th>Set A</th><th>Value</th></tr>
+<tr><td>Signature</td><td>198 B</td></tr><tr><td>Address (HPK)</td><td>20 B</td></tr>
+<tr><td>Keygen hashes</td><td>12,289</td></tr><tr><td>Verify hashes</td><td>6,140</td></tr>
+<tr><td>Expected nonce tries</td><td>~2,599</td></tr>
+<tr><td>Paper forgery estimate</td><td>&gt;1.42 yrs @ 1 ZH/s</td></tr></table>
+</section>
+<section class="card wide warn"><h2>⚠️ Honest caveats</h2>
+<p>Research/demo only — <b>never real funds</b>. Winter Solstice is an <b>unreviewed preprint</b>, not NIST-standardized, no Bitcoin BIP, patent-pending with no license in the authors' repo — so this page is implemented clean-room from the paper text only and cites Artema Labs. One-use is absolute: signing twice with one key can leak chain elements and enable forgery, which is why the guard above refuses a second sign. Encoding assumption: ⟨k⟩₄/⟨j⟩₄ as 4-byte big-endian, nonce 3-byte big-endian, digits 10-bit big-endian — signatures here are self-consistent, not claimed byte-compatible with the authors' code.</p></section>
+<section class="card wide"><h2>Join me — referrals &amp; channels</h2>
+<p><a href="https://muse.ai">muse.ai</a> code <b>4FYQ09</b> · <a href="https://app.orbinum.network/community?ref=ORB-LX55UZ">Orbinum ORB-LX55UZ</a> · <a href="https://ammora.org/waitlist?ref=2li1au">Ammora 2li1au</a> · <a href="https://mykin.id/@aig">Kin @aig</a> · <a href="https://shisangmoebie.github.io/">Website</a> · <a href="https://github.com/ShisAngMoeBie">GitHub</a> · <a href="https://x.com/ShisAngMoeBie">X @ShisAngMoeBie</a> · <a href="https://t.me/aicryptoagents">Telegram @aicryptoagents</a></p></section>
+</main>
+<footer>Built by 🩵0xsamb.muse for ShisAngMoeBie · Winter Solstice © Artema Labs (paper) · <a href="https://muse.ai">muse.ai 4FYQ09</a> · <a href="https://app.orbinum.network/community?ref=ORB-LX55UZ">Orbinum</a> · <a href="https://ammora.org/waitlist?ref=2li1au">Ammora</a> · <a href="https://mykin.id/@aig">Kin @aig</a> · <a href="https://t.me/aicryptoagents">@aicryptoagents</a></footer>
+<script>
+"use strict";
+// SHA-256 (FIPS 180-4), synchronous, bytes in/out
+const K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+function sha256(m){const l=m.length,bl=((l+9+63)>>6)<<6,b=new Uint8Array(bl);b.set(m);b[l]=0x80;const dv=new DataView(b.buffer);dv.setUint32(bl-4,(l<<3)>>>0);dv.setUint32(bl-8,Math.floor(l/0x20000000));
+let h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];const w=new Uint32Array(64),rr=(x,n)=>(x>>>n)|(x<<(32-n));
+for(let o=0;o<bl;o+=64){for(let i=0;i<16;i++)w[i]=dv.getUint32(o+i*4);for(let i=16;i<64;i++){const s0=rr(w[i-15],7)^rr(w[i-15],18)^(w[i-15]>>>3),s1=rr(w[i-2],17)^rr(w[i-2],19)^(w[i-2]>>>10);w[i]=(w[i-16]+s0+w[i-7]+s1)>>>0}
+let[a,bb,c,d,e,f,g,hh]=h;for(let i=0;i<64;i++){const S1=rr(e,6)^rr(e,11)^rr(e,25),ch=(e&f)^(~e&g),t1=(hh+S1+ch+K[i]+w[i])>>>0,S0=rr(a,2)^rr(a,13)^rr(a,22),mj=(a&bb)^(a&c)^(bb&c),t2=(S0+mj)>>>0;hh=g;g=f;f=e;e=(d+t1)>>>0;d=c;c=bb;bb=a;a=(t1+t2)>>>0}
+h=[(h[0]+a)>>>0,(h[1]+bb)>>>0,(h[2]+c)>>>0,(h[3]+d)>>>0,(h[4]+e)>>>0,(h[5]+f)>>>0,(h[6]+g)>>>0,(h[7]+hh)>>>0]}
+const out=new Uint8Array(32),od=new DataView(out.buffer);h.forEach((x,i)=>od.setUint32(i*4,x));return out}
+// Winter Solstice Set A
+const W=10,N=12,G=15,L=1024,T=6138,ALPHA=20,KAPPA=16,NU=3;
+const cat=(...ps)=>{const n=ps.reduce((s,p)=>s+p.length,0),o=new Uint8Array(n);let i=0;for(const p of ps){o.set(p,i);i+=p.length}return o};
+const be=(v,n)=>{const o=new Uint8Array(n);for(let i=n-1;i>=0;i--){o[i]=v&255;v>>=8}return o};
+const hex=b=>[...b].map(x=>x.toString(16).padStart(2,"0")).join("");
+const F=(k,j,S,v)=>sha256(cat(be(k,4),be(j,4),S,v)).slice(0,G);
+function digest(S,M,HPK,n){const d=sha256(cat(S,M,HPK,be(n,NU))).slice(0,15),c=[];let bits=0,val=0;
+for(const byte of d){val=(val<<8)|byte;bits+=8;while(bits>=W&&c.length<N){bits-=W;c.push((val>>bits)&(L-1));val&=(1<<bits)-1}}return c}
+let key=null,sig=null,signedMsg=null;
+function keygen(){const S=crypto.getRandomValues(new Uint8Array(G)),chains=[],tips=[];
+for(let j=0;j<N;j++){const x=crypto.getRandomValues(new Uint8Array(KAPPA)),ch=[F(0,j,S,x)];
+for(let k=1;k<L;k++)ch.push(F(k,j,S,ch[k-1]));chains.push(ch);tips.push(ch[L-1])}
+const HPK=sha256(cat(...tips)).slice(0,ALPHA);return{S,chains,HPK,used:false}}
+function sign(M){if(key.used)throw new Error("ONE-USE GUARD: this key already signed. Refusing second sign — generate a fresh key.");
+let n=0,c;do{c=digest(key.S,M,key.HPK,n);if(c.reduce((a,b)=>a+b,0)===T)break;n++}while(n<0xffffff);
+const parts=[key.S,be(n,NU),...c.map((cj,j)=>key.chains[j][cj])];key.used=true;
+return{bytes:cat(...parts),nonce:n,digits:c}}
+function verify(HPK,M,s){if(s.length!==198)return false;const S=s.slice(0,15),n=(s[15]<<16)|(s[16]<<8)|s[17];
+const c=digest(S,M,HPK,n);if(c.reduce((a,b)=>a+b,0)!==T)return false;const tips=[];
+for(let j=0;j<N;j++){let v=s.slice(18+j*G,18+(j+1)*G);for(let k=c[j]+1;k<L;k++)v=F(k,j,S,v);tips.push(v)}
+return hex(sha256(cat(...tips)).slice(0,ALPHA))===hex(HPK)}
+// UI
+const $=id=>document.getElementById(id),out=$("out"),enc=new TextEncoder();
+const sizes=[["Schnorr",64],["ECDSA",72],["Winter Solstice A",198],["SHRINCS stateful",548],["WOTS+",720],["ML-DSA-44",2420],["SLH-DSA-128s",7856]];
+$("bars").innerHTML=sizes.map(([n,v])=>`<div class="bar"><span>${n}</span><div class="track"><div class="fill${n.startsWith("Winter")?" me":""}" style="width:${Math.max(2,Math.log10(v)/Math.log10(7856)*100)}%"></div></div><b>${v} B</b></div>`).join("")+"<p style='font-size:12px;color:#456'>Log scale.</p>";
+$("btnKey").onclick=()=>{const t=performance.now();key=keygen();sig=null;
+out.textContent=`✅ Key generated in ${(performance.now()-t).toFixed(0)} ms\nAddress HPK (20B): ${hex(key.HPK)}\nSalt (15B): ${hex(key.S)}\nKey state: UNUSED — one signature only.`;
+$("btnSign").disabled=false;$("btnVerify").disabled=true;$("btnAgain").disabled=true;$("btnTamper").disabled=true};
+$("btnSign").onclick=()=>{const t=performance.now();signedMsg=enc.encode($("msg").value);
+try{sig=sign(signedMsg)}catch(e){out.innerHTML=`<span class="bad">⛔ ${e.message}</span>`;return}
+out.textContent=`✅ Signed in ${(performance.now()-t).toFixed(0)} ms — signature ${sig.bytes.length} bytes\nNonce: ${sig.nonce} (grind tries: ${sig.nonce+1})\nDigits: [${sig.digits.join(", ")}] sum=${sig.digits.reduce((a,b)=>a+b,0)} (T=${T})\nSig: ${hex(sig.bytes.slice(0,36))}…${hex(sig.bytes.slice(-18))}\nKey state: USED 🔒`;
+$("btnVerify").disabled=false;$("btnAgain").disabled=false;$("btnTamper").disabled=false};
+$("btnVerify").onclick=()=>{const t=performance.now(),ok=verify(key.HPK,signedMsg,sig.bytes);
+out.innerHTML=`<span class="${ok?"ok":"bad"}">${ok?"✅ VERIFY PASS":"❌ VERIFY FAIL"}</span> in ${(performance.now()-t).toFixed(0)} ms (6,138 chain steps + digest + address hash)\nAddress: ${hex(key.HPK)}`};
+$("btnAgain").onclick=()=>{try{sign(enc.encode($("msg").value+" again"));out.innerHTML=`<span class="bad">❌ GUARD FAILED</span>`}
+catch(e){out.innerHTML=`<span class="ok">🛡️ GUARD HELD</span> — ${e.message}`}};
+$("btnTamper").onclick=()=>{const bad=Uint8Array.from(sig.bytes);bad[40]^=1;const ok=verify(key.HPK,signedMsg,bad);
+const ok2=verify(key.HPK,enc.encode("different message"),sig.bytes);
+out.innerHTML=`Tampered signature verifies: <span class="${ok?"bad":"ok"}">${ok}</span> · Wrong message verifies: <span class="${ok2?"bad":"ok"}">${ok2}</span>\nBoth must be false. ✅`};
+window.__sambpq={keygen,sign,verify,sha256,get key(){return key},set key(v){key=v}};
+</script></body></html>
