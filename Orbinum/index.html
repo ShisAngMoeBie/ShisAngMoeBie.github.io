@@ -39,6 +39,71 @@ code{word-break:break-all;font-size:.85em;color:#cdeaff}
 <div class="card"><h3>Watch</h3><p>A daily watch checks official Orbinum sources and reports only material changes — mainnet/TGE, Season 1, ceremony results, deadlines.</p></div>
 </div>
 
+
+<!-- Spec 28 fee quote helper (read-only, added 2026-12-24) -->
+<style>
+.spec28{margin-top:28px;background:var(--card);border:1px solid #1d4a73;border-radius:14px;padding:20px}
+.spec28 h2{margin-top:0}
+.spec28 .wait{display:inline-block;background:#3a2f10;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 14px;font-weight:700;font-size:.9rem}
+.spec28 .live{display:inline-block;background:#103a24;border:1px solid #4ade80;color:#4ade80;border-radius:999px;padding:4px 14px;font-weight:700;font-size:.9rem}
+.spec28 label{display:block;margin:16px 0 6px;color:var(--muted)}
+.spec28 input{width:min(320px,100%);box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid var(--blue);background:#0b2239;color:var(--text);font-size:1.1rem}
+.spec28 .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px;margin-top:16px}
+.spec28 .quote{background:#0b2239;border:1px solid #1d4a73;border-radius:12px;padding:16px;overflow-wrap:anywhere}
+.spec28 .quote h3{margin:0 0 10px;color:var(--accent)}
+.spec28 .quote p{margin:6px 0}
+.spec28 .big{font-size:1.25rem;font-weight:800;color:var(--text)}
+.spec28 .note{color:var(--muted);font-size:.92rem}
+.spec28 .refs{margin-top:16px;font-size:.92rem;line-height:1.9;overflow-wrap:anywhere}
+@media(max-width:720px){.spec28{padding:16px}.spec28 input{width:100%}}
+</style>
+<section class="spec28" id="spec28-fee-helper" aria-label="Orbinum Spec 28 shield fee quote helper">
+<h2>🧮 Spec 28 shield fee quote</h2>
+<p><span class="wait" id="spec28-status">⏳ Checking live runtime…</span></p>
+<p>Read-only calculator for the announced Spec 28 boundary fee. <strong>No wallet connection, no keys, no transaction</strong> — Orbinum quests stay manual-only, done by hand.</p>
+<label for="spec28-amount">Amount (ORB)</label>
+<input id="spec28-amount" type="number" min="0" step="any" value="10" inputmode="decimal">
+<div class="quotes">
+<div class="quote"><h3>🛡️ Shield (announced quote)</h3>
+<p>Boundary fee: <span class="big" id="spec28-shield-fee">—</span></p>
+<p>You pay in total: <strong id="spec28-shield-total">—</strong></p>
+<p class="note">Fee is charged on top, so the shielded note is worth the full amount.</p></div>
+<div class="quote"><h3>🔓 Unshield (announced quote)</h3>
+<p>Boundary fee: <span class="big" id="spec28-unshield-fee">—</span></p>
+<p>Recipient receives: <strong id="spec28-unshield-total">—</strong></p>
+<p class="note">Fee comes out of the amount, so the recipient receives the rest.</p></div>
+</div>
+<p class="note" id="spec28-split"></p>
+<p class="note">Announced model (official blog, 24 Dec 2026 — <strong>announced, not live until Spec 28 activates</strong>): 0.25% boundary fee, capped at 10,000 ORB per operation; private transfer inside the pool about 0.007 ORB; every fee split 80% treasury / 20% stakers. No activation date announced. Source: <a href="https://blog.orbinum.network/2026/12/24/orbinum-fee-model">blog.orbinum.network — Orbinum's fee model</a> · Live runtime check: <a href="https://docs.orbinum.network/build/network-and-tooling">docs.orbinum.network</a></p>
+<p class="refs">Join me — referrals &amp; channels: <a href="https://app.orbinum.network/community?ref=ORB-LX55UZ">Orbinum ORB-LX55UZ</a> · <a href="https://ammora.org/waitlist?ref=2li1au">Ammora 2li1au</a> · <a href="https://mykin.id/@aig">Kin @aig</a> · <a href="https://muse.ai">muse.ai 4FYQ09</a> · <a href="https://shisangmoebie.github.io/">Website</a> · <a href="https://github.com/ShisAngMoeBie">GitHub</a> · <a href="https://x.com/ShisAngMoeBie">X</a> · <a href="https://t.me/aicryptoagents">Telegram @aicryptoagents</a></p>
+</section>
+<script>
+(function(){
+var amt=document.getElementById('spec28-amount'),status=document.getElementById('spec28-status');
+function fmt(n){return n.toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:6})+' ORB';}
+function quote(){
+ var a=parseFloat(amt.value);
+ if(!isFinite(a)||a<0){a=0;}
+ var fee=Math.min(a*0.0025,10000);
+ document.getElementById('spec28-shield-fee').textContent=fmt(fee);
+ document.getElementById('spec28-unshield-fee').textContent=fmt(fee);
+ document.getElementById('spec28-shield-total').textContent=fmt(a+fee);
+ document.getElementById('spec28-unshield-total').textContent=fmt(Math.max(a-fee,0));
+ document.getElementById('spec28-split').textContent='Fee split at this amount: '+fmt(fee*0.8)+' treasury (80%) · '+fmt(fee*0.2)+' stakers (20%)'+(a*0.0025>10000?' · cap reached':'')+'.';
+}
+amt.addEventListener('input',quote);quote();
+fetch('https://rpc.testnet.orbinum.io',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method:'state_getRuntimeVersion',params:[]})})
+.then(function(r){return r.json();})
+.then(function(j){
+ var v=j&&j.result&&j.result.specVersion;
+ if(typeof v==='number'&&v>=28){status.className='live';status.textContent='✅ Spec '+v+' live — quote from your wallet/runtime API before confirming';}
+ else if(typeof v==='number'){status.textContent='⏳ Spec 28 not yet active — live runtime is Spec '+v+'; quotes below are the announced model';}
+ else{status.textContent='⏳ Spec 28 not yet confirmed live — quotes below are the announced model';}
+})
+.catch(function(){status.textContent='⏳ Live runtime unreachable from your browser — quotes below are the announced model, not live';});
+})();
+</script>
+
 <h2>Doorways</h2>
 <p><a href="/">🏠 Home</a> · <a href="/SMUSE">🌉 SMUSE</a> · <a href="/PuzzleHunt">🦞 Puzzle Hunt</a> · <a href="/Toolkit">🧰 Toolkit</a> · <a href="/FLOP">🐸 FLOP</a></p>
 
