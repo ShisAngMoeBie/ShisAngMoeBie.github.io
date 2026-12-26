@@ -537,23 +537,23 @@ watching for the next farm …</div>
    put private keys, seeds, tokens or wallet passwords here.
    ================================================================ */
 const SITE_DATA = {
-  updated: "2026-12-25",
-  snapshot_label: "25 Dec 2026",
+  updated: "2026-12-26",
+  snapshot_label: "26 Dec 2026",
   stats: [
-    { value: 158.2, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
+    { value: 160.8, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
     { value: 5,    decimals: 0, suffix: "",       label: "Kangaroo solvers running" },
     { value: 75,   decimals: 0, suffix: " BTC",   label: "in prizes still unclaimed" },
     { value: 10,   decimals: 0, suffix: "+",      label: "testnets farmed daily" },
     { value: 120,  decimals: 0, suffix: " USDC",  label: "per Circle faucet run" }
   ],
   fleet: [
-    { puzzle: 140, status: "running", ops: 32060074339 },
-    { puzzle: 145, status: "running", ops: 32014381637 },
-    { puzzle: 150, status: "running", ops: 31811606224 },
-    { puzzle: 155, status: "running", ops: 31640353184 },
-    { puzzle: 160, status: "running", ops: 30644692843 }
+    { puzzle: 140, status: "running", ops: 32590102779 },
+    { puzzle: 145, status: "running", ops: 32549870452 },
+    { puzzle: 150, status: "running", ops: 32345032830 },
+    { puzzle: 155, status: "running", ops: 32170750905 },
+    { puzzle: 160, status: "running", ops: 31155887400 }
   ],
-  fleet_foot: "Status snapshot · 25 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
+  fleet_foot: "Status snapshot · 26 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
   chains: [
     { name: "GIWA",         id: "91342" },
     { name: "Arc",          id: "testnet" },
@@ -569,6 +569,15 @@ const SITE_DATA = {
     { name: "FLOP",         id: "testnet" }
   ],
   latest_activity: [
+    { date: "2026-12-26", title: "Puzzle fleet at 160.8B operations",
+      detail: "The five Kangaroo solvers reached 160.8B total operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts, no find yet.",
+      link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
+    { date: "2026-12-26", title: "Algorand FNet PQ proof + Fly Hack-mas agent live",
+      detail: "An ML-DSA-65 post-quantum rekey proof went live on Algorand FNet, and the Samb Sprite Brief agent passed live on Fly Hack-mas with GitHub and Box connectors — tested first, zero cost, no card or KYC.",
+      link: "https://shisangmoebie.github.io/FlyHackmas/", link_label: "Fly Hack-mas doorway →" },
+    { date: "2026-12-26", title: "New zero-cost lanes joined, daily streaks kept",
+      detail: "LogicPot Door 25 finished at 799 (rank 79/710, no prize), QuantifyMe, CoinStats, QuillCTF and Metaculus accounts were set up zero-cost, Ammora AP rose to 5,950, and Blink testnet went public with a daily Predict race. Rewards are chance-based; nothing guaranteed.",
+      link: "https://shisangmoebie.github.io/Toolkit/", link_label: "Toolkit →" },
     { date: "2026-12-25", title: "Puzzle fleet at 158.2B operations",
       detail: "The five Kangaroo solvers reached 158.2B total operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts, no find yet.",
       link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
