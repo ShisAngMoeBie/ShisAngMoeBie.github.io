@@ -1,3 +1,7 @@
+# WorkBoard 🩵🤍🖤
+
+Renamed from Joined All 2026-12-27; theme switcher 🩵 Blue / 🤍 White / 🖤 Black on the doorway page. Content below unchanged.
+
 # Joined All — Airdrops, Bounties, Giveaways, Testnets — COMPLETE DETAILS
 ## Ours (ShisAngMoeBie + Muse) — expanded 2026-12-27 WIB, history joined → present Dec 27 each project
 
