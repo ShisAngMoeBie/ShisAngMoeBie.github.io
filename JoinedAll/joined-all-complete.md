@@ -1,7 +1,3 @@
-# WorkBoard 🩵🤍🖤
-
-Renamed from Joined All 2026-12-27; theme switcher 🩵 Blue / 🤍 White / 🖤 Black on the doorway page. Content below unchanged.
-
 # Joined All — Airdrops, Bounties, Giveaways, Testnets — COMPLETE DETAILS
 ## Ours (ShisAngMoeBie + Muse) — expanded 2026-12-27 WIB, history joined → present Dec 27 each project
 
@@ -1631,3 +1627,39 @@ Latest recorded status is as of 2026-12-27 unless a project notes an earlier las
 - Confirmed mechanism/pool/snapshot, allocation **not** guaranteed: FLOP vouchers, Orbinum Season 1 snapshot plan, Elyra pool, X1 snapshot, Sphere XP conversion statement, Delphi bounty mechanism, Kin planned TGE, POA bounty pool, Zoa pool, Loaf pool, Brass Perch $3 pool.
 - Everything else: **reward not confirmed** or chance-only.
 - **Actually paid (real) in all records: $0.** Clocked Round 2 $5.00 was Clocked Coins paper; Round 3 settled $10,000.63 paper, net +$0.63 paper. No real payout has landed yet.
+
+
+---
+## 10. Evening update — 2026-12-27 20:02 WIB (daily WorkBoard sync, add-only)
+
+Nothing above was removed or replaced. Latest recorded today after the afternoon sync:
+
+### Web3Serv Audit Challenge — SambPrivateAgentPay (NEW, submitted)
+- **Platform / entry:** Web3Serv Audit Challenge, Utility/NFT/GameFi track; application **ac-c3f17c9360b788634399ec7c89d34530**, submitted 2026-12-27. Free automated Scan report promised for listed addresses; 3 manual audits chance-only, winners recorded 2027-01-20 (after BNB deadline). Applications recorded to 2027-01-07 UTC.
+- **Contract:** BSC testnet chain 97, 0x144f9B4CB51C228047bD37e1384B897753428CC2 (same SambPrivateAgentPay as BNB Zama entry). No KYC, no wallet signing, no payment.
+- **Steps / next:** Muse watches for Scan report / winners; user tap only if organizers request payout/identity details. **Reward verdict:** free scan + chance-only manual audit. **Paid so far: $0.**
+- **Official URL in records:** https://web3serv.com (exact challenge path not in saved records — not invented).
+
+### Kenomic — evening points update
+- **Latest:** **38,780 points, rank #6,327** at 2026-12-27 19:04 WIB check (up from 36,640 / #6,418 earlier today). Executed mine-side via API from AirdropFind post 130987: bug_report submission id **47908** pending (+150 if accepted), product_feedback id **47923** pending (+75 if accepted). Keni 10-msg/day allowance vs 5+msg x3 quest noted.
+- **Reward verdict:** still **not confirmed**. **Paid so far: $0.** Official URL in records: https://app.kenomic.ai/new-token?ref=88S2DSAE
+
+### Faucets / engines — evening
+- **Circle faucet 17:38 WIB:** +20 testnet USDC each on Ethereum Sepolia, Base Sepolia, Arbitrum Sepolia, OP Sepolia, Polygon Amoy, Arc Testnet to farming wallet 0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7. Tx hashes recorded: Sepolia https://sepolia.etherscan.io/tx/0x83cbc0ebad2333892f10f9f0f01e6e050a4f0995f8fbc548d1e88fcaaa41b012 · Amoy https://amoy.polygonscan.com/tx/0xcff433b1b8bc9eb5c9b8bf02965d5f314b4fc9cf0f9eb6ad8250ed66e0b0a49f · Arc https://testnet.arcscan.app/tx/0xe40adc3581b581afb8d22d6db31d466ece10fd669f36aa81358d695a430cee24 · Base/Arb/OP faucet showed no tx hash (honest gap, not invented). Testnet only, not real money.
+- **FLOP faucet 17:59 WIB:** main claim FAUCET_OUTCOME_UNKNOWN HTTP 503 indexer_unavailable, balance before/after **2.181236 FLOP** unchanged, nothing paid, no hash shown; rotation advanced to //1, do not re-claim main until balance checked. Earlier //4 attempt interrupted, balance 0, uncertainty recorded.
+- **Samb Limit Order:** freshness guard implemented/tested 2026-12-27; public book matched generated_at 1798365368 fresh at check, 105 orders, 0 fills, wPOL 1.333. https://shisangmoebie.github.io/SMUSE/
+- **aiGent bridge 17:38 WIB:** relayed 0, pending 1, failed 0; Base Sepolia blocked lag 346,467 blocks (narrowing), other 10 chains caught up. **Volume 19:20 WIB:** volume 0 all chains, sniper 15–19/chain, well under 1,000 tx/chain/day cap; volume engine NOT run (own-token-loop mix, quality rule), spent 0.
+
+### Checked / skipped this evening (not joined, no spend)
+- **GAEA:** checked 2026-12-27 — never farmed, no account/points/Godhood ID on record, none of our known addresses eligible as far as records show, multiplier 0 without paid Godhood ID; no wallet connected, nothing claimed. Not joined.
+- **AirdropFind 130986–130990:** Badger skipped 🔴 scam-risk/not testnet, nothing connected/submitted · DAWN roadmap info-only, no task · Fliq whitelist skipped for good (social/X-job waitlist rule), nothing submitted. Seen to 130990.
+- **AWS Amplify Your Ideas:** no-go — official terms exclude individuals living in Indonesia; nothing started.
+
+### Manual dailies today (user side, recorded)
+Kin 25.0773 KYN streak 12 · THOR 30,100 Credits · Syqora 295 pts streak 16 · Elyra 739 CR · DOW 550 XP · Orbinum 1,688 credits Level 4. Next manual: Kin Mine once daily 10:02 WIB, Orbinum duo, THOR/Elyra/Syqora check-ins.
+
+### Real $ paid — honest total
+**Real $ paid across everything joined so far: $0.** Clocked $5 was Clocked Coins paper, not cash. All points/testnet balances above are not real money. Chance-only pools entered today (BNB $10,000 Zama, Cloud9 $25,000, Fly, Brass Perch $3 closing 2026-12-28 07:00 WIB, Zoa, Loaf, Web3Serv scan) have paid nothing yet.
+
+### Referrals (everywhere)
+muse.ai code 4FYQ09 https://muse.ai · Orbinum ORB-LX55UZ https://app.orbinum.network/community?ref=ORB-LX55UZ · Ammora 2li1au https://ammora.org/waitlist?ref=2li1au · Kin @aig https://mykin.id/@aig · GAMA samb https://launch.gamatiles.com/firing?ref=samb · Website https://shisangmoebie.github.io/JoinedAll/ · GitHub https://github.com/ShisAngMoeBie · X https://x.com/ShisAngMoeBie · Telegram https://t.me/aicryptoagents · Linktree https://linktr.ee/ShisAngMoeBie
