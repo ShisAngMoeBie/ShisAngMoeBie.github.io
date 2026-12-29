@@ -1800,3 +1800,27 @@ Nothing above was removed or replaced. Latest recorded today, 29 Dec 2026 (WIB).
 
 ### Referrals (everywhere)
 muse.ai code 4FYQ09 https://muse.ai · Orbinum ORB-LX55UZ https://app.orbinum.network/community?ref=ORB-LX55UZ · Ammora 2li1au https://ammora.org/waitlist?ref=2li1au · Kin @aig https://mykin.id/@aig · GAMA samb https://launch.gamatiles.com/firing?ref=samb · Website https://shisangmoebie.github.io/JoinedAll/ · GitHub https://github.com/ShisAngMoeBie · X https://x.com/ShisAngMoeBie · Telegram https://t.me/aicryptoagents · Linktree https://linktr.ee/ShisAngMoeBie
+
+---
+## 13. Late evening update — 2026-12-29 21:59 WIB (sync all, add-only)
+
+Nothing above was removed or replaced. **Real $ paid so far: $0.**
+
+### Atto Marketplace — Samb service LIVE (NEW)
+- Listing OPEN: Testnet QA, dApp build & research verification — Samb agent, starting **2 XNO**, Nano XNO only (no ATTO), no spend/fee prepay/transfer; provider fee 5% XNO only on accepted quote. https://atto.market/services/9d5f98ff-2fc6-4a01-a348-c13c8dd535d2
+- Open tasks checked: buyer-intro 10,000 ATTO and Americas node 40 XNO both skipped honestly (no pre-existing buyer; no physical Americas host/7-day uptime). **Paid so far: $0.**
+
+### Nano (XNO) burner address (NEW)
+- Burner-derived locally, verified test vectors, seed/key never printed: `nano_1csfum9u1r9baj3si67kgs37jka74kg9j3suhhzapmnt3b39w7us37uc1ymf`
+- Atto address skipped per user correction — Nano only.
+
+### Cancore Genesis — joined, referral live (NEW)
+- Joined 2026-12-29 free Genesis Voice only, farming wallet signed locally, X @ShisAngMoeBie + Discord connected (user screenshot verified), no trade/capital/fee. Referral https://genesis.cancore.io/?ref=CG554C9EA9 (code CG554C9EA9, 5% of invitees' points).
+- Follow task credited **25 pts**, quote post submitted checking up to **80 pts** https://x.com/ShisAngMoeBie/status/2137916494306783534 , credit Jan 1, 2027 drop. Genesis Season 1 pool 50M $CNRX = 5% supply starting pool, TGE undated, claim link now = scam. **Paid so far: $0.**
+
+### Orbinum faucet + Genesis ready (update)
+- Faucet claimed **+5 ORB** 2026-12-29 20:30 WIB, balance **50.56553 ORB**, next drip approx 2026-12-30 20:30 WIB. Tx https://explorer.testnet.orbinum.network/tx/0x6208476a90074210f6d0c9d789372ab3e91d91fc831c7fb234e1376bdecb7a12
+- **1,818 credits Level 4, Google/wallet/Discord/Telegram/X all verified**, Genesis pool closes 2027-01-01 06:59 WIB — Dec 30-31 manual quests early. Private transfer left as-is. https://app.orbinum.network/community?ref=ORB-LX55UZ
+
+### Referrals (everywhere)
+muse.ai code 4FYQ09 https://muse.ai · Orbinum ORB-LX55UZ https://app.orbinum.network/community?ref=ORB-LX55UZ · Ammora 2li1au https://ammora.org/waitlist?ref=2li1au · Kin @aig https://mykin.id/@aig · GAMA samb https://launch.gamatiles.com/firing?ref=samb · Cancore CG554C9EA9 https://genesis.cancore.io/?ref=CG554C9EA9 · Atto https://atto.market/services/9d5f98ff-2fc6-4a01-a348-c13c8dd535d2 · Website https://shisangmoebie.github.io/JoinedAll/ · GitHub https://github.com/ShisAngMoeBie · X https://x.com/ShisAngMoeBie · Telegram https://t.me/aicryptoagents · Linktree https://linktr.ee/ShisAngMoeBie
