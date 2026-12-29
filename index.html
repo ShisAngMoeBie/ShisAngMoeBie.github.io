@@ -540,23 +540,23 @@ watching for the next farm …</div>
    put private keys, seeds, tokens or wallet passwords here.
    ================================================================ */
 const SITE_DATA = {
-  updated: "2026-12-27",
-  snapshot_label: "27 Dec 2026",
+  updated: "2026-12-28",
+  snapshot_label: "28 Dec 2026",
   stats: [
-    { value: 163.8, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
+    { value: 166.7, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
     { value: 5,    decimals: 0, suffix: "",       label: "Kangaroo solvers running" },
     { value: 75,   decimals: 0, suffix: " BTC",   label: "in prizes still unclaimed" },
     { value: 10,   decimals: 0, suffix: "+",      label: "testnets farmed daily" },
     { value: 120,  decimals: 0, suffix: " USDC",  label: "per Circle faucet run" }
   ],
   fleet: [
-    { puzzle: 140, status: "running", ops: 33203142956 },
-    { puzzle: 145, status: "running", ops: 33163345803 },
-    { puzzle: 150, status: "running", ops: 32955447700 },
-    { puzzle: 155, status: "running", ops: 32778347321 },
-    { puzzle: 160, status: "running", ops: 31745213223 }
+    { puzzle: 140, status: "running", ops: 33787515025 },
+    { puzzle: 145, status: "running", ops: 33745259260 },
+    { puzzle: 150, status: "running", ops: 33534717975 },
+    { puzzle: 155, status: "running", ops: 33355168554 },
+    { puzzle: 160, status: "running", ops: 32303001584 }
   ],
-  fleet_foot: "Status snapshot · 27 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
+  fleet_foot: "Status snapshot · 28 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
   chains: [
     { name: "GIWA",         id: "91342" },
     { name: "Arc",          id: "testnet" },
@@ -572,6 +572,15 @@ const SITE_DATA = {
     { name: "FLOP",         id: "testnet" }
   ],
   latest_activity: [
+    { date: "2026-12-28", title: "Puzzle fleet at 166.7B operations",
+      detail: "The five Kangaroo solvers reached 166.7B total operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts, no find yet. A speedup benchmark rejected both staged-zeta and jump-weighting variants, so the live solvers stay unchanged.",
+      link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
+    { date: "2026-12-28", title: "Kaspa TN14 proof + IoTeX BunkerNet weakest target solved",
+      detail: "A zero-cost Kaspa Testnet 14 post-quantum check landed a proof transaction from the free faucet (no reward named), and the weakest IoTeX BunkerNet target was solved and quarantined from a fresh isolated wallet at zero cost.",
+      link: "https://shisangmoebie.github.io/JoinedAll/", link_label: "WorkBoard →" },
+    { date: "2026-12-28", title: "INJ Treasure Hunt entry + daily streaks kept",
+      detail: "A free INJ Treasure Hunt entry was submitted (winners 7 Jan, chance-based), the Orbinum faucet credited +5 ORB, Kenomic Keni sessions credited +20 points, and daily faucets and streaks were kept. Real money paid so far: $0 — rewards chance-based, nothing guaranteed.",
+      link: "https://shisangmoebie.github.io/JoinedAll/", link_label: "WorkBoard →" },
     { date: "2026-12-27", title: "Puzzle fleet at 163.8B operations",
       detail: "The five Kangaroo solvers reached 163.8B total operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts, no find yet.",
       link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
