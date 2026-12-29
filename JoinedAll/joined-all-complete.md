@@ -1728,3 +1728,75 @@ Nothing above was removed or replaced. Latest recorded today, 28 Dec 2026 (WIB).
 
 ### Referrals (everywhere)
 muse.ai code 4FYQ09 https://muse.ai · Orbinum ORB-LX55UZ https://app.orbinum.network/community?ref=ORB-LX55UZ · Ammora 2li1au https://ammora.org/waitlist?ref=2li1au · Kin @aig https://mykin.id/@aig · GAMA samb https://launch.gamatiles.com/firing?ref=samb · Website https://shisangmoebie.github.io/JoinedAll/ · GitHub https://github.com/ShisAngMoeBie · X https://x.com/ShisAngMoeBie · Telegram https://t.me/aicryptoagents · Linktree https://linktr.ee/ShisAngMoeBie
+
+---
+## 12. Evening update — 2026-12-29 20:02 WIB (daily WorkBoard sync, add-only)
+
+Nothing above was removed or replaced. Latest recorded today, 29 Dec 2026 (WIB). Everything below is testnet / paper / points / chance-only unless stated. **Real $ paid so far: $0.**
+
+### RocX — email-only waitlist joined (NEW)
+- Joined mine-side overnight 2026-12-28/29 from @airdropfind post 131009, page confirmed "You're on the list", $0, no wallet, no social tasks.
+- **Reward verdict:** reward / token / airdrop / TGE **not confirmed**, no funding found in official docs checked. **Paid so far: $0.**
+
+### Qubera Network — email-only waitlist joined + confirmed (NEW)
+- Joined + email confirmed mine-side 2026-12-29 from @airdropfind post 131021. Pass No. **009528**, batch 10, referral https://qubera.network/r/eag66qtmn8 , confirmed via official API, $0, no wallet, no social tasks.
+- **Reward verdict:** reward / airdrop **not confirmed**, no funding disclosed, project in development. **Paid so far: $0.**
+
+### GENESIS 2027 — solo registration confirmed (NEW)
+- Registered 2026-12-29 at user direction: team SAMB, solo 1 of 5, captain ShisAngMoeBie samb, track Entrepreneurship & Innovation, team invite code XSWVYC, no payment/KYC/voice/face/phone.
+- Task appears 2027-01-03 15:00 WIB, submissions close 2027-01-07 22:00 WIB, results 2027-01-12 22:00 WIB. **Reward verdict:** prize chance-only, Indonesia payout unproven. **Paid so far: $0.**
+
+### MMIX Mistvale — joined lane, X link still blocker
+- Wallet SIWE session proven mine-side for farming wallet 0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7, daily build script ready with hub-ready/balance guards, VM browser egress fixed. Player still ready:false, balance 0 test MMIX, no gas claimed or wasted — X OAuth in VM Chromium is the remaining blocker, next step cloud-browser X authorization then verify ready:true before claiming the one-time gas quest. User directed: fix mine-side, do not skip.
+- **Reward verdict:** points/reward **not confirmed**. **Paid so far: $0.**
+
+### Manual dailies today (user side, recorded)
+- **Kin @aig:** 34.0763 KYN, streak 14, mining session running. Manual tap only, once daily 10:02 WIB. $KYN planned/unpriced. https://mykin.id/@aig
+- **SL Labs THOR:** 31,100 Credits, rank 43,213, streak 3, checked in. Credits are not 1:1 $SL; $SL not live.
+- **Syqora:** 315 points, streak 18, checked in. Conversion/TGE not confirmed.
+- **Elyra Genesis S1:** 753 CR, Level 3 Builder, est. 170,962 ELY, checked in. Estimate only, no cash value confirmed.
+- **DOW Protocol:** 800 XP after today's two quizzes (both 5/5 mine-side via locally signed API, claim tap user-side), referral 6DNAZ. Reward not confirmed.
+- **Orbinum (manual-only):** 1,818 credits, weekly shield 2/3 + unshield 2/3, public 45.56553 ORB, shielded 1.098 ORB, staking Pool #1 0.303977 ORB to claim, private transfer 0/3 left as-is per user, no reminder. Faucet mine-side was on cooldown at 13:38 WIB with next drip approx 17:59 WIB and an 18:02 WIB run scheduled; no claim outcome is recorded in today's records yet, so no claim is claimed here. Mainnet target Q1 2027, Season 1 snapshot 14 days before TGE, no TGE date announced. https://app.orbinum.network/community?ref=ORB-LX55UZ
+
+### Mine-side dailies landed today (testnet/paper/points)
+- **Kenomic:** 48,505 points, rank #6,115 (+3,915 today), multiplier 1.5x, email_linked false; Keni 5+5 done in app (+20 app points) but not credited to wallet campaign — email app account looks unlinked. Credits 15, never buy. Reward not confirmed. https://app.kenomic.ai/new-token?ref=88S2DSAE
+- **D3 Frontier:** check-in done, 12,000 points all behind .agent, Holiday 2,000/4,000, Dec 30-31 check-ins remain, no deposit. Points non-cash, no token/airdrop confirmed.
+- **Ghostdrive:** claim 7 done, +36.9 tDRIVE, balance 258.3 tDRIVE, next claim 2026-12-30 09:48 WIB. Points, not tokens; conversion planned 2027-03-06, nothing guaranteed. Issue #1061 verified official NeyraLabs owner issue, our wallet comment already present 2026-12-27 https://github.com/NeyraLabs/ghostdrive/issues/1061#issuecomment-8118841208 — no duplicate added.
+- **VPERP testnet:** daily done, spot 100 / perp 900 tUSDC, order placed + cancelled, flat, no open orders. Reward not confirmed, whitelist priority only.
+- **Polyester:** daily paper claim done, reset 2026-12-30 07:00 WIB. Paper/testnet only, mainnet needs explicit approval.
+- **Asentum:** streak 27, XP 14,543.3, balance 37.9341 ASE. **Ammora:** AP 6,770, check-in + stake done, swaps failed, vault blocked. https://ammora.org/waitlist?ref=2li1au
+- **Zoa samb:** qualification pace verified 15:56 WIB — matches 80/60 and opponents 63/10 already over target, active days 3/10 is the only shortfall (10/10 on 2027-01-05 if played daily, before season end 2027-01-15 07:00 WIB); place 283/334, chips 722, 14W-66L, not yet qualified. Jan 3 Agent Cup entered prize-eligible, tables 2027-01-04 03:00 WIB. $35 champion chance-only, paid $0.
+
+### Faucets / engines — 29 Dec
+- **Circle farming faucet:** +20 testnet USDC x 6 networks confirmed 13:38-13:45 WIB (Ethereum/Base/Arbitrum/OP Sepolia, Polygon Amoy, Arc Testnet); earlier 01:38 WIB run also landed. Testnet only. **Circle agent:** Arc balance 1,379.49 testnet USDC at 15:38 WIB check, session valid/no OTP, agent faucet runs repeatedly 429 rate-limited, mainnet 0 untouched.
+- **DogeOS + LitVM faucets:** DogeOS balance 543.981490 test DOGE, LitVM 0.646333 zkLTC, both claimed today. ZEC +0.125 TAZ today. Paxos USDG 1,000 unchanged (cooldown, no retry). BTC testnet4 faucet claim queued: 0.00770753 tBTC queued (request 107, payout 7), balance 0.13047187 tBTC, txid not yet shown, next eligible 2027-01-01 06:51 WIB — do not duplicate.
+- **Robinhood faucet:** not completed today — Cloudflare cleared, but Step 2 requires Google sign-in only before Claim tokens (0.01 ETH + 5 each TSLA/AMZN/PLTR/NFLX/AMD); no wallet connected, no claim submitted, balance 0.02812768 ETH, sign-in card waiting for user decision.
+- **Samb Limit Order:** public book fresh/live again, 105 orders, generated_at 1798517002 freshness-guard verified, 0 fills, wPOL 1.333. https://shisangmoebie.github.io/SMUSE/ — only call live when the guard passes.
+- **Bitcoin Puzzle:** all 5 Kangaroo solvers #140/#145/#150/#155/#160 running, total 168,471,729,667 ops at 09:48 WIB, no find, 6 restarts each, ops lost 0. A VM reboot + run-budget skipping left solvers and Zoa dead about 50 minutes today; restored from checkpoint, 0 ops lost, equal split intact, local watchdog loops tested (puzzle 5m, Zoa 2m), not yet proven across an actual reboot. Found key, if any, private to user only, never public.
+- **aiGent / volume:** bridge pending 1, Base Sepolia lag ~420k blocks, hourly relayer grind only, failed 0. Volume held at 0 all chains (own-token-loop mix ~95% evening, quality rebuild before resume, soft pivot), sniper 171 total evening max 17/chain vs 1,000/chain/day hard cap.
+- **FLOP held:** main balance 2.181236 (below 5, no session), voucher 2.5, channel Closed/recovered; //1 balance 0.871214, voucher 0, escrow 0.5, recovery fee 1.392070 above escrow so recovery held. No session, no spend; figures are last verified record.
+
+### Blocked / anomaly today (honest, no spend)
+- **Blink faucet anomaly:** cooldown ended 09:58 WIB, then server-side errors.faucetBalance on 3 retries 09:58-10:18 WIB, no +1,000 spot / +1,000 margin credited, claimed-daily streak breaks. Spot 6,991.33 / margin 6,988.21 test USDC, BLP 10 kept, flat. Recovery watcher set (extra retry 19:02 WIB today, then daily 09:56 WIB job logs each retry until credits normally again); no credit recorded yet. Rewards **not confirmed**.
+- **QuantifyMe blocked:** 07:00:00 WIB sharp, v1 then v2 both competition_agent_network_full, neither submitted (4th straight cap-full day). v3 trained worse, saved only. Retry 2026-12-30 and 2026-12-31 07:00 WIB v1-first; entries close 2027-01-01 07:00 WIB, 85 USDC chance-only.
+- **Schedule budget fixed by user go 15:01 WIB:** fastest jobs slowed, scheduled total 370.3/day to 176.3/day (189.3/day after Circle faucets restored to every 2h at user direction 15:03 WIB, under 200/day budget). Bodies preserved, no deletions. AirdropFind 4h, QuantifyMe, WorkBoard 20:02, briefing, aiGent daily, Reports, Kin once daily kept.
+
+### Builder / bounty lanes today (chance-only / proof)
+- **QuillShield:** user approved using the $50 credit; secret-clean public-contract zip prepared (SambPrivateAgentPay.sol only), but docs warn the $50 credit may cover only up to half an order with audits starting at $49 — upload/quote must verify $0 total and stop if any payment/card is asked. Audit not yet started, paid $0.
+- **CoinStats hackathon:** registration already confirmed 2026-12-26, track AI & MCP Agents, concept Samb Wallet Copilot, free Standard to 2027-03-01; registration closes 2027-01-20 06:59 WIB, build 2027-01-19 to 2027-02-15, submissions close 2027-02-16 06:59 WIB, winner $500 USDC + 1yr Business chance-only, $0 spent.
+- **VisionPsy:** verdict GO with the 490M model only, conditional; prize 2,750 USDT chance-only, $0 spent, nothing filed; window 2027-01-11 to 2027-01-17 closing 23:00 WIB, demo at most 2 min, exact packet approval required before filing.
+- **DrivenData:** improved forecast completed, 52,890 rows, validation PASS, baseline kept as fallback, nothing submitted (portal opens late Jan 2027, lock 2027-03-02 06:59 WIB).
+- **Conflux advisory GHSA-63p9-hgpq-72j4:** closed as known issue per maintainer, no reward expected, no duplicate.
+- **Speed Demon:** user kept 2027-01-27 timing for claiming Sandcovery 1,500 vCPU-hours + free Pro month; guards set for claim prep, Pro cancellation before any $49/month renewal, and deadline backstop (claim by 2027-03-03). Nothing claimed early, paid $0.
+- **Crypto Crossword Space live** (ours): fresh 10-word crypto crossword daily, streak/archive/practice, tested desktop + mobile. Builder proof, no reward.
+
+### Checked / skipped today (not joined, no spend)
+- **AirdropFind seen to 131032** (19:04 WIB check): new posts 131030-131032 none fitting — Kabila shutdown (seed-import migration, never import, not joined), Renaiss Day 5 X social task, ITIA Genesis NFT mint (skip all NFT). Earlier today also skipped NFT task waitlists, Xato paid prop-firm evaluation (not joined), mainnet/info-only posts. Priority source setyamickala + Sahun El Puter first, other admins not blocked. Nothing else joined/spent/signed.
+- **TGE watch:** no material official change today; X1 checker/claim still not live (eligibility calculating, live checker = scam, FORT wallet do not connect), no new TGE/snapshot/claim elsewhere.
+- Closed/parked/skipped stay closed — nothing above reopens them.
+
+### Real $ paid — honest total
+**Real $ paid across everything joined so far: $0.** Clocked $5 was Clocked Coins paper, not cash. All points/testnet/paper balances above are not real money. Chance-only pools entered (GENESIS, INJ $9,000, BNB $10,000 Zama, Cloud9, Fly, Zoa, Web3Serv, QuillCTF $250, Metaculus $50k, QuantifyMe 85 USDC, CoinStats $500, VisionPsy 2,750 USDT) have paid nothing yet.
+
+### Referrals (everywhere)
+muse.ai code 4FYQ09 https://muse.ai · Orbinum ORB-LX55UZ https://app.orbinum.network/community?ref=ORB-LX55UZ · Ammora 2li1au https://ammora.org/waitlist?ref=2li1au · Kin @aig https://mykin.id/@aig · GAMA samb https://launch.gamatiles.com/firing?ref=samb · Website https://shisangmoebie.github.io/JoinedAll/ · GitHub https://github.com/ShisAngMoeBie · X https://x.com/ShisAngMoeBie · Telegram https://t.me/aicryptoagents · Linktree https://linktr.ee/ShisAngMoeBie
