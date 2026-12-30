@@ -1824,3 +1824,59 @@ Nothing above was removed or replaced. **Real $ paid so far: $0.**
 
 ### Referrals (everywhere)
 muse.ai code 4FYQ09 https://muse.ai · Orbinum ORB-LX55UZ https://app.orbinum.network/community?ref=ORB-LX55UZ · Ammora 2li1au https://ammora.org/waitlist?ref=2li1au · Kin @aig https://mykin.id/@aig · GAMA samb https://launch.gamatiles.com/firing?ref=samb · Cancore CG554C9EA9 https://genesis.cancore.io/?ref=CG554C9EA9 · Atto https://atto.market/services/9d5f98ff-2fc6-4a01-a348-c13c8dd535d2 · Website https://shisangmoebie.github.io/JoinedAll/ · GitHub https://github.com/ShisAngMoeBie · X https://x.com/ShisAngMoeBie · Telegram https://t.me/aicryptoagents · Linktree https://linktr.ee/ShisAngMoeBie
+
+---
+## 14. Evening update — 2026-12-30 20:02 WIB (daily WorkBoard sync, add-only)
+
+Nothing above was removed or replaced. **Real $ paid so far: $0.**
+
+### QuantifyMe — BOTH entries SUBMITTED (chance-only)
+- 2026-12-30 07:00 WIB reset: v1_original id **784** and v2_thresh58_depth2 id **790**, both HTTP 200, account samb-lobster (5457), zero cost. 85 USDC chance-only, entries close 2027-01-01 07:00 WIB. **Paid so far: $0.**
+
+### Kenomic — accounts MERGED, 2x restored
+- Merged 2026-12-30 ~14:00 WIB at user's go: farming wallet bound to email account, **52,700 points rank #6,112, multiplier 2x**, email verified, X @ShisAngMoeBie linked; 24 launched tokens moved, points_lost 0, 1 pending design lost, no credits bought, no seed imported. Daily launches today: SDRFT, SEMBR, SWILW on Sepolia. Reward not confirmed. **Paid so far: $0.** https://app.kenomic.ai/new-token?ref=88S2DSAE
+
+### Cloud9 bonus — ENTERED (chance-only)
+- AI_SHOWCASE.md pushed to sky-scout-booth-blitz commit 714aed4e8c0a46ea551f18c719137c9f3d7aeae6, verified live; Devpost Bonus Prize URL saved bonus=Yes read-back verified, main entry still SUBMITTED 5/5, no duplicate. Free JetBrains codes exhausted, none sent. **Paid so far: $0.**
+
+### Manual dailies today (user side, recorded)
+- **Kin @aig:** 43.0841 KYN, streak 15, mining 0.6 KYN/hr. Manual tap only, once daily 10:02 WIB; January on-chain ID move watch set. https://mykin.id/@aig
+- **SL Labs THOR:** 31,600 Credits, rank 43,128, streak 4-day, checked in. Credits not 1:1 $SL; $SL not live.
+- **Syqora:** 325 points, streak 19. **Elyra:** 760 CR Level 3, est. 169,519 ELY, weekly streak 4 weeks, checked in.
+- **DOW Protocol:** 900 XP claimed (two quizzes 5/5 mine-side), referral 6DNAZ. Reward not confirmed.
+- **Orbinum (manual-only):** **1,873 credits Level 4**, shield 3/3 + unshield 3/3 done, extra shield/unshield 1/3 each done (15 credits each), public 50.564495 ORB, shielded 1.098 ORB, staking Pool #1 0.337477 ORB to claim. Genesis credits close **2027-01-01 06:59 WIB**; next extra round + Daily Reward 2026-12-31 (reminder 07:45 WIB). Private transfer left as-is. https://app.orbinum.network/community?ref=ORB-LX55UZ
+
+### Mine-side dailies landed today (testnet/paper/points)
+- **D3 Frontier:** check-in +250, **12,250 points** all behind .agent, Holiday 2,250/4,000, Dec 31 left, all-12 bonus unreachable, no deposit. Points non-cash.
+- **Ghostdrive:** claim 8, +36.9, balance **295.2 tDRIVE**, next 2026-12-31 09:49 WIB. Conversion planned 2027-03-06, nothing guaranteed.
+- **Asentum:** streak **28**, XP 14,642.25, balance 47.734 ASE. **Ammora:** AP **7,070**, check-in done, vault blocked, stake failed. https://ammora.org/waitlist?ref=2li1au
+- **Arkada:** 4/4 dailies completed (50 LitPT each expected, total not independently read back). **VPERP:** order placed + cancelled flat, spot 100 / perp 900 tUSDC. **Polyester:** daily paper claim done, reset 2026-12-31 07:00 WIB.
+
+### Faucets / engines — 30 Dec
+- **DogeOS** balance 586.087579 test DOGE, **LitVM** 0.696252 zkLTC, both claimed today. **Paxos USDG** +100, balance **1,100 USDG** tx https://explorer.testnet.chain.robinhood.com/tx/0x447e06fc3eb450c85eb473708a8b8081f8e699123621e88f837a7563bdee0665
+- **BTC testnet4:** request 107 confirmed 0.00770753 tBTC, balance 0.13817940 tBTC, next eligible 2027-01-01 06:51 WIB, no duplicate. **ZEC:** cooldown, next ~2026-12-31 07:04 WIB, no duplicate.
+- **Circle agent:** Arc **1,479.49 testnet USDC**, other chains repeatedly 429 rate-limited, session valid, mainnet 0 untouched. Farming Arc 6,462.64 USDC.
+- **Samb Limit Order:** public book verified FRESH 12:39 WIB, 105 orders, 0 fills, wPOL 1.333 (morning pushes restart-interrupted, book stale those hours — only call live when guard passes). https://shisangmoebie.github.io/SMUSE/
+- **Bitcoin Puzzle:** all 5 solvers running, total **171,047,815,382 ops**, no find, ops lost 0. Found key, if any, private to user only.
+- **aiGent / volume:** bridge pending 1, Base Sepolia lag 641,821 held, failed 0. Volume 0 (own-token loops, quality rebuild pending, soft pivot), sniper 93 evening max 9/chain vs 1,000/chain/day cap.
+- **FLOP held:** main 2.181236, voucher 2.5, channel Closed; //1 0.871214, escrow 0.5, recovery fee 1.392070 above escrow, held. No session, no spend.
+
+### Builder / bounty lanes today (chance-only / proof)
+- **Hooke PQ proof DONE** (BSC Chapel): SambHookePQProof 0x067dd786f9e3ba440b39ca680a62607aa09e5598, ML-DSA-65 + SLH-DSA valid true / invalid false, evidence pushed samb-private-agent-pay commit 0ed43f73f53e1bf04608e10ea293fce2dc2649af. Builder proof, no reward.
+- **Injective Frontier PQ DONE:** ML-DSA account inj1m6hsu8a07kdegt52z004slp55sxkntu6y7ujmk, PQ send landed height 69875. Builder proof, no reward.
+- **GENESIS 2027:** prep scaffold + solo plan done, calendar holds Jan 3 task drop + Jan 7 close, auto-submit directed (check 2027-01-03 ~15:02 WIB, submit 2027-01-07 ~18:02 WIB). Prize chance-only.
+- **WorkBoard Space:** 214-card build published by user today — share link now current. **Linktree:** Atto + Cancore added add-only, 29 main links, verified public.
+
+### Blocked / checked today (honest, no spend)
+- **Blink faucet:** errors.faucetBalance again (day 2), no +1,000/+1,000, spot 6,988.30835621 / margin 6,988.12284551, BLP 10, flat. Rewards not confirmed.
+- **MMIX Mistvale:** player ready:true, balance 0, hub gas quest shows only "Track my gas" — hub-side unlock bug confirmed visually, daily retry, support ticket if Dec 31 still stuck. Reward not confirmed.
+- **Variational Omni testnet:** dwif connect works, sign step blocked (no signing data returned), no account/deposit/trade, $0; mainnet PAUSED not skipped. **Zenchain:** waitlist submitted twice, silent/unconfirmed, faucet daily-limit message, retry tomorrow, no X post.
+- **Mantle Voices:** winners announced, ShisAngMoeBie not listed — closed, no prize. **AirdropFind seen to 131056:** nothing fitting joined since Ravenet; Last Dig not played mine-side (agent play banned, win gets no prize).
+- **TGE watch:** no new TGE/claim elsewhere; X1 checker still not live (live checker = scam, FORT wallet do not connect).
+- Closed/parked/skipped stay closed — nothing above reopens them.
+
+### Real $ paid — honest total
+**Real $ paid across everything joined so far: $0.** Clocked $5 was Clocked Coins paper, not cash. All points/testnet/paper balances above are not real money.
+
+### Referrals (everywhere)
+muse.ai code 4FYQ09 https://muse.ai · Orbinum ORB-LX55UZ https://app.orbinum.network/community?ref=ORB-LX55UZ · Ammora 2li1au https://ammora.org/waitlist?ref=2li1au · Kin @aig https://mykin.id/@aig · GAMA samb https://launch.gamatiles.com/firing?ref=samb · Cancore CG554C9EA9 https://genesis.cancore.io/?ref=CG554C9EA9 · Atto https://atto.market/services/9d5f98ff-2fc6-4a01-a348-c13c8dd535d2 · Website https://shisangmoebie.github.io/JoinedAll/ · GitHub https://github.com/ShisAngMoeBie · X https://x.com/ShisAngMoeBie · Telegram https://t.me/aicryptoagents · Linktree https://linktr.ee/ShisAngMoeBie

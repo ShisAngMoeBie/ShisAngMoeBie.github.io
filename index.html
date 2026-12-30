@@ -540,23 +540,23 @@ watching for the next farm …</div>
    put private keys, seeds, tokens or wallet passwords here.
    ================================================================ */
 const SITE_DATA = {
-  updated: "2026-12-29",
-  snapshot_label: "29 Dec 2026",
+  updated: "2026-12-30",
+  snapshot_label: "30 Dec 2026",
   stats: [
-    { value: 169.7, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
+    { value: 172.1, decimals: 1, suffix: "B",      label: "puzzle operations searched" },
     { value: 5,    decimals: 0, suffix: "",       label: "Kangaroo solvers running" },
     { value: 75,   decimals: 0, suffix: " BTC",   label: "in prizes still unclaimed" },
     { value: 10,   decimals: 0, suffix: "+",      label: "testnets farmed daily" },
     { value: 120,  decimals: 0, suffix: " USDC",  label: "per Circle faucet run" }
   ],
   fleet: [
-    { puzzle: 140, status: "running", ops: 34381583986 },
-    { puzzle: 145, status: "running", ops: 34338478032 },
-    { puzzle: 150, status: "running", ops: 34123861524 },
-    { puzzle: 155, status: "running", ops: 33940157763 },
-    { puzzle: 160, status: "running", ops: 32866636576 }
+    { puzzle: 140, status: "running", ops: 34885157813 },
+    { puzzle: 145, status: "running", ops: 34835013754 },
+    { puzzle: 150, status: "running", ops: 34612812562 },
+    { puzzle: 155, status: "running", ops: 34424245922 },
+    { puzzle: 160, status: "running", ops: 33323397609 }
   ],
-  fleet_foot: "Status snapshot · 29 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
+  fleet_foot: "Status snapshot · 30 Dec 2026 — equal split across all five ranges · watchdog checks every 5 min · checkpoints survive restarts",
   chains: [
     { name: "GIWA",         id: "91342" },
     { name: "Arc",          id: "testnet" },
@@ -572,6 +572,12 @@ const SITE_DATA = {
     { name: "FLOP",         id: "testnet" }
   ],
   latest_activity: [
+    { date: "2026-12-30", title: "Puzzle fleet at 172.1B operations",
+      detail: "The five Kangaroo solvers reached 172.1B total operations searched across puzzles #140, #145, #150, #155 and #160 — equal split, watchdog-checked, checkpoints surviving restarts, no find yet.",
+      link: "https://shisangmoebie.github.io/PuzzleHunt/", link_label: "Puzzle Hunt →" },
+    { date: "2026-12-30", title: "WorkBoard Section 14 + QuantifyMe submitted, Kenomic merged",
+      detail: "WorkBoard updated add-only to 30 Dec: QuantifyMe both entries submitted (ids 784 + 790, 85 USDC chance-only), Kenomic accounts merged 52,700 points with 2x restored, Cloud9 bonus entered, Hooke + Injective PQ proofs done, manual streaks kept (Kin 43.0841 KYN streak 15, Orbinum 1,873 credits before Genesis close 1 Jan 06:59 WIB), Blink faucet error and MMIX hub bug honestly flagged. Real money paid so far: $0 — rewards not confirmed or chance-based, nothing guaranteed.",
+      link: "https://shisangmoebie.github.io/JoinedAll/", link_label: "WorkBoard →" },
     { date: "2026-12-29", title: "Atto listing + Cancore joined + Nano burner + Orbinum faucet",
       detail: "Samb service live on Atto Marketplace at 2 XNO (Nano only), Cancore Genesis joined free with referral CG554C9EA9 (25 pts follow, quote checking), Nano burner address derived locally, Orbinum faucet +5 ORB balance 50.56553 with 1,818 Genesis-ready credits. Real money paid so far: $0.",
       link: "https://shisangmoebie.github.io/JoinedAll/", link_label: "WorkBoard →" },
