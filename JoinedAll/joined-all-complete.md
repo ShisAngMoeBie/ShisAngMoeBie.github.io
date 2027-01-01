@@ -1924,3 +1924,10 @@ Nothing above was removed or replaced. **Real $ paid so far: $0.**
 
 ### Referrals (everywhere)
 muse.ai code 4FYQ09 https://muse.ai · Orbinum ORB-LX55UZ https://app.orbinum.network/community?ref=ORB-LX55UZ · Ammora 2li1au https://ammora.org/waitlist?ref=2li1au · Kin @aig https://mykin.id/@aig · GAMA samb https://launch.gamatiles.com/firing?ref=samb · Cancore CG554C9EA9 https://genesis.cancore.io/?ref=CG554C9EA9 · Atto https://atto.market/services/9d5f98ff-2fc6-4a01-a348-c13c8dd535d2 · Website https://shisangmoebie.github.io/JoinedAll/ · GitHub https://github.com/ShisAngMoeBie · X https://x.com/ShisAngMoeBie · Telegram https://t.me/aicryptoagents · Linktree https://linktr.ee/ShisAngMoeBie
+
+## Jan 1 2027 crypto sync check (add-only)
+- WorkBoard Space: **228 cards** (Section 15, Dec 31). This website copy: 225 cards counted Jan 1 — Space is the complete inventory; website sync continues daily 20:02 WIB, nothing removed.
+- PQ explainer live: https://shisangmoebie.github.io/ArcPQ/ and https://shisangmoebie.github.io/SambPQ/ — Dec 30 US guidance, no blockchain deadline, Bitcoin not named, no reward promised. Telegram https://t.me/aicryptoagents/69
+- aiGent bridge: **11/11 chains caught_up**, pending 0, failed 0 (Base Sepolia lag 1,254,164 → caught up).
+- Samb book fresh: https://shisangmoebie.github.io/SMUSE/orders.json generated_at 1798788084 (2027-01-01 14:21 WIB), 105 orders, 0 fills recorded.
+- Real $ paid so far: **$0**.
